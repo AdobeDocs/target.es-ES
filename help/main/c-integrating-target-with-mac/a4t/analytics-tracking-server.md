@@ -64,7 +64,7 @@ Visualice el servidor de seguimiento en una página donde se entregue la activid
 
 1. En la página en la que se creó la actividad, abra [!DNL Adobe Experience Platform Debugger].
 
-   Si el depurador no está instalado, consulte [Descripción general de Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html).
+   Si el depurador no está instalado, consulte [Descripción general de Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=es).
 
 1. Haga clic en **[!UICONTROL Analytics]** en el menú de navegación de la izquierda. El servidor de seguimiento [!DNL Analytics] se encuentra en la sección **[!UICONTROL Nombre de host]** de Debugger.
 

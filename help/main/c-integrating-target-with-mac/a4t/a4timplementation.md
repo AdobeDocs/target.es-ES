@@ -54,7 +54,7 @@ Los siguientes pasos implementan la integración en un sitio que utiliza Platfor
 
 1. Cree una configuración de Edge en [!DNL Adobe Experience Platform] mediante la herramienta de configuración de Edge. Para obtener la configuración, consulte [Crear y configurar flujos de datos](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=es).
 
-1. [Instalar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) y [configurar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html) Platform Web SDK en las páginas del sitio. SDK entrega [!DNL Target] experiencias y aplica [!DNL Analytics] con fines de seguimiento y análisis.
+1. [Instalar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=es) y [configurar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=es) Platform Web SDK en las páginas del sitio. SDK entrega [!DNL Target] experiencias y aplica [!DNL Analytics] con fines de seguimiento y análisis.
 
 1. Habilite las opciones de informes. En la interfaz de usuario de [!DNL Target], haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Informes]** y, a continuación, elija **[!UICONTROL Seleccionar por actividad]** o **[!UICONTROL Adobe Analytics]**.
 
@@ -71,11 +71,11 @@ Los siguientes pasos implementan la integración en un sitio que usa at.js. Las 
 
 1. Implemente el servicio de ID de visitante de Experience Cloud, que identifica a los usuarios en [!DNL Adobe Experience Cloud] soluciones. Implementar o migrar a la versión requerida del ID de visitante de Experience Cloud.
 
-   Para obtener instrucciones de configuración, consulte [Implementación del servicio Experience Cloud ID para Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html) en la documentación de *Servicio de ID de visitante de Experience Cloud*.
+   Para obtener instrucciones de configuración, consulte [Implementación del servicio Experience Cloud ID para Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=es) en la documentación de *Servicio de ID de visitante de Experience Cloud*.
 
 1. Actualice AppMeasurement para JavaScript o s_code. Implemente o migre a la versión requerida de appMeasurement.js.
 
-   Para obtener una nueva implementación, consulte [Descripción general de la implementación de JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html) en la *Guía de implementación de Analytics*. Para una migración, consulte [Migración a AppMeasurement para JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html) en la misma guía.
+   Para obtener una nueva implementación, consulte [Descripción general de la implementación de JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=es) en la *Guía de implementación de Analytics*. Para una migración, consulte [Migración a AppMeasurement para JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=es) en la misma guía.
 
 1. Descargue y actualice at.js. Implemente o migre a la versión requerida de at.js con la cuenta de producción. No se requieren modificaciones en el código.
 
@@ -115,13 +115,13 @@ Los siguientes pasos implementan la integración en un sitio que usa at.js. Las 
    }
    ```
 
-   La carga útil se puede reenviar a [!DNL Analytics] mediante la [API de inserción de datos](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). Para las actividades de Asignación automática y Segmentación automática, sessionId también debe reenviarse. Para obtener más información, consulte [Informes de Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} en la guía de *SDK de Adobe Target*.
+   La carga útil se puede reenviar a [!DNL Analytics] mediante la [API de inserción de datos](https://helpx.adobe.com/es/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). Para las actividades de Asignación automática y Segmentación automática, sessionId también debe reenviarse. Para obtener más información, consulte [Informes de Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=es){target=_blank} en la guía de *SDK de Adobe Target*.
 
    +++
 
    +++ Enviar la carga útil para una sola llamada (bajo demanda)
 
-   Si no desea una configuración global y prefiere un método bajo demanda, use la función at.js [getOffers()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffers-atjs-2.html){target=_blank} y pase **analyticsLogging: &quot;client_side&quot;**. La carga útil de Analytics solo se devuelve para esta llamada y el backend [!DNL Target] no reenvía la carga útil a [!DNL Analytics]. Con este método, la carga útil solo se devuelve cuando se especifica, en lugar de hacerlo de forma predeterminada para cada solicitud at.js [!DNL Target].
+   Si no desea una configuración global y prefiere un método bajo demanda, use la función at.js [getOffers()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffers-atjs-2.html?lang=es){target=_blank} y pase **analyticsLogging: &quot;client_side&quot;**. La carga útil de Analytics solo se devuelve para esta llamada y el backend [!DNL Target] no reenvía la carga útil a [!DNL Analytics]. Con este método, la carga útil solo se devuelve cuando se especifica, en lugar de hacerlo de forma predeterminada para cada solicitud at.js [!DNL Target].
 
    Por ejemplo:
 
@@ -175,7 +175,7 @@ Los siguientes pasos implementan la integración en un sitio que usa at.js. Las 
    }
    ```
 
-   La carga útil se puede reenviar a [!DNL Analytics] mediante la [API de inserción de datos](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html).
+   La carga útil se puede reenviar a [!DNL Analytics] mediante la [API de inserción de datos](https://helpx.adobe.com/es/analytics/kb/data-insertion-api-post-method-adobe-analytics.html).
 
    +++
 

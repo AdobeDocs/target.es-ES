@@ -57,7 +57,7 @@ La integración de [!DNL Adobe Target] a [!DNL Adobe Analytics], conocida como [
 
 ## Antes de empezar {#before-you-begin}
 
-Se debe implementar A4T [para su uso con pruebas A/B y actividades de segmentación de experiencias](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Cuando se usa `analyticsLogging = client_side`, el valor `sessionId` también se debe pasar a [!DNL Analytics]. Para obtener más información, consulte [Informes de Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} en la *Guía para desarrolladores de Adobe Target*.
+Se debe implementar A4T [para su uso con pruebas A/B y actividades de segmentación de experiencias](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Cuando se usa `analyticsLogging = client_side`, el valor `sessionId` también se debe pasar a [!DNL Analytics]. Para obtener más información, consulte [Informes de Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=es){target=_blank} en la *Guía para desarrolladores de Adobe Target*.
 
 ## Configuración de la actividad {#set-up-activity}
 
@@ -189,7 +189,7 @@ Considere utilizar [!UICONTROL Asignación automática] en lugar de [!UICONTROL 
 
 Cuando [!DNL Analytics] es el origen de datos de una actividad de [!UICONTROL segmentación automática], las sesiones finalizan después de que hayan transcurrido seis horas. Las conversiones que se producen después de seis horas no se cuentan.
 
-Para obtener más información, consulte [Modelos de atribución y ventanas retroactivas](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html) en la *Guía de herramientas de Analytics*.
+Para obtener más información, consulte [Modelos de atribución y ventanas retroactivas](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=es) en la *Guía de herramientas de Analytics*.
 
 +++
 

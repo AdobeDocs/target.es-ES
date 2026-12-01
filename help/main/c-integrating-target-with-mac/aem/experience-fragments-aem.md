@@ -62,8 +62,8 @@ La integración se describe en la siguiente documentación:
 
 | Versión | Documentación |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [Integración con Adobe Target](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
-| Adobe Developer | [Integración con Adobe Target mediante Adobe I/O](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html){target=_blank} |
+| [!DNL AEM] as a Cloud Service | [Integración con Adobe Target](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
+| Adobe Developer | [Integración con Adobe Target mediante Adobe I/O](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html?lang=es){target=_blank} |
 | [!DNL AEM] 6.5 | [Inclusión en Adobe Analytics y Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/opt-in.html?lang=es){target=_blank} |
 
 ### Paso 2: Crear el fragmento de experiencia
@@ -91,7 +91,7 @@ Las instrucciones paso a paso dependen de la versión [!DNL AEM]:
 
 | Versión | Documentación |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [Exportando [!UICONTROL fragmentos de experiencias] a Adobe Target](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} |
+| [!DNL AEM] as a Cloud Service | [Exportando [!UICONTROL fragmentos de experiencias] a Adobe Target](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} |
 | [!DNL AEM] 6.5 | [Exportación de un fragmento de experiencia a Target](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/experience-fragments-target.html?lang=es){target=_blank} |
 
 ## Usar [!UICONTROL fragmentos de experiencias] en [!DNL Target] actividades {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}

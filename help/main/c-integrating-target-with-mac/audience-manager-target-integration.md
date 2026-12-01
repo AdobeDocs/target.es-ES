@@ -37,7 +37,7 @@ ht-degree: 0%
 
 La integración de [!DNL Target]/[!DNL Audience Manager] permite enviar [!DNL Audience Manager] segmentos a [!DNL Target].
 
-Para obtener más información, consulte [Integrar [!DNL Audience Manager] con [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html).
+Para obtener más información, consulte [Integrar [!DNL Audience Manager] con [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=es).
 
 ## Vídeo: Integrar [!DNL Target] con [!DNL Adobe Audience Manager] (3:06) {#video}
 

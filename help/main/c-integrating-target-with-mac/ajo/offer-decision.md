@@ -45,7 +45,7 @@ ht-degree: 3%
 
 Las decisiones de oferta creadas en [!DNL Adobe Journey Optimizer] se pueden agregar a [!DNL Target] actividades (prueba manual **[!UICONTROL Prueba A/B]** o **[!UICONTROL Segmentación de experiencias]**) con el **[!UICONTROL Compositor de experiencias visuales]** (VEC) o el **[!UICONTROL Compositor basado en formularios]**, para probar y entregar ofertas personalizadas a visitantes en los canales entrantes con tecnología [!DNL Target].
 
-Para obtener más información acerca de [!DNL Adobe Journey Optimizer] y las decisiones de oferta, consulte [Introducción a Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html) y [Acerca de la administración de decisiones](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=es).
+Para obtener más información acerca de [!DNL Adobe Journey Optimizer] y las decisiones de oferta, consulte [Introducción a Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html?lang=es) y [Acerca de la administración de decisiones](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=es).
 
 ## Requisitos {#requirements}
 
@@ -98,7 +98,7 @@ Para probar y entregar ofertas personalizadas, agregue una decisión de oferta a
 
 1. En el carril **[!UICONTROL Agregar decisión de oferta]** que hay a la derecha del VEC, seleccione la zona protegida que desee y, a continuación, haga clic en **[!UICONTROL Seleccionar decisión de oferta]**.
 
-   Una [zona protegida](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank} en [!DNL Adobe Experience Platform] divide una instancia en entornos virtuales. Por ejemplo, puede existir un entorno de producción y un entorno de ensayo. Una [ubicación](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank} en [!DNL Adobe Journey Optimizer] ayuda a garantizar que el contenido de la oferta correcta se muestre en la ubicación correcta.
+   Una [zona protegida](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html?lang=es){target=_blank} en [!DNL Adobe Experience Platform] divide una instancia en entornos virtuales. Por ejemplo, puede existir un entorno de producción y un entorno de ensayo. Una [ubicación](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html?lang=es){target=_blank} en [!DNL Adobe Journey Optimizer] ayuda a garantizar que el contenido de la oferta correcta se muestre en la ubicación correcta.
 
    ![Listas desplegables de zona protegida y ubicaciones en el cuadro de diálogo Agregar decisión de oferta](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 

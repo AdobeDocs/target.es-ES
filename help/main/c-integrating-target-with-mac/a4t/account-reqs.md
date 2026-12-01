@@ -56,13 +56,13 @@ Las siguientes tareas vinculan las cuentas de usuario y configuran la pertenenci
 
 Las cuentas de usuario [!DNL Analytics] y [!DNL Target] deben estar vinculadas a Adobe ID.
 
-Para obtener más información, consulte [Organizaciones y vinculación de cuentas](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=en).
+Para obtener más información, consulte [Organizaciones y vinculación de cuentas](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=es).
 
 ### Configuración del abono a grupos de Experience Cloud
 
 El usuario debe ser miembro de uno o más [!DNL Experience Cloud] grupos que tengan acceso a [!DNL Analytics] y [!DNL Target].
 
-Para obtener más información, consulte [Administrar usuarios y productos de Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html).
+Para obtener más información, consulte [Administrar usuarios y productos de Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html?lang=es).
 
 ## Adobe Analytics {#section_8F404FDE9A634534AB0AA4CB3075582B}
 

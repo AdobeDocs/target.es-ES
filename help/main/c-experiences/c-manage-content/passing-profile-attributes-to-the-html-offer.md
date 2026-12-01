@@ -48,7 +48,7 @@ Las preferencias, los comportamientos y el estado de un visitante se pueden alma
 
 ## Ejemplo
 
-Con at.js 2.x, el parámetro de perfil se pasa en la solicitud de carga de página con [targetPageParams()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html):
+Con at.js 2.x, el parámetro de perfil se pasa en la solicitud de carga de página con [targetPageParams()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html?lang=es):
 
 ```javascript
 targetPageParams = function() {
