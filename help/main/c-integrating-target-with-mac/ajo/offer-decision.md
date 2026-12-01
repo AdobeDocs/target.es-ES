@@ -1,7 +1,7 @@
 ---
 keywords: opciones del compositor de experiencias visuales;opciones del compositor de experiencias;opciones de experiencia;decisión de ofertas;Offer decisioning;ajo;optimizador de recorridos
 description: Obtenga información sobre cómo agregar una decisión de oferta creada en [!DNL Adobe Journey Optimizer] a una actividad.
-title: ¿Cómo Se Utilizan Las Decisiones De Oferta?
+title: Uso de decisiones de oferta
 feature: Integrations
 role: User
 level: Intermediate
@@ -28,73 +28,77 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '1019'
-ht-degree: 4%
+source-wordcount: '1008'
+ht-degree: 3%
 ---
-# Uso de decisiones de oferta
+# Uso de decisiones de oferta {#offer-decision}
 
-Use [!DNL Adobe Target] con [!DNL Adobe Journey Optimizer] decisiones de oferta para determinar y entregar la siguiente mejor oferta para sus visitantes en la web y dispositivos móviles.
+>[!BEGINSHADEBOX]
 
-Agregue decisiones de oferta creadas en [!DNL Adobe Journey Optimizer] a [!DNL Target] actividades (prueba manual [!UICONTROL Prueba A/B] o [!UICONTROL Segmentación de experiencias]) usando el [!UICONTROL Compositor de experiencias visuales] (VEC) o el [!UICONTROL Compositor basado en formularios] para probar y entregar ofertas personalizadas a sus visitantes en sus canales entrantes con tecnología [!DNL Target].
+**En esta página:** Aprenda a agregar una decisión de oferta creada en [!DNL Adobe Journey Optimizer] a una actividad de [!DNL Target], incluidos los requisitos, los casos de uso de muestra y las limitaciones.
 
-Para obtener más información acerca de [!DNL Adobe Journey Optimizer] y las decisiones de oferta, consulte los siguientes temas en la documentación de *[!DNL Journey Optimizer]*:
+>[!ENDSHADEBOX]
 
-* [Introducción a Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html?lang=es)
+[!DNL Adobe Target] con [!DNL Adobe Journey Optimizer] decisiones de oferta determina y ofrece la siguiente mejor oferta a los visitantes en la web y dispositivos móviles.
 
-* [Acerca de Administración de decisiones](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=es)
+Las decisiones de oferta creadas en [!DNL Adobe Journey Optimizer] se pueden agregar a [!DNL Target] actividades (prueba manual **[!UICONTROL Prueba A/B]** o **[!UICONTROL Segmentación de experiencias]**) con el **[!UICONTROL Compositor de experiencias visuales]** (VEC) o el **[!UICONTROL Compositor basado en formularios]**, para probar y entregar ofertas personalizadas a visitantes en los canales entrantes con tecnología [!DNL Target].
 
-## Requisitos previos
+Para obtener más información acerca de [!DNL Adobe Journey Optimizer] y las decisiones de oferta, consulte [Introducción a Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html) y [Acerca de la administración de decisiones](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=es).
 
-Para usar decisiones de oferta en [!DNL Target], necesita lo siguiente:
+## Requisitos {#requirements}
 
-* [!DNL Adobe Target Standard] o [!DNL Adobe Target Premium] implementados usando [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=es){target=_blank}.
+Los siguientes requisitos se aplican al uso de decisiones de oferta en [!DNL Target].
 
-  La característica no está disponible al implementar [!DNL Target] con at.js u otros SDK de [!DNL Target].
+| Requisito | Detalles |
+|---|---|
+| Implementación | [!DNL Adobe Target Standard] o [!DNL Adobe Target Premium] implementados usando [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=es){target=_blank}. La característica no está disponible cuando [!DNL Target] se implementa con at.js u otros SDK de [!DNL Target]. |
+| [!DNL Adobe Journey Optimizer] | [!DNL Adobe Journey Optimizer Ultimate] (AJO + Offer Decisioning) o [!DNL Adobe Experience Platform] y el complemento del servicio de aplicaciones **[!UICONTROL Offer Decisioning]**. |
+| Tipos de actividades. | La integración de [!DNL Target]/[!DNL Adobe Journey Optimizer] solo admite [pruebas **[!UICONTROL A/B manuales]**](/help/main/c-activities/t-test-ab/test-ab.md#types) y [**[!UICONTROL actividades de segmentación de experiencias]**](/help/main/c-activities/t-experience-target/experience-target.md) (XT). La función no está disponible para otros tipos de actividades. |
 
-* [!DNL Adobe Journey Optimizer Ultimate] (AJO + Offer Decisioning) o [!DNL Adobe Experience Platform] y el complemento del servicio de aplicaciones [!UICONTROL Offer Decisioning].
+## Ejemplos de uso {#sample-use-cases}
 
-## Ejemplos de uso
-
-Los siguientes ejemplos son casos de uso de cómo puede usar la integración [!DNL Target]/[!DNL Adobe Journey Optimizer] para usar decisiones de oferta en actividades [!DNL Target]:
+Los siguientes ejemplos muestran cómo se puede utilizar la integración de [!DNL Target]/[!DNL Adobe Journey Optimizer] para entregar decisiones de oferta en [!DNL Target] actividades.
 
 ### Comercialización deportiva
 
-Como experto en marketing de una liga deportiva, desea personalizar el contenido de su página de inicio (tanto en el escritorio como en el sitio web móvil). Desea personalizar el contenido en función de varias dimensiones y presentar una oferta para la mercancía de la franquicia relacionada con la tienda. Está interesado en:
+Un experto en marketing de una liga deportiva desea personalizar el contenido de la página principal (tanto en el escritorio como en el sitio web móvil). El contenido se personaliza en función de múltiples dimensiones, y se presenta una oferta para comprar mercancía relacionada con la franquicia. Las dimensiones son:
 
 * El equipo favorito del visitante
-* Actividad reciente del atleta/jugador (por ejemplo, movimiento del equipo, actualizaciones de contrato o lesiones)
+* Actividad reciente del atleta o jugador (por ejemplo, movimiento del equipo, actualizaciones de contrato o lesiones)
 
-Por ejemplo, desea ofrecer una experiencia personalizada para cada una de las siguientes regiones: Dortmund, Frankfurt y Bochum, y para los usuarios que son seguidores implícitos y explícitos de estos equipos. Como métricas, le interesa ver las visitas y los clics en el sitio de productos.
+Por ejemplo, se ofrece una experiencia personalizada para cada una de las siguientes regiones: Dortmund, Frankfurt y Bochum, y para los usuarios que son seguidores implícitos y explícitos de estos equipos. Como métrica, el experto en marketing busca las visitas y los clics en el sitio de mercancía.
 
-Desea diseñar una actividad [!UICONTROL Prueba A/B] (división 50/50) entre la experiencia predeterminada y la experiencia personalizada (que incluye una decisión de oferta con ofertas para cada región y equipo). Desea utilizar esta actividad para determinar la conversión y el alza de la experiencia personalizada en comparación con el control.
+El especialista en marketing diseña una actividad **[!UICONTROL Prueba A/B]** (división 50/50) entre la experiencia predeterminada y la experiencia personalizada (que incluye una decisión de oferta con ofertas para cada región y equipo). Esta actividad determina la conversión y el alza de la experiencia personalizada en comparación con el control.
 
 ### Plataformas de transmisión de juegos
 
-Como experto en marketing de una organización de juegos, le interesa ofrecer una oferta personalizada para una plataforma de transmisión de juegos para usuarios de equipos de escritorio y móviles de diferentes regiones geográficas: Alemania, Francia, México y Brasil. Cuando un visitante accede al sitio web de escritorio o móvil desde una de esas ubicaciones geográficas, desea ofrecerle una oferta de transmisión de juegos en línea en el idioma local y con el precio correspondiente en la moneda local.
+Un experto en marketing de una organización de juegos desea ofrecer una oferta personalizada para una plataforma de transmisión de juegos a usuarios de equipos de escritorio y móviles de diferentes regiones geográficas: Alemania, Francia, México y Brasil. Cuando un visitante accede al sitio web de escritorio o móvil desde una de esas ubicaciones geográficas, se ofrece una oferta de streaming de juegos en el idioma local y con el precio correspondiente en la moneda local.
 
-En [!DNL Adobe Journey Optimizer], puede crear una oferta de imagen a pantalla completa personalizada para cada una de las regiones segmentadas, además de una oferta de reserva con una imagen a pantalla completa predeterminada. A continuación, puede crear una decisión de oferta que incorpore estas ofertas y sus reglas de idoneidad. A continuación, en [!DNL Target], puede crear una actividad [!DNL Experience Targeting] (XT) e insertar esa decisión de oferta en su sitio web de escritorio o móvil para ofrecer la experiencia personalizada a los visitantes.
+En [!DNL Adobe Journey Optimizer], se puede crear una oferta personalizada de página de inicio a pantalla completa para cada una de las regiones segmentadas, además de una oferta de reserva con una página de inicio a pantalla completa predeterminada. A continuación, se puede crear una decisión de oferta que incorpore estas ofertas y sus reglas de elegibilidad. A continuación, en [!DNL Target], se puede crear una actividad [!DNL Experience Targeting] (XT) y esa decisión de oferta se puede insertar en el sitio web de escritorio o móvil para ofrecer la experiencia personalizada a los visitantes.
 
-## Cree una experiencia que utilice una decisión de oferta:
+## Crear una experiencia que utilice una decisión de oferta {#create-experience}
 
-1. Mientras edita o crea una actividad [!UICONTROL Prueba A/B] o [!UICONTROL Segmentación de experiencias] (XT) manual en el [!UICONTROL Compositor de experiencias visuales] (VEC), haga clic en un elemento de página para mostrar el [menú de opciones](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+Para probar y entregar ofertas personalizadas, agregue una decisión de oferta a una experiencia de una actividad [!DNL Target].
+
+1. Mientras edita o crea una actividad **[!UICONTROL Prueba A/B]** o **[!UICONTROL Segmentación de experiencias]** (XT) manual en el **[!UICONTROL Compositor de experiencias visuales]** (VEC), haga clic en un elemento de página para mostrar el [menú de opciones](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
 
    ![Menú Opciones del Compositor de experiencias visuales](assets/options-menu1.png)
 
    >[!NOTE]
    >
-   >También puede crear una experiencia que use [!UICONTROL Decisiones de oferta] en el [[!UICONTROL Compositor de experiencias basadas en formularios]](/help/main/c-experiences/form-experience-composer.md).
+   >También se puede crear una experiencia que use **[!UICONTROL Decisiones de oferta]** en el [**[!UICONTROL Compositor de experiencias basadas en formularios]**](/help/main/c-experiences/form-experience-composer.md).
 
 1. Haga clic en **[!UICONTROL Reemplazar contenido]** y luego haga clic en **[!UICONTROL Decisión de oferta]**.
 
-   La opción [!UICONTROL Decisión de oferta] está disponible al editar o crear [prueba [!UICONTROL A/B manual]](/help/main/c-activities/t-test-ab/test-ab.md#types) o [[!UICONTROL Segmentación de experiencias]](/help/main/c-activities/t-experience-target/experience-target.md) (XT) solamente. Esta opción no está disponible para otros tipos de actividades. Las opciones disponibles en el menú varían según el elemento seleccionado.
+   La opción **[!UICONTROL Decisión de oferta]** está disponible al editar o crear [prueba **[!UICONTROL A/B manual]**](/help/main/c-activities/t-test-ab/test-ab.md#types) o [**[!UICONTROL Segmentación de experiencias]**](/help/main/c-activities/t-experience-target/experience-target.md) (XT) solamente. Esta opción no está disponible para otros tipos de actividades. Las opciones disponibles en el menú varían según el elemento seleccionado.
 
    ![Menú Opciones del Compositor de experiencias visuales](assets/options-menu.png)
 
-1. En el carril **[!UICONTROL Agregar decisión de oferta]** que se encuentra en el lado derecho del VEC, seleccione la zona protegida que desee y, a continuación, haga clic en Seleccionar decisión de oferta.placement.
+1. En el carril **[!UICONTROL Agregar decisión de oferta]** que hay a la derecha del VEC, seleccione la zona protegida que desee y, a continuación, haga clic en **[!UICONTROL Seleccionar decisión de oferta]**.
 
-   Una [zona protegida](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html?lang=es){target=_blank} en [!DNL Adobe Experience Platform] le permite particionar la instancia en entornos virtuales. Por ejemplo, puede tener un entorno de producción y un entorno de ensayo. Una [ubicación](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html?lang=es){target=_blank} en [!DNL Adobe Journey Optimizer] ayuda a garantizar que el contenido de la oferta correcta se muestre en la ubicación correcta.
+   Una [zona protegida](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank} en [!DNL Adobe Experience Platform] divide una instancia en entornos virtuales. Por ejemplo, puede existir un entorno de producción y un entorno de ensayo. Una [ubicación](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank} en [!DNL Adobe Journey Optimizer] ayuda a garantizar que el contenido de la oferta correcta se muestre en la ubicación correcta.
 
    ![Listas desplegables de zona protegida y ubicaciones en el cuadro de diálogo Agregar decisión de oferta](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 
@@ -102,32 +106,25 @@ En [!DNL Adobe Journey Optimizer], puede crear una oferta de imagen a pantalla c
 
    ![Seleccionar cuadro de diálogo de decisión de oferta](/help/main/c-integrating-target-with-mac/ajo/assets/select-offer-decision.png)
 
-   Su sitio web se muestra en el VEC donde puede ver la decisión de oferta recién creada en el carril [!UICONTROL Modificaciones]. Puede hacer clic en una oferta de [!UICONTROL Vista previa de la oferta] en la parte inferior del carril de [!UICONTROL Decisión de oferta] para examinar la decisión de la oferta.
+1. El sitio web se muestra en el VEC, donde la decisión de oferta recién creada se muestra en el carril **[!UICONTROL Modificaciones]**. Se puede hacer clic en una oferta de **[!UICONTROL Vista previa de oferta]** en la parte inferior del carril de **[!UICONTROL Decisión de oferta]** para examinar la decisión de la oferta.
 
    <!--You can examine the various offers contained in the offer by clicking the appropriate icon at the bottom of the [!UICONTROL Offer Preview] dialog box, including the fallback offer. A fallback offer is the default offer displayed when a visitor is not eligible for any of the personalized offers in the collection.-->
 
    ![Vista previa de la oferta](assets/offer-preview2.png)
 
-1. Termine de crear la actividad completando los pasos de [!UICONTROL Segmentación] y [!UICONTROL Objetivos y configuración] del flujo de trabajo guiado de tres partes.
+1. Termine de crear la actividad completando los pasos de **[!UICONTROL Segmentación]** y **[!UICONTROL Objetivos y configuración]** del flujo de trabajo guiado de tres partes.
 
    >[!IMPORTANT]
    >
-   >Para asegurarse de que la actividad [!DNL Target] esté personalizada, asegúrese de que las fechas de inicio y finalización de la actividad actual estén sincronizadas con las fechas de inicio y finalización de la decisión de oferta en [!DNL Adobe Journey Optimizer]. Si las [!DNL Target] fechas de inicio y finalización están fuera del intervalo de fechas de inicio y finalización de la decisión de oferta, se muestra el contenido predeterminado [!DNL Target] a los visitantes.
+   >Para asegurarse de que la actividad [!DNL Target] esté personalizada, asegúrese de que las fechas de inicio y finalización de la actividad actual estén sincronizadas con las fechas de inicio y finalización de la decisión de oferta en [!DNL Adobe Journey Optimizer]. Si las fechas de inicio y finalización de [!DNL Target] están fuera del intervalo de fechas de la decisión de oferta, se muestra el contenido predeterminado [!DNL Target] a los visitantes.
 
-## Notas y limitaciones
+## Notas y limitaciones {#limitations}
 
 Tenga en cuenta la siguiente información al trabajar con decisiones de oferta:
 
-* La integración de Offer Decisioning funciona para implementaciones de [!DNL Target] basadas en [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=es){target=_blank}. Esta característica no está disponible al implementar [!DNL Target] con at.js u otros SDK de [!DNL Target].
-
-* La integración de [!DNL Target]/[!DNL Adobe Journey Optimizer] solo admite [pruebas [!UICONTROL A/B manuales]](/help/main/c-activities/t-test-ab/test-ab.md#types) y [[!UICONTROL actividades de segmentación de experiencias]](/help/main/c-activities/t-experience-target/experience-target.md) (XT). Esta función no está disponible para otros tipos de actividades.
-
-* No puede usar [[!UICONTROL Analytics como fuente de informes]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) si usa decisiones de oferta en una actividad. Elija [!DNL Target] como fuente de informes en la página [!UICONTROL Objetivos y configuración] durante la configuración de la actividad si usa decisiones de oferta en la actividad.
-
-* Las ofertas con el tipo de contenido text/html no admiten la entrega de contenido deliveryURL. deliveryURL es compatible a través de [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md) solamente donde el cliente es responsable de recuperar y maquetar explícitamente el contenido.
-
+* [[!UICONTROL Analytics como fuente de informes]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) no se puede usar cuando las decisiones de oferta se usan en una actividad. Elija [!DNL Target] como fuente de informes en la página **[!UICONTROL Objetivos y configuración]** durante la configuración de la actividad si se utilizan decisiones de oferta en la actividad.
+* Las ofertas con el tipo de contenido text/html no admiten la entrega de contenido deliveryURL. deliveryURL solo es compatible a través de [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md), donde el cliente es responsable de recuperar y maquetar explícitamente el contenido.
 * Los informes de [!DNL Target] no proporcionan informes de nivel de decisión de oferta.
-
 * La visualización de [vínculos de control de calidad](/help/main/c-activities/c-activity-qa/activity-qa.md) para [!DNL Target] experiencias que contienen decisiones de oferta afecta al límite de frecuencia establecido en [!DNL Adobe Journey Optimizer] para esas decisiones de oferta.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-offer-decision.md}}

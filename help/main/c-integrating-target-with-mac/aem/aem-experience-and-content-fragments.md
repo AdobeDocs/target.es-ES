@@ -1,7 +1,7 @@
 ---
 keywords: aem;experience manager;adobe experience manager;integrar;integración;fragmentos de experiencia;fragmentos de contenido
 description: Aprenda a utilizar [!DNL Adobe Experience Manager] fragmentos de contenido y experiencia en [!DNL Adobe Target] actividades.
-title: ¿Cómo utilizo [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Fragmentos de experiencia] y [!UICONTROL Fragmentos de contenido]?
+title: Introducción a [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] de AEM
 feature: Integrations
 role: User
 level: Beginner, Intermediate
@@ -26,47 +26,56 @@ topic_v2:
     internal-label: Content and assets
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '412'
-ht-degree: 35%
+source-wordcount: '390'
+ht-degree: 12%
 ---
-# Introducción a [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] de AEM
+# Introducción a [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] de AEM {#aem-fragments}
 
-Use [!UICONTROL Fragmentos de experiencia] (XF) y [!UICONTROL Fragmentos de contenido] (CF) creados en [!DNL Adobe Experience Manager] (AEM) en actividades [!DNL Target] para ayudar en la optimización y personalización.
+>[!BEGINSHADEBOX]
 
-El uso de [!UICONTROL fragmentos de experiencias] y [!UICONTROL fragmentos de contenido] creados en [!DNL AEM] en actividades de [!DNL Target] le permite combinar la facilidad de uso y la potencia de [!DNL AEM] con potentes capacidades de inteligencia artificial (IA) y aprendizaje automático (ML) en [!DNL Target] para probar y personalizar experiencias a escala.
+**En esta página:** Aprenda cómo se usan [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] en las actividades [!DNL Target], y dónde está disponible cada tipo de fragmento.
 
-[!DNL AEM] aúna todos sus contenidos y recursos en una ubicación centralizada que potencia su estrategia de personalización. [!DNL AEM] le permite crear fácilmente contenido para equipos de escritorio, tabletas y dispositivos móviles en una misma ubicación y sin tener que escribir código. No es necesario crear páginas para cada dispositivo. [!DNL AEM] ajusta automáticamente cada experiencia de cada dispositivo con su contenido.
+>[!ENDSHADEBOX]
 
-[!DNL Target] le permite ofrecer experiencias personalizadas a escala empleando una combinación de enfoques de aprendizaje automático basados en reglas y dirigidos por IA que incorporan variables de comportamiento, contextuales y sin conexión.
+Los [!UICONTROL fragmentos de experiencias] (XF) y los [!UICONTROL fragmentos de contenido] (CF) creados en [!DNL Adobe Experience Manager] (AEM) se pueden usar en las actividades [!DNL Target] para ayudar en la optimización y personalización.
 
-[!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] representan un enorme paso adelante en el vínculo entre, por un lado, los creadores y administradores de contenido/experiencia y, por otro, los profesionales de la optimización y la personalización que mejoran los resultados empresariales con [!DNL Target].
+## Información general {#overview}
 
-## Consideraciones
+El uso de [!UICONTROL fragmentos de experiencias] y [!UICONTROL fragmentos de contenido] creados en [!DNL AEM] en actividades de [!DNL Target] combina la facilidad de uso y la potencia de [!DNL AEM] con las capacidades de inteligencia artificial (IA) y aprendizaje automático (ML) de [!DNL Target] para probar y personalizar experiencias a escala.
 
-Tenga en cuenta lo siguiente al trabajar con AEM [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] en [!DNL Target]:
-* Estas funciones requieren que sea cliente de [!DNL Adobe Experience Manager] (AEM). Asegúrese de cumplir los requisitos para cada tipo de fragmento: [Fragmento de experiencia](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md#requirements) o [Fragmento de contenido](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md#requirements).
-* [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] están disponibles para los siguientes tipos de actividades:
+[!DNL AEM] reúne todo el contenido y los recursos en una ubicación central, lo que potencia la estrategia de personalización. [!DNL AEM] permite crear contenido para equipos de escritorio, tabletas y dispositivos móviles en una ubicación sin tener que escribir código. No es necesario crear páginas para cada dispositivo, ya que [!DNL AEM] ajusta automáticamente cada experiencia para cada dispositivo que use el contenido.
 
-  * [[!UICONTROL Prueba A/B]](/help/main/c-activities/t-test-ab/test-ab.md)
-  * [[!UICONTROL Asignación automática]](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)
-  * [[!UICONTROL Segmentación automática]](/help/main/c-activities/auto-target/auto-target-to-optimize.md)
-  * [[!UICONTROL Automated Personalization] (AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md)
-  * [[!UICONTROL Segmentación de experiencias] (XT)](/help/main/c-activities/t-experience-target/experience-target.md)
+[!DNL Target] ofrece experiencias personalizadas a escala en función de una combinación de enfoques de aprendizaje automático basados en reglas y controlados por IA que incorporan variables de comportamiento, contextuales y sin conexión.
 
-* [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] no están disponibles para los siguientes tipos de actividades:
+[!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] vinculan los administradores y creadores de contenido y experiencia con los profesionales de la optimización y la personalización que obtienen resultados empresariales con [!DNL Target].
 
-  * [[!UICONTROL Prueba multivariada] (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md)
-  * [[!UICONTROL Recommendations]](/help/main/c-recommendations/recommendations.md)
+## Disponibilidad y requisitos {#availability}
 
-* Puede consumir [!UICONTROL Fragmentos de experiencias] en [!DNL Target] actividades usando el [Compositor de experiencias visuales](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) y el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md).
-* Solo puede consumir [!UICONTROL fragmentos de contenido] en [!DNL Target] actividades usando el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md).
+Estas características requieren una cuenta de cliente de [!DNL Adobe Experience Manager] (AEM). Los requisitos y los compositores difieren para cada tipo de fragmento.
 
-## ¿Cuál es la diferencia entre [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido]?
+| Tipo de fragmento | Requisitos | Compositores que pueden consumir el fragmento |
+|---|---|---|
+| [!UICONTROL Fragmentos de experiencias] | [Requisitos de fragmentos de experiencias](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md#requirements) | [Compositor de experiencias visuales](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) y [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md) |
+| [!UICONTROL Fragmentos de contenido] | [Requisitos de fragmentos de contenido](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md#requirements) | Solo el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md) |
+
+La disponibilidad de [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] depende del tipo de actividad.
+
+| Tipo de actividad | Disponible |
+|---|---|
+| [**[!UICONTROL Prueba A/B]**](/help/main/c-activities/t-test-ab/test-ab.md) | Sí |
+| [**[!UICONTROL Asignación automática]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Sí |
+| [**[!UICONTROL Segmentación automática]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Sí |
+| [**[!UICONTROL Automated Personalization ]**(AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Sí |
+| [**[!UICONTROL Segmentación de experiencias ]**(XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Sí |
+| [**[!UICONTROL Prueba multivariable ]**(MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | No |
+| [**[!UICONTROL Recommendations]**](/help/main/c-recommendations/recommendations.md) | No |
+
+## Diferencia entre fragmentos de experiencias y fragmentos de contenido {#difference}
 
 [!DNL Adobe Experience Manager] [!UICONTROL Fragmentos de experiencia] y [!UICONTROL Fragmentos de contenido] pueden parecer similares en la superficie, pero cada tipo de fragmento desempeña funciones clave en diferentes casos de uso.
 
-Para obtener más información sobre cómo [!UICONTROL Fragmentos de experiencias] y [!UICONTROL Fragmentos de contenido] son similares, diferentes, y cuándo y cómo usar cada uno, consulte [Comprender los [!UICONTROL Fragmentos de contenido] y [!UICONTROL Fragmentos de experiencias]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=es){target=_blank} en la [guía de vídeos y tutoriales de AEM Sites](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/overview.html?lang=es){target=_blank}.
+Para obtener más información sobre cómo los [!UICONTROL fragmentos de experiencias] y [!UICONTROL fragmentos de contenido] son similares y diferentes, y sobre cuándo y cómo usarlos, consulte [Comprender los [!UICONTROL fragmentos de contenido] y [!UICONTROL Fragmentos de experiencias]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=es){target=_blank}.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

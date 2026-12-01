@@ -1,7 +1,7 @@
 ---
 keywords: preguntas frecuentes;faq;analytics para target;a4T;clasificaciones;clasificación;importador de clasificaciones;post-tnt-action;códigos de evento
 description: Encuentre respuestas a preguntas sobre clasificaciones y uso de [!UICONTROL Analytics for Target] (A4T).
-title: ¿Dónde puedo encontrar información sobre las clasificaciones de con A4T?
+title: 'Clasificaciones: Preguntas más frecuentes sobre A4T'
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate, Experienced
@@ -20,44 +20,51 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '336'
-ht-degree: 25%
+source-wordcount: '343'
+ht-degree: 7%
 ---
-# Clasificaciones: Preguntas más frecuentes sobre A4T
+# Clasificaciones: Preguntas más frecuentes sobre A4T {#a4t-faq-classifications}
 
-En este tema encontrará respuestas a preguntas que se plantean a menudo sobre las clasificaciones y el uso de [!DNL Analytics] como fuente de informes para [!DNL Target] (A4T).
+>[!BEGINSHADEBOX]
 
-## Después de usar el [!UICONTROL Importador de clasificaciones] para descargar clasificaciones, ¿cómo relaciono el valor post-tnt-action con el nombre de una actividad? {#section_6045DAC488B248418F430E663C38D001}
+**En esta página:** Aprenda a hacer coincidir el valor `post_tnt_action` con un nombre de actividad mediante las clasificaciones de [!DNL Analytics] para [!DNL Target] (A4T).
 
-+++Respuesta
-Puede descargarse la clasificación para la cadena A4T/TNT del [importador de clasificaciones](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=es) de las herramientas de administración. La variable se denomina &quot;TNT&quot; en la lista de exportación. Los datos incluidos incluyen los nombres descriptivos de actividades, experiencias, etc.
+>[!ENDSHADEBOX]
+
+Después de usar el [!UICONTROL Importador de clasificaciones] para descargar clasificaciones, el valor `post_tnt_action` puede coincidir con un nombre de actividad. Esta página explica cómo y describe el formato de la cadena TNT.
+
+## Descargar las clasificaciones
+
+Las clasificaciones de la cadena A4T/TNT se pueden descargar desde Herramientas de administración [Importador de clasificaciones](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html). La variable se denomina &quot;TNT&quot; en la lista de exportación. Los datos descargados incluyen nombres descriptivos para actividades, experiencias, etc.
 
 Este archivo de búsqueda es útil para los clientes que reciben la fuente de datos del flujo de navegación de [!DNL Adobe]. El archivo proporciona nombres descriptivos para las columnas `post_tnt` y `post_tnt_action`.
 
-Para las actividades estándar de [!UICONTROL Prueba A/B] y [!UICONTROL Segmentación de experiencias] (XT), el formato de la cadena TNT es el siguiente:
+## Formato de cadena TNT {#tnt-string-format}
 
-```
-activityID:experienceID:targettype|event
-```
+El formato de la cadena TNT depende del tipo de actividad.
 
-Para las actividades [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática], el formato de la cadena TNT es el siguiente:
+| Tipo de actividad | Formato |
+|---|---|
+| Prueba **[!UICONTROL A/B estándar]** y **[!UICONTROL Segmentación de experiencias]** (XT) | `activityID:experienceID:targettype\|event` |
+| **[!UICONTROL Asignación automática]** y **[!UICONTROL Segmentación automática]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-```
-activityId:experienceId:targettype:algorithmId|event
-```
+Los valores `targettype` y `algorithmId` son identificadores internos utilizados por las actividades [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática].
 
-* `targettype` = `targettype` y `algorithmId` son identificadores internos utilizados por las actividades [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática].
-* Evento = 0 representa una entrada en la experiencia.
-* Evento = 1 representa una visita en la experiencia.
-* Evento = 2 representa una impresión de actividad.
-* Evento = 3-32766 representa el ID de la métrica de éxito de Analytics.
-* Evento = 32767 representa una conversión de actividad.
-* Event -1 o 65535 representa que el usuario se ha eliminado de la actividad o experiencia. Esta situación suele ocurrir cuando el visitante se convierte. El visitante se libera de la experiencia y ahora está disponible para clasificarse para cualquier otra experiencia.
+El valor `event` es uno de los siguientes:
 
-Puede importar el archivo de clasificación con frecuencia desde la interfaz de usuario con una [importación del explorador](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=es) o una [importación de FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=es). También puede incluir servicios de ingeniería para obtener el archivo como una tabla de búsqueda con una fuente de datos de secuencias de clic.
+| Evento | Significado |
+|---|---|
+| 0 | Una entrada de experiencia. |
+| 1 | Una visita de experiencia. |
+| 2 | Una impresión de actividad. |
+| 3-32766 | Un ID de métrica de éxito [!DNL Analytics]. |
+| 32767 | Una conversión de actividad. |
+| -1 o 65535 | El usuario se elimina de la actividad o experiencia. Esta situación suele ocurrir cuando el visitante se convierte. El visitante se libera de la experiencia y ahora está disponible para clasificarse para cualquier otra experiencia. |
 
-+++
+## Importar el archivo de clasificación
+
+El archivo de clasificación se puede importar con frecuencia desde la interfaz de usuario mediante una [importación del explorador](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) o una [importación de FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en). Los servicios de ingeniería también pueden participar para obtener el archivo como una tabla de búsqueda junto con una fuente de datos de secuencias de clic.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

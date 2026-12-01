@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 48%
@@ -96,7 +96,7 @@ Conéctese con otros [!DNL Target] practicantes en el [Foro de la comunidad de T
 **¿Con qué exploradores es compatible [!DNL Target]?**
 
 +++Ver detalles
-Lea nuestros [exploradores permitidos](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=es){target=_blank} admitidos para obtener más información. Tenga en cuenta que hay dos aspectos: la compatibilidad con la interfaz [!DNL Target Standard/Premium] y la compatibilidad con el explorador del usuario final en el escritorio o los dispositivos.
+Lea nuestros [exploradores permitidos](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} admitidos para obtener más información. Tenga en cuenta que hay dos aspectos: la compatibilidad con la interfaz [!DNL Target Standard/Premium] y la compatibilidad con el explorador del usuario final en el escritorio o los dispositivos.
 
 [!DNL Safari] es compatible con la interfaz [!DNL Target]. Puede crear actividades basadas en formularios en [!DNL Safari] y usar todas las funciones, excepto [!UICONTROL Compositor de experiencias visuales] (VEC) y [!UICONTROL Compositor de experiencias mejorado] (EEC), que no son compatibles con [!DNL Safari]. Para editar experiencias en el VEC o EEC, use [!DNL Google Chrome].
 
@@ -217,7 +217,7 @@ Use nuestra [potente función modo QA](/help/main/c-activities/c-activity-qa/act
 **¿Cómo puedo usar el poder de decisión de [!DNL Target] para recibir una experiencia/oferta que se pueda usar en aplicaciones de una sola página (SPA) o integraciones del lado del servidor?**
 
 +++Ver detalles
-Utilice el poder de [las actividades basadas en formularios](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [ofertas JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) para alcanzar su objetivo.
+Utilice el poder de [las actividades basadas en formularios](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [ofertas JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) para alcanzar su objetivo.
 
 +++
 
@@ -275,8 +275,8 @@ Use los controles de asignación porcentual disponibles en [Paso 2 del flujo de 
 +++ Ver detalles
 Eche un vistazo a los siguientes aspectos del producto:
 
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
-* [Atributos del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=es)
+* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
+* [Atributos del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Públicos](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -390,7 +390,7 @@ Use nuestro [depurador](/help/main/c-activities/c-troubleshooting-activities/con
 
 
 +++Ver detalles
-Contamos con [Redirigir la función de la URL](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94) que le permite redirigir a los usuarios a la página que haya elegido (con o sin los parámetros de consulta actuales).
+Contamos con [Redirigir la función de la URL](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) que le permite redirigir a los usuarios a la página que haya elegido (con o sin los parámetros de consulta actuales).
 
 +++
 
@@ -411,7 +411,7 @@ Use nuestro [depurador](/help/main/c-activities/c-troubleshooting-activities/con
 **¿Puedo usar el poder de decisión de [!UICONTROL Target] para recibir una experiencia/oferta que se pueda usar en aplicaciones de una sola página (SPA) o integraciones del lado del servidor?**
 
 +++Ver detalles
-Utilice el poder de [las actividades basadas en formularios](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [ofertas JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) para alcanzar su objetivo.
+Utilice el poder de [las actividades basadas en formularios](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [ofertas JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) para alcanzar su objetivo.
 
 +++
 
@@ -422,8 +422,8 @@ Utilice el poder de [las actividades basadas en formularios](/help/main/c-experi
 +++Ver detalles
 Eche un vistazo a los siguientes aspectos del producto:
 
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
-* [Atributos del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=es)
+* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
+* [Atributos del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Públicos](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -442,7 +442,7 @@ Tenga en cuenta que [!DNL Target] recopila los datos a este respecto desde el mo
 **No puedo definir públicos antes de ejecutar la actividad. Considero que este aspecto de informar audiencias en [!DNL Target] actividades es restrictivo. ¿Qué puedo hacer para facilitar este proceso?**
 
 +++Ver detalles
-Es allí donde [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) resulta más práctico. Si tiene [!DNL Adobe Analytics], simplemente elija el origen como [!DNL Analytics], lo que elimina esta restricción. Ahora puede realizar análisis en cualquier audiencia en cualquier momento y no necesita definir las audiencias de informes por adelantado.
+Es allí donde [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) resulta más práctico. Si tiene [!DNL Adobe Analytics], simplemente elija el origen como [!DNL Analytics], lo que elimina esta restricción. Ahora puede realizar análisis en cualquier audiencia en cualquier momento y no necesita definir las audiencias de informes por adelantado.
 
 +++
 
@@ -463,7 +463,7 @@ Realice estos cambios con el engranaje [Configuración en la página de informes
 **¿Cómo debo interpretar los informes?**
 
 +++Ver detalles
-El equipo [!DNL Target] intentó hacer informes lo más intuitivos posible con características como [barras de intervalo de confianza, límites de alza, significancia/confianza y múltiples selecciones de métricas, vistas de tablas y gráficos, promedios de carrera y más](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) para permitir análisis de informes potentes pero fáciles. Puede investigar [!DNL Analytics] si usa las actividades de [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) para un análisis más detallado de las audiencias.
+El equipo [!DNL Target] intentó hacer informes lo más intuitivos posible con características como [barras de intervalo de confianza, límites de alza, significancia/confianza y múltiples selecciones de métricas, vistas de tablas y gráficos, promedios de carrera y más](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) para permitir análisis de informes potentes pero fáciles. Puede investigar [!DNL Analytics] si usa las actividades de [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) para un análisis más detallado de las audiencias.
 
 +++
 

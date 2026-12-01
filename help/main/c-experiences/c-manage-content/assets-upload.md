@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '257'
+source-wordcount: '266'
 ht-degree: 0%
 ---
 # Cargar o eliminar ofertas de imagen {#upload-image-offers}
@@ -43,7 +43,7 @@ Al cargar una imagen, se añade a la biblioteca como una oferta de imagen. Para 
 1. Busque la imagen que desea agregar, selecciónela y haga clic en **[!UICONTROL Abrir]**.
 1. Si es necesario, edite el nombre de archivo de la imagen y luego haga clic en **[!UICONTROL Cargar]**.
 
-## Eliminar ofertas o carpetas de imagen
+## Eliminar ofertas o carpetas de imagen {#delete-image-offers}
 
 Al eliminar, se elimina una oferta de imagen o una carpeta de la biblioteca. Para eliminar una oferta de imagen o una carpeta:
 
@@ -54,5 +54,7 @@ Al eliminar, se elimina una oferta de imagen o una carpeta de la biblioteca. Par
    * En la [!UICONTROL vista de lista], haga clic en la miniatura situada en la parte izquierda de la lista.
 
 1. Haga clic en el icono **[!UICONTROL Eliminar]** ( ![Eliminar icono](/help/main/assets/icons/DeleteOutline.svg) ).
+
+Antes de eliminar una carpeta, consulte [Consideraciones al eliminar elementos](/help/main/c-experiences/c-manage-content/assets-working.md#delete).
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

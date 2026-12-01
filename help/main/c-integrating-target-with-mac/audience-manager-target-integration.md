@@ -1,7 +1,7 @@
 ---
 keywords: segmentos;audiencias;aam;audience manager;adobe audience manager;integrar;integración
 description: Aprenda a utilizar la integración de Target y Audience Manager para enviar segmentos de Audience Manager (AAM) a Adobe Target.
-title: ¿Cómo puedo integrar [!DNL Target] con Adobe Audience Manager (AAM)?
+title: Integración de Target con Adobe Audience Manager (AAM)
 feature: Integrations
 role: User, Admin
 level: Beginner, Intermediate
@@ -22,18 +22,23 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '77'
+source-wordcount: '87'
 ht-degree: 0%
 ---
-# Integrar [!DNL Target] con [!DNL Adobe Audience Manager] (AAM)
+# Integrar [!DNL Target] con [!DNL Adobe Audience Manager] (AAM) {#audience-manager-target-integration}
 
-La integración [!DNL Target]/[!DNL Audience Manager] le permite enviar [!DNL Audience Manager] segmentos a [!DNL Target].
+>[!BEGINSHADEBOX]
 
-Para obtener más información, consulte [Integrar [!DNL Audience Manager] con [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=es) en la Guía del usuario de *[!DNL Audience Manager]*.
+**En esta página:** Aprenda cómo la integración de [!DNL Target]/[!DNL Audience Manager] envía [!DNL Audience Manager] segmentos a [!DNL Target] y vea el vídeo sobre la integración.
 
-## Vídeo: Integrar [!DNL Target] con [!DNL Adobe Audience Manager] (3:06)
+>[!ENDSHADEBOX]
 
->[!VIDEO](https://video.tv.adobe.com/v/3421742?captions=spa)
+La integración de [!DNL Target]/[!DNL Audience Manager] permite enviar [!DNL Audience Manager] segmentos a [!DNL Target].
 
+Para obtener más información, consulte [Integrar [!DNL Audience Manager] con [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html).
+
+## Vídeo: Integrar [!DNL Target] con [!DNL Adobe Audience Manager] (3:06) {#video}
+
+>[!VIDEO](https://video.tv.adobe.com/v/35151)

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -100,7 +100,7 @@ Utilice estas opciones para entregar contenido que ya existe en [!DNL Target].
   1. Seleccione la imagen y haga clic en **[!UICONTROL Editar vínculos]**.
   1. Escriba la dirección URL o seleccione la página del sitio y haga clic en **[!UICONTROL Actualizar]**.
 
-* **[!UICONTROL Cambiar fragmento de experiencia]**: seleccione un fragmento de experiencia. Ver [Fragmentos de experiencias](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+* **[!UICONTROL Cambiar fragmento de experiencia]**: seleccione un fragmento de experiencia. Ver [Fragmentos de experiencias](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 * **[!UICONTROL Cambiar fragmento de contenido]**: seleccione un fragmento de contenido. Ver [Fragmentos de contenido](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md).
 * **[!UICONTROL Cambiar oferta de redireccionamiento]**: seleccione una oferta de redireccionamiento existente. Ver [Crear ofertas de redireccionamiento](/help/main/c-experiences/c-manage-content/offer-redirect.md).
 * **[!UICONTROL Cambiar oferta remota]**: seleccione una oferta remota existente. Ver [Crear ofertas remotas](/help/main/c-experiences/c-manage-content/about-remote-offers.md).
@@ -151,6 +151,6 @@ Este vídeo muestra los siguientes temas:
 * Sepa cuándo usar **[!UICONTROL Compositor de experiencias basadas en formularios]** en lugar de **[!UICONTROL Compositor de experiencias visuales]**.
 * Use refinamientos para segmentar una ubicación.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507883?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2045'
 ht-degree: 3%
@@ -226,7 +226,7 @@ El menú situado en la parte superior del elemento de texto hace lo siguiente:
 * Configure los atributos del texto (negrita, cursiva, subrayado o tachado) ( ![Elija el icono Atributos de texto](/help/main/assets/icons/Text.svg) ).
 * Configure la alineación del texto (izquierda, centro, derecha o justificación) ( ![Icono Alineación de texto](/help/main/assets/icons/TextAlignCenter.svg) ).
 * Insertar un vínculo ( ![Icono Insertar vínculo](/help/main/assets/icons/Link.svg) ).
-* Reemplace el contenido con una oferta de HTML, [Fragmento de experiencia](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) o [Recomendación](/help/main/c-recommendations/recommendations-as-an-offer.md).
+* Reemplace el contenido con una oferta de HTML, [Fragmento de experiencia](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) o [Recomendación](/help/main/c-recommendations/recommendations-as-an-offer.md).
 * Edite el HTML ( ![Insertar icono de HTML](/help/main/assets/icons/Code.svg) ).
 * Agregar personalización ( ![Agregar icono de Personalization](/help/main/assets/icons/PersonalizationField.svg) ).
 * Eliminar el texto ( ![Icono Eliminar](/help/main/assets/icons/Delete.svg) ).

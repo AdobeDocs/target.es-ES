@@ -1,7 +1,7 @@
 ---
 keywords: a4t;A4T;Analytics como fuente de informes para Target
 description: Obtenga información sobre cómo configurar una actividad en Adobe [!DNL Target] que use Adobe Analytics como fuente de informes (A4T).
-title: ¿Cómo creo una actividad que utiliza A4T?
+title: Creación de una actividad que use Analytics como fuente de informes
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -20,75 +20,79 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '666'
-ht-degree: 24%
+source-wordcount: '663'
+ht-degree: 9%
 ---
-# Creación de una actividad que use Analytics como fuente de informes
+# Creación de una actividad que use Analytics como fuente de informes {#create-a4t-activity}
 
-Puede configurar una actividad en [!DNL Adobe Target] para que use [!DNL Adobe Analytics] como fuente de informes (A4T).
+>[!BEGINSHADEBOX]
 
-Antes de configurar una actividad que usa [!DNL Analytics] como fuente de informes, establezca el objetivo de la actividad, como mejorar los ingresos por visitante (RPV) o aumentar los clics en el carro de compras. Seleccione una métrica de éxito final para la actividad. Aunque puede seleccionar más métricas en cualquier momento en [!DNL Analytics], debe especificar una métrica concreta a la que espera que afecte esta prueba.
+**En esta página:** Obtenga información sobre cómo crear una actividad en [!DNL Adobe Target] que use [!DNL Adobe Analytics] como fuente de informes (A4T).
 
-## Creación de la actividad
+>[!ENDSHADEBOX]
 
-Crear una actividad [!DNL Target] que use [!DNL Analytics] como origen de informes es similar a configurar una actividad [!DNL Target] normal, con algunas diferencias importantes. Por ejemplo, no puede seleccionar un segmento para la creación de informes mientras crea la actividad, ya que todos los segmentos disponibles en [!DNL Analytics] se pueden aplicar cuando se visualiza un informe.
+Una actividad en [!DNL Adobe Target] puede usar [!DNL Adobe Analytics] como origen de informes (A4T). Crear una actividad de este tipo es similar a configurar una actividad [!DNL Target] normal, con algunas diferencias importantes. Por ejemplo, no se puede seleccionar un segmento para informes mientras se crea la actividad, porque todos los segmentos disponibles en [!DNL Analytics] se pueden aplicar cuando se visualiza un informe.
+
+## Antes de empezar {#before-you-begin}
+
+Antes de configurar una actividad que usa [!DNL Analytics] como fuente de informes, establezca el objetivo de la actividad, como mejorar los ingresos por visitante (RPV) o aumentar los clics en el carro de compras. Seleccione una métrica de éxito final para la actividad. Se pueden seleccionar más métricas en cualquier momento en [!DNL Analytics], pero se debe especificar una métrica en particular a la que se espera que afecte la prueba.
+
+## Consideraciones {#a4t-activity-considerations}
+
+Los siguientes puntos describen las diferencias entre una actividad de A4T y una actividad normal.
+
+### Nombres de actividades
+
+* Un nombre de actividad no puede incluir el carácter &quot;%&quot; si se usa [!DNL Analytics] como fuente de informes.
+* No se debe usar el mismo nombre de actividad para dos actividades de [espacios de trabajo](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) separados que usen informes de A4T.
+
+### Objetivo de actividad {#activity-goal}
+
+Cada actividad requiere una métrica de éxito como objetivo. El objetivo es la actividad de conversión que indica una actividad de éxito. Como práctica recomendada, evite ejecutar una prueba sin tener como objetivo mejorar de una manera específica. Establecer un objetivo no impide el uso de otra métrica cuando se evalúan los resultados de la prueba. Sin embargo, el objetivo es recordar una cosa para mejorar con la actividad.
+
+Se puede enviar una métrica personalizada basada en [!DNL Target] a [!DNL Analytics] en lugar de depender solamente de los datos de [!DNL Analytics]. Por ejemplo, se puede supervisar hacer clic en una página, que [!DNL Analytics] no suele rastrear. Esta métrica personalizada se envía a [!DNL Analytics] automáticamente desde el servidor [!DNL Target] y aparece como la métrica &quot;[!DNL Target] Conversión&quot; en el selector de métricas de [!DNL Analytics]. La métrica de conversión [!DNL Target] está vacía cuando se usan [!DNL Analytics] métricas.
+
+### Visitantes después de la meta
+
+El visitante permanece en la actividad después de alcanzar el objetivo. El visitante sigue viendo el contenido de la actividad, pero no se cuenta como una entrada de actividad nueva.
+
+### Audiencias para informes
+
+Cuando se configura una actividad después de que [!DNL Analytics] se haya establecido como fuente de informes, no hay ninguna opción para configurar audiencias para los informes. [!DNL Analytics] segmentos están disponibles en el informe [!DNL Target] actividades.
+
+## Creación de la actividad {#create-activity}
+
+Los pasos siguientes crean una actividad cuyo informe se basa en [!DNL Analytics] datos. Para ver las reglas de nomenclatura de A4T, consulte [Consideraciones](#a4t-activity-considerations).
 
 1. Haga clic en **[!UICONTROL Crear actividad]**.
 
-   >[!NOTE]
-   >
-   >Un nombre de actividad no puede incluir el carácter &quot;%&quot; si se usa [!DNL Analytics] como fuente de informes.
-   >
-   >No use el mismo nombre de actividad para dos actividades de [espacios de trabajo](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) separados que usen informes de A4T.
-
 1. Seleccione el tipo de actividad y comience a configurarla.
 
-   Si desea crear una actividad de [!UICONTROL Asignación automática] o [!UICONTROL Segmentación automática], consulte la [compatibilidad de A4T con las actividades de Asignación automática y Segmentación automática](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md) para obtener más información.
+   Para crear una actividad de **[!UICONTROL Asignación automática]** o **[!UICONTROL Segmentación automática]**, consulte la [compatibilidad de A4T con las actividades de Asignación automática y Segmentación automática](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
 
-1. Cuando llegue a la parte **[!UICONTROL Configuración]** del flujo de trabajo de creación de actividades, elija **[!UICONTROL Adobe Analytics]** y especifique su compañía.
+1. En el paso **[!UICONTROL Configuración]** del flujo de creación de actividad, elige **[!UICONTROL Adobe Analytics]** y especifica la empresa.
+   ![](assets/campaign_creation_1.png)
+
 1. Seleccione un grupo de informes.
 
-   Puede elegir cualquier grupo de informes disponible en [!DNL Analytics]. El grupo de informes define dónde están disponibles los datos recopilados. Los grupos de informes virtuales no se incluyen en la lista de grupos de informes.
+   Se puede elegir cualquier grupo de informes disponible en [!DNL Analytics]. El grupo de informes define dónde están disponibles los datos recopilados. Los grupos de informes virtuales no se incluyen en la lista de grupos de informes.
 
-   Pueden surgir dos errores al seleccionar el grupo de informes:
+   +++ Solucionar problemas de selección de grupos de informes
 
-   * Recibe un error que indica que no hay grupos de informes disponibles, pero su cuenta está configurada correctamente.
+   **No hay grupos de informes disponibles, aunque la cuenta esté configurada correctamente.** Compruebe la empresa [!DNL Analytics]. Si la cuenta de [!DNL Adobe Experience Cloud] está vinculada a más de una compañía de [!DNL Analytics], cierre la sesión de [!DNL Target] e inicie sesión en [!DNL Analytics] en la compañía correcta. Luego vuelva a [!DNL Target] y se cargarán los grupos de informes.
 
-     Compruebe su compañía de [!DNL Analytics]. Si su cuenta de [!DNL Adobe Experience Cloud] está vinculada a más de una compañía de [!DNL Analytics], cierre la sesión de [!DNL Target] e inicie sesión en [!DNL Analytics] en la compañía correcta. Luego vuelva a [!DNL Target] y se cargarán los grupos de informes.
+   **El grupo de informes esperado no aparece en la lista.** Solo los grupos de informes que se hayan aprovisionado para conectarse a [!DNL Target] están disponibles para su selección. Primero cierre la sesión y vuelva a iniciarla en [!DNL Adobe Experience Cloud]; después, vuelva a intentarlo. Si faltan uno o más grupos de informes en la lista, [póngase en contacto con el Servicio de atención al cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
 
-   * No ve el grupo de informes que esperaba.
+   +++
 
-     Solo los grupos de informes que se hayan aprovisionado para conectarse a [!DNL Target] están disponibles para su selección. Si no ve los grupos de informes que espera, primero cierre la sesión y vuelva a iniciarla en [!DNL Adobe Experience Cloud] para intentarlo de nuevo.
-
-   Si faltan uno o más grupos de informes en la lista, [comuníquese con el Servicio de atención al cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
-
-1. Indique el servidor de seguimiento.
-
-   Consulte [Usar un servidor de seguimiento de Analytics](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#task_72077BA7E93C4A65A715A18F32228823).
+1. Especifique el servidor de seguimiento. Ver [Usar un servidor de seguimiento de Analytics](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#analytics-tracking-server).
 
 1. Defina la experiencia.
-1. Especifique la meta de la actividad.
 
-   Debe seleccionar una métrica de éxito para utilizarla como objetivo para cada actividad. El objetivo de actividad es la actividad de conversión que indica que una actividad ha tenido éxito. Se recomienda no ejecutar nunca una prueba sin tener como objetivo mejorarla de alguna manera específica. Puede elegir cualquier métrica [!DNL Analytics] disponible en el selector de métricas [!DNL Analytics].
-
-   >[!NOTE]
-   >
-   >Puede enviar una métrica personalizada basada en Target a [!DNL Analytics], en lugar de depender solamente de los datos de [!DNL Analytics]. Por ejemplo, puede supervisar que se haga clic en una página, algo que [!DNL Analytics] no suele rastrear. Esta métrica personalizada se envía a [!DNL Analytics] automáticamente desde el servidor [!DNL Target] y aparece como la métrica &quot;[!DNL Target] Conversión&quot; en el selector de métricas de [!DNL Analytics]. La métrica de conversión [!DNL Target] está vacía si elige usar las métricas [!DNL Analytics].
-
-   Establecer un objetivo no significa que no pueda usar otra métrica para evaluar los resultados de las pruebas. Sin embargo, el objetivo es establecer un recordatorio de lo que se quiere mejorar con la actividad.
-
-   El visitante permanece en la actividad después de alcanzar el objetivo. El visitante sigue viendo contenido de la actividad pero no se cuenta como una nueva participación en la actividad.
-
-   >[!NOTE]
-   >
-   >Al configurar una actividad después de configurar [!DNL Analytics] como fuente de informes, no hay ninguna opción para configurar audiencias para los informes. [!DNL Analytics] segmentos están disponibles en el informe [!DNL Target] actividades.
+1. Especifique la meta de la actividad. Se puede elegir cualquier métrica de [!DNL Analytics] que esté disponible en el selector de métricas [!DNL Analytics]. Para obtener más información, consulte [Objetivo de la actividad](#activity-goal).
 
 1. Haga clic en **[!UICONTROL Guardar]**.
-
-## Actividades de A4T y asignación automática y segmentación automática
-
-Para obtener más información, consulte [Compatibilidad de A4T con actividades de asignación automática y segmentación automática](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-campaign-creation.md}}

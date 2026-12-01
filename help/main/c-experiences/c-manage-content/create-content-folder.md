@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -43,7 +43,7 @@ Las carpetas de ofertas de código organizan las ofertas de código de la ficha 
 1. Haga clic en **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]**.
 1. Haga clic en **[!UICONTROL Crear carpeta]**.
 
-![Página de ofertas](assets/offers-1.png)
+   ![Página de ofertas](assets/offers-1.png)
 
 1. Escriba un nombre que describa la carpeta.
 1. (Condicional) Cuando la cuenta sea [Target Premium](/help/main/c-intro/intro.md#premium) y use [espacios de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), seleccione el espacio de trabajo de la carpeta.

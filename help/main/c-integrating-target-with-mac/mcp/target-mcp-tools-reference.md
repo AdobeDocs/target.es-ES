@@ -23,18 +23,24 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '3804'
+source-wordcount: '3829'
 ht-degree: 14%
 ---
 # Referencia de herramientas del servidor MCP [!DNL Adobe Target] {#target-mcp-tools-reference}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Descubra qué herramientas expone el servidor MCP de [!DNL Adobe Target], con los parámetros, el valor devuelto y un símbolo del sistema de ejemplo para cada herramienta.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >El servidor MCP [!DNL Adobe Target] está disponible para todos los clientes en **Public Beta**. Actualmente es compatible con **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** y **ChatGPT**.
 
-Esta página es una referencia completa para todas las herramientas expuestas por el servidor MCP [!DNL Adobe Target]. Para cada herramienta encontrará una descripción, detalles de parámetros, un valor devuelto y un ejemplo de petición de datos en lenguaje natural. Para obtener instrucciones de configuración y casos de uso, consulte [Introducción](target-mcp-get-started.md) y [Casos de uso y tutoriales](target-mcp-use-cases.md).
+Esta referencia describe todas las herramientas expuestas por el servidor MCP [!DNL Adobe Target]. Cada herramienta tiene una descripción, sus parámetros, su valor devuelto y un indicador de ejemplo en lenguaje natural. Para obtener instrucciones de configuración y casos de uso, consulte [Introducción](target-mcp-get-started.md) y [Casos de uso y tutoriales](target-mcp-use-cases.md).
 
 >[!IMPORTANT]
 >
@@ -46,11 +52,11 @@ Esta página es una referencia completa para todas las herramientas expuestas po
 
 ## Requisitos previos {#tools-prerequisites}
 
-La función [!DNL Adobe Target] determina qué herramientas están disponibles para usted:
+La función [!DNL Adobe Target] del usuario determina qué herramientas están disponibles:
 
 * Función **Observer** o superior: acceso a todas las herramientas de solo lectura
 * Función **Editor** o superior: acceso a las herramientas de lectura y escritura (crear, actualizar)
-* Función de **aprobador**: acceso a todas las herramientas, incluidas las de activación y desactivación
+* Función **Aprobador**: acceso a todas las herramientas, incluidas las de activación y desactivación
 
 Para obtener instrucciones de configuración completas, consulte [Introducción](target-mcp-get-started.md).
 
@@ -183,7 +189,7 @@ Crea una actividad XT que ofrece diferentes experiencias a diferentes audiencias
 
 Actualice una prueba A/B existente, una segmentación de experiencias o una actividad de Automated Personalization.
 
-Utiliza un patrón de lectura-modificación-escritura: recupera el estado actual, combina los cambios, valida y envía la actualización. Admite actividades de Prueba A/B, Segmentación de experiencias y Automated Personalization; las actividades de Asignación automática, Prueba multivariable y Recommendations son de solo lectura. Los parámetros estructurados `goal`, `audience_ids` y `additional_metrics` solo son compatibles con la prueba A/B y la segmentación de experiencias; las actividades de Automated Personalization aceptan actualizaciones simples de combinación de campos.
+Utiliza un patrón de lectura-modificación-escritura: recupera el estado actual, combina los cambios solicitados, valida y envía la actualización. Admite actividades de Prueba A/B, Segmentación de experiencias y Automated Personalization; las actividades de Asignación automática, Prueba multivariable y Recommendations son de solo lectura. Los parámetros estructurados `goal`, `audience_ids` y `additional_metrics` solo son compatibles con la prueba A/B y la segmentación de experiencias; las actividades de Automated Personalization aceptan actualizaciones simples de combinación de campos.
 
 | Parámetro | Tipo | Requerido | Descripción |
 |---|---|---|---|
@@ -365,7 +371,7 @@ Elimina la experiencia, limpia las opciones huérfanas y reequilibra el tráfico
 
 **Herramienta:** `list_target_offers`
 
-Enumerar todas las ofertas de su inquilino [!DNL Target].
+Enumerar todas las ofertas en el inquilino [!DNL Target].
 
 Recupera una lista paginada de ofertas de contenido con filtrado opcional.
 
@@ -458,7 +464,7 @@ Actualizar una oferta existente.
 
 **Herramienta:** `list_target_audiences`
 
-Enumerar todas las audiencias de su inquilino de [!DNL Target].
+Enumerar todas las audiencias en el inquilino [!DNL Target].
 
 | Parámetro | Tipo | Requerido | Descripción |
 |---|---|---|---|
@@ -514,7 +520,7 @@ Cree una nueva audiencia con reglas de segmentación.
 
 **Herramienta:** `list_target_mboxes`
 
-Enumerar todos los mboxes de su inquilino [!DNL Target].
+Enumerar todos los mboxes del inquilino [!DNL Target].
 
 | Parámetro | Tipo | Requerido | Descripción |
 |---|---|---|---|
@@ -565,7 +571,7 @@ No se requieren parámetros.
 
 **Herramienta:** `list_target_properties`
 
-Enumerar todas las propiedades del inquilino [!DNL Target].
+Mostrar todas las propiedades del inquilino [!DNL Target].
 
 Las propiedades organizan las actividades y controlan el acceso.
 
@@ -623,7 +629,7 @@ Admite actividades de Prueba A/B, Segmentación de experiencias, Automated Perso
 
 Busque una actividad por su nombre y obtenga su informe de rendimiento.
 
-Resulta útil cuando conoce el nombre de la actividad pero no su ID.
+Resulta útil cuando el nombre de la actividad es conocido pero no su ID.
 
 | Parámetro | Tipo | Requerido | Descripción |
 |---|---|---|---|
@@ -683,7 +689,7 @@ Crea vínculos de vista previa en los que se puede hacer clic y que fuerzan a qu
 
 **Herramienta:** `list_target_response_tokens`
 
-Enumerar todos los tokens de respuesta del inquilino [!DNL Target].
+Enumerar todos los tokens de respuesta en el inquilino [!DNL Target].
 
 Recupera todos los tokens de respuesta configurados, tanto integrados como personalizados.
 
@@ -789,8 +795,8 @@ Los criterios son reglas que determinan qué elementos se recomiendan en funció
 | `name` | string | Sí (crear) | Nombre único de los criterios |
 | `criteriaTitle` | string | No | Mostrar título utilizado en el diseño mediante `$criteria.title` |
 | `description` | string | No | Descripción de los criterios |
-| `key` | string | Sí (crear/actualizar, la mayoría de tipos) | Clave de recomendación (por ejemplo: `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
-| `type` | string | Sí (crear/actualizar, la mayoría de tipos) | Lógica de recomendación (por ejemplo: `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
+| `key` | string | Sí (crear/actualizar, la mayoría de tipos) | Clave de recomendación (por ejemplo, `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
+| `type` | string | Sí (crear/actualizar, la mayoría de tipos) | Lógica de recomendación (por ejemplo, `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
 | `configuration` | objeto | Sí (crear/actualizar) | Reglas de inclusión, ponderación de atributos, filtro de precios y otras configuraciones específicas de la familia |
 | `daysCount` | string | Varía | Se tiene en cuenta el intervalo de tiempo histórico (por ejemplo, de `ONE_DAY` a `TWO_MONTHS`) |
 
@@ -925,7 +931,7 @@ Herramientas de solo lectura para inspeccionar el catálogo de contenido/product
 
 ## Recursos relacionados {#tools-related}
 
-* [Trabajar con clientes de MCP](target-mcp.md)
+* [Información general](target-mcp.md)
 * [Referencia de la API de administración [!DNL Adobe Target]](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}
