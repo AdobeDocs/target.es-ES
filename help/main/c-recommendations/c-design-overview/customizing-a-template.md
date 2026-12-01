@@ -2,7 +2,7 @@
 keywords: diseño personalizado;personalizar diseño;velocity;decimal;coma
 description: Aprenda a utilizar el lenguaje de diseño de código abierto [!DNL Velocity] para personalizar diseños de recomendación en [!DNL Target] Recommendations.
 title: Personalización de un diseño mediante Velocity
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced

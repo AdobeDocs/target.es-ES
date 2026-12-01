@@ -2,7 +2,7 @@
 keywords: segmentación automática;segmentación;asignación de tráfico;preguntas más frecuentes;faq;solución de problemas;informes;informes;informe de resumen de segmentación automática;informe de resumen;segmentos automatizados;atributos importantes
 description: Aprenda a interpretar los informes de actividad [!UICONTROL Segmentación automática] en [!DNL Target].
 title: ¿Cómo interpreto un informe de [!UICONTROL Segmentación automática]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate

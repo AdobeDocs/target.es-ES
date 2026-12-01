@@ -2,7 +2,7 @@
 keywords: estimador de tráfico;personalización automatizada;ap;estimar tráfico
 description: Use el [!UICONTROL Estimador de tráfico] para saber si tiene tráfico suficiente para que una actividad de [!UICONTROL Automated Personalization] se realice correctamente.
 title: ¿Cuánto tráfico es necesario para una actividad [!UICONTROL Automated Personalization] correcta?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate

@@ -2,7 +2,7 @@
 keywords: personalización automatizada;ofertas;target;audiencia;reglas de segmentación;segmentación
 description: Descubra cómo segmentar ofertas individuales para audiencias específicas mediante actividades [!UICONTROL Automated Personalization] (AP).
 title: ¿Cómo Puedo Segmentar [!UICONTROL Ofertas De Automated Personalization]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate

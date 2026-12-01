@@ -2,7 +2,7 @@
 keywords: personalización automatizada;oferta;informes;grupo;grupo de informes;ap
 description: Aprenda a utilizar los grupos de informes de ofertas en [!DNL Adobe Target] actividades de [!UICONTROL Automated Personalization].
 title: ¿Puedo usar los grupos de informes de ofertas en las actividades de [!UICONTROL Automated Personalization]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Reports
 role: User
 level: Intermediate, Experienced

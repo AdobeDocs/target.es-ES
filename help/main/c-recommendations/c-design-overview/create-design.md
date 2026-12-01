@@ -2,7 +2,7 @@
 keywords: diseño de recomendaciones;crear diseño;copiar diseño
 description: Aprenda a crear un diseño de [!DNL Target Recommendations] con un diseño predeterminado o creando uno personalizado para que se ajuste mejor al diseño de una página.
 title: Crear un diseño
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate
