@@ -65,7 +65,7 @@ at.js 2.x también se puede implementar mediante etiquetas en [Adobe Experience 
 
 ## Llame a triggerView() en cada vista {#trigger-view}
 
-Una vez definidas las vistas de la SPA que ejecutan una prueba A/B o XT, llame a la función [triggerView()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-triggerview-atjs-2.html){target=_blank} de at.js 2.x para cada vista, con el nombre de vista pasado como parámetro. Esta llamada permite a los especialistas en marketing diseñar y ejecutar pruebas para esas vistas en el VEC.
+Una vez definidas las vistas de la SPA que ejecutan una prueba A/B o XT, llame a la función [triggerView()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-triggerview-atjs-2.html?lang=es){target=_blank} de at.js 2.x para cada vista, con el nombre de vista pasado como parámetro. Esta llamada permite a los especialistas en marketing diseñar y ejecutar pruebas para esas vistas en el VEC.
 
 Cuando `triggerView()` no se llama para una vista, el VEC no detecta esa vista, por lo que los especialistas en marketing no pueden utilizarla en una prueba A/B o XT.
 

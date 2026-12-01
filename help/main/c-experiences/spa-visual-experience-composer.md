@@ -134,7 +134,7 @@ El VEC de SPA no admite la segmentación automática, pero las actividades A/B d
 | --- | --- |
 | [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) | Sí |
 | [Audiencias de Experience Cloud](/help/main/c-integrating-target-with-mac/mmp.md) | Sí |
-| [Atributos del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} | Sí |
+| [Atributos del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=es){target=_blank} | Sí |
 | [Fragmentos de experiencia de AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | Sí |
 
 ## Funciones compatibles {#supported-features}
