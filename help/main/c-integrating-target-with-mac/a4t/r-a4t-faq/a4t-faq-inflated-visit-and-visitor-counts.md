@@ -3,6 +3,8 @@ keywords: preguntas frecuentes;faq;analytics para target;a4T;visita;infladas;vis
 description: Encuentre respuestas a preguntas sobre recuentos inflados de visitas y visitantes al usar Analytics for [!DNL Target] (A4T). Aprenda a minimizar los "datos parciales".
 title: ¿Dónde puedo encontrar preguntas frecuentes sobre recuentos inflados de visitas y visitantes con A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: e936b1f6-dc72-4ab2-9bb5-169d1710edbe
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '211'
 ht-degree: 69%

@@ -3,6 +3,8 @@ keywords: faq;preguntas más frecuentes;analytics para target;a4T;SiteCatalyst;c
 description: Encuentre respuestas a preguntas que se plantean a menudo sobre la integración heredada de SiteCatalyst con Test&Target y el uso de Analytics para [!DNL Target] (A4T).
 title: ¿Dónde puedo encontrar preguntas frecuentes sobre la integración de SiteCatalyst con Test&Target?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: cd16b08b-e58e-4208-95b5-97c5eb441fb7
 TQID: 'https://experienceleague.adobe.com/mOxSRfT-QHQctFWFfIECidu639ybfGfGWPmFTf6jGLc'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '169'
 ht-degree: 39%

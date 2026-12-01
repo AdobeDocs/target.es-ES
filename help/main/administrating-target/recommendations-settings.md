@@ -2,9 +2,10 @@
 keywords: recommendations;implementar recomendaciones;código de cliente;token de autenticación;sector vertical;modo incompatible de filtro;grupo de hosts predeterminado;base de miniaturas;generar token de autenticación;token de autenticación;
 description: Aprenda a configurar las opciones de [!DNL Adobe Target Recommendations].
 title: ¿Cómo configuro los ajustes de Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 5dbae0d9-897f-4e0a-b013-0e9ad6654150
 TQID: 'https://experienceleague.adobe.com/cv-jSXG4lc-kTUwbPj-EWgDa-PLNtdAHMWJDgzbGhYk'
 product_v2:
@@ -25,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '133'
 ht-degree: 0%
@@ -48,4 +49,4 @@ Puede configurar las siguientes opciones:
 * Especifique la URL base de miniatura
 * Configuración de claves de atributo personalizadas
 
-Para obtener información detallada, consulte [Planificar e implementar Recommendations](https://experienceleague.adobe.com/es/docs/target-dev/developer/recommendations){target=_blank} en la **[!DNL Adobe Target]Guía para desarrolladores**.
+Para obtener información detallada, consulte [Planificar e implementar Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank} en la **[!DNL Adobe Target]Guía para desarrolladores**.

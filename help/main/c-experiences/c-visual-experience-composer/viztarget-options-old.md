@@ -3,6 +3,8 @@ keywords: opciones del compositor de experiencias visuales;opciones del composit
 description: Explore las opciones disponibles en el [!DNL Adobe Target] [!UICONTROL Compositor de experiencias visuales] (VEC).
 title: ¿Cómo utilizo las opciones de [!UICONTROL Compositor de experiencias visuales] (VEC)?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 50993d6c-5025-488a-8b33-9ed7c142de6e
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: f7501c88-b36a-590b-9cc4-dea607bda94b
     internal-label: Visual Experience Composer (VEC)
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3014'
 ht-degree: 55%
@@ -182,7 +184,7 @@ Los puntos azules en el panel principal y junto a cada opción en los distintos 
   * [!UICONTROL Desenfocar]
   * [!UICONTROL Opacidad]
   * [!UICONTROL Invertir]
-    *[!UICONTROL &#x200B; Rotación de tono]
+    *[!UICONTROL  Rotación de tono]
   * [!UICONTROL Saturar]
 
 * **[!UICONTROL Editor CSS]**
@@ -221,7 +223,7 @@ Las opciones disponibles son las siguientes:
 
 ### [!UICONTROL Decisión de oferta]
 
-Agregue una [oferta creada en [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html?lang=es){target=_blank} para presentar la mejor oferta y experiencia a sus clientes mediante Offer Decisioning.
+Agregue una [oferta creada en [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html){target=_blank} para presentar la mejor oferta y experiencia a sus clientes mediante Offer Decisioning.
 
 **Nota:** Esta opción está disponible al editar o crear [prueba [!UICONTROL A/B manual]](/help/main/c-activities/t-test-ab/test-ab.md#types) o [[!UICONTROL Segmentación de experiencias]](/help/main/c-activities/t-experience-target/experience-target.md) (XT) solamente. Esta opción no está disponible para otros tipos de actividades.
 
@@ -237,7 +239,7 @@ El comportamiento del elemento insertado depende de la estructura de la página,
 
 [!UICONTROL Recommendations] admite [!UICONTROL Insertar antes] el contenido de las etiquetas DIV, SECTION y ARTICLE.
 
-**Nota:**&#x200B;[!DNL Adobe Scene7 Publishing System] Para insertar una imagen es necesario que esté habilitado y así tener acceso a la biblioteca de imágenes.
+**Nota:**[!DNL Adobe Scene7 Publishing System] Para insertar una imagen es necesario que esté habilitado y así tener acceso a la biblioteca de imágenes.
 
 ### Recomendación
 
@@ -245,7 +247,7 @@ Incluya recomendaciones dentro de la prueba A/B (incluidas las actividades de as
 
 ### [!UICONTROL Fragmento de experiencia]
 
-Insertar fragmentos de experiencia creados en [!DNL Adobe Experience Manager]&#x200B;(AEM) [!DNL Target] en actividades para ayudar en la optimización o personalización. Para obtener más información, consulte [Fragmentos de experiencia de AEM](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+Insertar fragmentos de experiencia creados en [!DNL Adobe Experience Manager]&#x200B;(AEM)[!DNL Target] en actividades para ayudar en la optimización o personalización. Para obtener más información, consulte [Fragmentos de experiencia de AEM](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
 
 ## [!UICONTROL Insertar después]
 
@@ -253,7 +255,7 @@ Las opciones disponibles son las siguientes:
 
 ### [!UICONTROL Decisión de oferta]
 
-Agregue una [oferta creada en [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html?lang=es){target=_blank} para presentar la mejor oferta y experiencia a sus clientes mediante Offer Decisioning.
+Agregue una [oferta creada en [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html){target=_blank} para presentar la mejor oferta y experiencia a sus clientes mediante Offer Decisioning.
 
 **Nota:** Esta opción está disponible al editar o crear [prueba [!UICONTROL A/B manual]](/help/main/c-activities/t-test-ab/test-ab.md#types) o [[!UICONTROL Segmentación de experiencias]](/help/main/c-activities/t-experience-target/experience-target.md) (XT) solamente. Esta opción no está disponible para otros tipos de actividades.
 
@@ -269,7 +271,7 @@ El comportamiento del elemento insertado depende de la estructura de la página,
 
 [!UICONTROL Recommendations] admite [!UICONTROL Insertar después] el contenido de las etiquetas DIV, SECTION y ARTICLE.
 
-**Nota:**&#x200B;[!DNL Adobe Scene7 Publishing System] Para insertar una imagen es necesario que esté habilitado y así tener acceso a la biblioteca de imágenes.
+**Nota:**[!DNL Adobe Scene7 Publishing System] Para insertar una imagen es necesario que esté habilitado y así tener acceso a la biblioteca de imágenes.
 
 ### Recomendación
 
@@ -277,7 +279,7 @@ Incluya recomendaciones dentro de la prueba A/B (incluidas las actividades de as
 
 ### [!UICONTROL Fragmento de experiencia]
 
-Insertar fragmentos de experiencia creados en [!DNL Adobe Experience Manager]&#x200B;(AEM) [!DNL Target] en actividades para ayudar en la optimización o personalización. Para obtener más información, consulte [Fragmentos de experiencia de AEM](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+Insertar fragmentos de experiencia creados en [!DNL Adobe Experience Manager]&#x200B;(AEM)[!DNL Target] en actividades para ayudar en la optimización o personalización. Para obtener más información, consulte [Fragmentos de experiencia de AEM](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
 
 ## [!UICONTROL Reemplazar contenido]
 
@@ -285,7 +287,7 @@ Las opciones disponibles son las siguientes:
 
 ### [!UICONTROL Decisión de oferta]
 
-Agregue una [oferta creada en [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html?lang=es){target=_blank} para presentar la mejor oferta y experiencia a sus clientes mediante Offer Decisioning.
+Agregue una [oferta creada en [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html){target=_blank} para presentar la mejor oferta y experiencia a sus clientes mediante Offer Decisioning.
 
 **Nota:** Esta opción está disponible al editar o crear [prueba [!UICONTROL A/B manual]](/help/main/c-activities/t-test-ab/test-ab.md#types) o [[!UICONTROL Segmentación de experiencias]](/help/main/c-activities/t-experience-target/experience-target.md) (XT) solamente. Esta opción no está disponible para otros tipos de actividades.
 
@@ -313,7 +315,7 @@ Recommendations admite Reemplazar con etiquetas DIV, SECTION y ARTICLE.
 
 Seleccione una oferta diferente de la [!UICONTROL Biblioteca de contenido].
 
-**Nota:**&#x200B;[!DNL Target] Las ofertas HTML se almacenan en servidores de
+**Nota:**[!DNL Target] Las ofertas HTML se almacenan en servidores de
 
 Una oferta de HTML puede ocupar hasta 256 kB.
 
@@ -323,7 +325,7 @@ Incluya recomendaciones dentro de la prueba A/B (incluidas las actividades de as
 
 ### [!UICONTROL Fragmento de experiencia]
 
-Insertar fragmentos de experiencia creados en [!DNL Adobe Experience Manager]&#x200B;(AEM) [!DNL Target] en actividades para ayudar en la optimización o personalización. Para obtener más información, consulte [Fragmentos de experiencia de AEM](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+Insertar fragmentos de experiencia creados en [!DNL Adobe Experience Manager]&#x200B;(AEM)[!DNL Target] en actividades para ayudar en la optimización o personalización. Para obtener más información, consulte [Fragmentos de experiencia de AEM](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
 
 ## [!UICONTROL Diseño]
 
@@ -375,7 +377,7 @@ Deshace los cambios realizados en las actividades durante una sesión de edició
 
 ## Consideraciones {#considerations}
 
-* Si una oferta contiene contenido HTML, consulte “Cómo at.js procesa ofertas con contenido HTML” en [Cómo funciona at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=es){target=_blank} para obtener más información.
+* Si una oferta contiene contenido HTML, consulte “Cómo at.js procesa ofertas con contenido HTML” en [Cómo funciona at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank} para obtener más información.
 
 ## Compatibilidad con elementos personalizados {#custom}
 

@@ -1,8 +1,10 @@
 ---
 keywords: Información general y referencia
-description: Obtenga más información acerca de cuándo caduca un perfil de visitante en  [!DNL Adobe Target].
+description: Obtenga más información acerca de cuándo caduca un perfil de visitante en [!DNL Adobe Target].
 title: ¿Cuál es la duración del perfil del visitante y puedo ampliarlo?
 feature: Audiences
+role: Admin
+level: Beginner
 exl-id: 70cb5e3b-ed6d-450d-8c6e-f1bfe8d26e54
 TQID: https://experienceleague.adobe.com/yMfacKgQthOmpfhFiuO-jGGPWZh5VrliOSi0TQ-uis0
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 147
+source-wordcount: '147'
 ht-degree: 62%
-
 ---
-
 # Duración del perfil del visitante
 
 De manera predeterminada, un perfil de visitante en [!DNL Adobe Target] caduca después de 14 días de inactividad para ese visitante. Esta duración del perfil puede ampliarse.

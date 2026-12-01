@@ -3,6 +3,8 @@ keywords: Audiencias de Experience Cloud;audiencias
 description: Descubra cómo las audiencias de Adobe Experience Cloud permiten que las aplicaciones de Experience Cloud se comuniquen y compartan información sobre los visitantes de un sitio web con otras aplicaciones de Adobe.
 title: ¿Cómo utilizo las audiencias de Adobe Experience Cloud en Target?
 feature: Integrations
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 4502e77d-1310-41f3-8d14-ba69692df1af
 TQID: https://experienceleague.adobe.com/p56TdIW44Ben1VdjbBBJptKai9pHhPx4ptc8IzmbtiE
 product_v2:
@@ -18,13 +20,11 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 119
+source-wordcount: '120'
 ht-degree: 13%
-
 ---
-
 # Audiencias de Experience Cloud
 
 [!DNL Adobe Experience Cloud audiences] permite que las aplicaciones de [!DNL Experience Cloud] se comuniquen y compartan información sobre los visitantes del sitio web, de modo que cada aplicación pueda utilizar los mismos datos.
@@ -40,4 +40,4 @@ En este vídeo, aprenderá a hacer lo siguiente:
 * Explorar el panel de administración de [!DNL Adobe Experience Cloud] (AEC)
 * Enumerar los requisitos para el identificador de [!DNL Experience Cloud] (ECID)
 
->[!VIDEO](https://video.tv.adobe.com/v/3421748?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/35152)

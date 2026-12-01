@@ -3,6 +3,8 @@ keywords: contenido;actualizar contenido;activos;cargar contenido;cargar activo
 description: Obtenga información sobre cómo cargar imágenes para utilizarlas como ofertas de imágenes en Adobe Target.
 title: ¿Cómo puedo cargar contenido en la biblioteca de ofertas?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '235'
 ht-degree: 17%
@@ -46,8 +48,8 @@ En la [!UICONTROL vista de lista], haga clic en la imagen en miniatura que apare
 
 Este vídeo incluye información sobre la administración de contenido.
 
-* Conexión entre la [biblioteca de activos de Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=es) y la biblioteca de contenido de Target
+* Conexión entre la [biblioteca de activos de Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) y la biblioteca de contenido de Target
 * Ofertas HTML personalizadas
 * Oferta HTML personalizada en el Compositor de experiencias visuales
 
->[!VIDEO](https://video.tv.adobe.com/v/3507955?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)

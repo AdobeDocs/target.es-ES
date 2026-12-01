@@ -3,6 +3,8 @@ keywords: biblioteca de contenido;recursos;anotar;copiar;eliminar recurso;descar
 description: Obtenga información sobre cómo administrar ofertas de código e imagen en la biblioteca de ofertas de Adobe [!DNL Target]. Obtenga información sobre cómo ver los detalles de una oferta y cómo editar, copiar, mover o eliminar ofertas.
 title: ¿Cómo se trabaja con contenido en la biblioteca de ofertas?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '773'
 ht-degree: 31%
@@ -93,8 +95,8 @@ La siguiente ilustración muestra los iconos de desplazamiento al ver la [!UICON
 
 Este vídeo incluye información sobre la administración de contenido. (4:56)
 
-* Conexión entre la [biblioteca de activos de Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=es) y la biblioteca de contenido de Target
+* Conexión entre la [biblioteca de activos de Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) y la biblioteca de contenido de Target
 * Ofertas HTML personalizadas
 * Oferta HTML personalizada en el Compositor de experiencias visuales
 
->[!VIDEO](https://video.tv.adobe.com/v/3507955?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)
