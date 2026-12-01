@@ -2,7 +2,7 @@
 keywords: producto;colecciones
 description: Obtenga información acerca de las entidades en Adobe [!DNL Target] Recommendations. Las entidades hacen referencia a los elementos que desea recomendar mediante [!DNL Target], como artículos, películas o productos.
 title: ¿Cómo se utilizan las entidades?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User
 level: Beginner
