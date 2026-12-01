@@ -151,6 +151,6 @@ Este vídeo muestra los siguientes temas:
 * Sepa cuándo usar **[!UICONTROL Compositor de experiencias basadas en formularios]** en lugar de **[!UICONTROL Compositor de experiencias visuales]**.
 * Use refinamientos para segmentar una ubicación.
 
->[!VIDEO](https://video.tv.adobe.com/v/17390)
+>[!VIDEO](https://video.tv.adobe.com/v/3507883?captions=spa)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

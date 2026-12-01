@@ -46,4 +46,4 @@ El vídeo abarca los siguientes objetivos de aprendizaje:
 * Explorar el panel de administración de [!DNL Adobe Experience Cloud] (AEC)
 * Enumerar los requisitos para el identificador de [!DNL Experience Cloud] (ECID)
 
->[!VIDEO](https://video.tv.adobe.com/v/35152)
+>[!VIDEO](https://video.tv.adobe.com/v/3421748?captions=spa)
