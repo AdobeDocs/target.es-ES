@@ -1,9 +1,11 @@
 ---
 keywords: optimización;personalización;adobe recorrido optimizer;ajo;casos de uso;escenarios;cambio de contenido/prueba ab;atributo de perfil;cambiar imagen;intercambiar imagen
 description: Libere los secretos para aplicar pruebas A/B a los cambios de contenido en Adobe Journey Optimizer
-title: Cambios de contenido mediante pruebas A/B en  [!DNL Adobe Journey Optimizer]
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#beta newtab=true" tooltip="¿Qué son las funciones beta en  [!DNL Adobe Target]?"
+title: Cambios de contenido mediante pruebas A/B en [!DNL Adobe Journey Optimizer]
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#beta newtab=true" tooltip="¿Qué son las características de Beta en [!DNL Adobe Target]?"
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: e5aed7cd-7701-4133-ac7c-98e528c8a763
@@ -27,13 +29,11 @@ topic_v2:
     internal-label: Personalization
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 954
+source-wordcount: '964'
 ht-degree: 1%
-
 ---
-
 # Cambios de contenido mediante pruebas A/B en [!DNL Adobe Journey Optimizer]
 
 Este caso de uso le ayuda a desbloquear los secretos para aplicar cambios efectivos en el contenido de las pruebas A/B en [!DNL Adobe Journey Optimizer].
@@ -147,3 +147,5 @@ Para obtener más información, consulte [Introducción a la nueva interfaz de i
 >
 >[Trabaje con el diseñador web](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} en la *documentación de Journey Optimizer*
 >[Crear una campaña](https://experienceleague.adobe.com/es/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank} en *Tutoriales de Journey Optimizer*
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-content-change-using-ajo.md}}

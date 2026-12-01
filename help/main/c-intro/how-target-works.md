@@ -3,6 +3,8 @@ keywords: SDK web de Adobe Experience Platform;sdk web de aep;sdk de aep;optimiz
 description: Descubra cómo funciona [!DNL Adobe Target], incluida información sobre las bibliotecas de JavaScript (AEP Web SDK at.js), las estrategias de uso de llamadas al servidor, el uso, los centros de datos de Adobe, las pruebas de optimización de los motores de búsqueda y los bots.
 title: ¿Cómo funciona [!DNL Target]?
 feature: Overview
+role: User, Developer
+level: Intermediate
 exl-id: 8a93e061-0be7-4ecc-b511-2210094547f2
 TQID: 'https://experienceleague.adobe.com/KZR3HivCPj0FVhB7fmt-WEjsniUsupTK1-52UqwtbKE'
 product_v2:
@@ -47,7 +49,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2289'
 ht-degree: 20%
@@ -290,3 +292,5 @@ Para el tráfico de bots conocido, al usar [!UICONTROL Analytics for Target] (A4
 Para el tráfico de bots conocido al usar el registro de `client_side`, [!DNL Target] no devuelve:
 
 * `tnta payload`
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-how-target-works.md}}

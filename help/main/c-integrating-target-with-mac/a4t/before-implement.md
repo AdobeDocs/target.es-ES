@@ -3,6 +3,8 @@ keywords: Recommendations
 description: Conozca los requisitos de implementación de Analytics para [!DNL Target] (A4T) y qué debe tener en cuenta antes de implementar esta integración.
 title: ¿Qué debo saber antes de implementar A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 1c98b20b-4dd1-4011-b0cd-5096471af095
 TQID: 'https://experienceleague.adobe.com/KtHxPpwI1XiyK-Wz8BegBgsBfdPpcW8f9v08jCgVv0k'
 product_v2:
@@ -37,7 +39,7 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1034'
 ht-degree: 26%
@@ -137,3 +139,5 @@ Cuando solicita [!UICONTROL audiencias compartidas], habilita a [!UICONTROL Targ
 >[!IMPORTANT]
 >
 >Esta integración entre [!UICONTROL Target] y AAM conlleva costos adicionales. Se le factura por cada llamada de [!UICONTROL Target] en AAM.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

@@ -3,6 +3,8 @@ keywords: Segmentación;filtro de audiencia;audiencias;filtro
 description: Aprenda a utilizar los filtros de audiencia en [!DNL Adobe Target] para ver los datos de los visitantes que comparten características.
 title: ¿Puedo usar filtros de audiencia para informes?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: af8dae97-4b10-4edb-a0e6-0d8daf2f0d22
 TQID: https://experienceleague.adobe.com/7h16ay64Y1IVu2CbkEJny-rnGms80q8X7G6gOM1P900
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 745fabd3cd19cc2b076314c1ee1e97d1914a0007
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 59%
@@ -60,3 +62,5 @@ Las secciones siguientes contienen más información sobre la configuración y l
 | Combinar varios públicos en caso necesario. | [Combinación de varios públicos](/help/main/c-target/combining-multiple-audiences.md) |
 | Aplicar públicos en la página Objetivos y configuración de la actividad. | Prueba A/B: [Objetivos y configuración](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Automated Personalization: [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>Segmentación de experiencias: [Objetivos y configuración](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Prueba multivariable: [Objetivos y configuración](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)<br>Recommendations: [Configuración de actividades de Recommendations](/help/main/c-recommendations/t-create-recs-activity/recs-activity-settings.md)<br>Configuración de actividades: [Configuración de actividades](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) |
 | Ver informes con datos sobre los filtros de público. | [Configuración de informes](/help/main/c-reports/c-report-settings/report-settings.md) |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-managing-audience-filters.md}}

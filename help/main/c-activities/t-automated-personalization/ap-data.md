@@ -4,6 +4,8 @@ description: Descubra qué datos [!DNL Adobe Target] recopila y utiliza para gen
 title: ¿Qué datos se recopilan para crear algoritmos de aprendizaje automático?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 7114a6d6-4779-471e-9b91-646aa49e102a
 TQID: 'https://experienceleague.adobe.com/eXEeFKovZmtYqcIe0dNda7f0J-nWgfW5mB1Mxv9Zp6U'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2038'
 ht-degree: 48%
@@ -156,3 +158,5 @@ Para obtener más información, consulte [Información general sobre la API de m
 | Visitor Profile - Total Visits to Activity | Especifica el número de visitas a una actividad concreta. Si no hay ninguna visita anterior, devuelve 0 (cero). | Doble (solo número positivo entero) 1, 2, 3, etc. | SES_PREVIOUS_VISIT_COUNT |
 | Perfil del visitante - Visitas totales a la actividad con conversión | Especifica el número de visitas/sesiones a una actividad concreta cuando hay al menos una conversión durante la visita. | Doble | SES_CUMULATIVE_SUCCESSES |
 | Perfil del visitante - Visitas a la actividad sin conversión | Número de visitas/sesiones sin conversiones a una actividad en particular. Este valor se restablece en cero después de la conversión o -1 si la conversión no ha sucedido nunca. | Doble (solo número positivo entero) 1, 2, 3, etc. | SES_SUCCESS_RECENCY |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-data.md}}

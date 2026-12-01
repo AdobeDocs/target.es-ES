@@ -5,6 +5,7 @@ title: ¿Cómo configuro los permisos de Enterprise?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: 6494fc86-d2d3-4382-9d2e-63be435ba935
 TQID: https://experienceleague.adobe.com/hMnPeT5NMMeNPLRdTtgcikwXWxcEjuMtycy1RNBi0Q4
 product_v2:
@@ -40,7 +41,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1513'
 ht-degree: 53%
@@ -255,3 +256,5 @@ Este vídeo explica cómo se crean espacios de trabajo.
   * Correo electrónico, cuadro superior o llamadas de API
 
 >[!VIDEO](https://video.tv.adobe.com/v/18990/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-properties-overview.md}}

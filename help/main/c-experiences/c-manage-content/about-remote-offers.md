@@ -3,6 +3,8 @@ keywords: oferta remota;contenido en caché;contenido dinámico;tipo de url
 description: Descubra cómo aprovechar las ofertas remotas en [!DNL Target] para alojar contenido externo de un CMS u otros sistemas.
 title: ¿Cómo Puedo Crear Ofertas Remotas?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 TQID: 'https://experienceleague.adobe.com/maKcis5ROOKMcc3-axxGv1qJIQzC6o-Qc-Cjl8clQ1I'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1148'
 ht-degree: 24%
@@ -178,3 +180,5 @@ La matriz de selección de ofertas remotas le ayuda a decidir qué tipo de ofert
 | Las ofertas pueden incluir JavaScript | Sí | Sí |
 | URL de la oferta | Absoluto o Relativo | Relativo |
 | Equipo solicitante | Servidores de Adobe | El equipo del visitante, que lleva las cookies del visitante |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

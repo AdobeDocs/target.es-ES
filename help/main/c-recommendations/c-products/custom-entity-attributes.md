@@ -4,6 +4,8 @@ description: Aprenda a utilizar atributos de entidad personalizados de uno o var
 title: ¿Cómo utilizo los atributos de entidad personalizados?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 mini-toc-levels: 3
 exl-id: d7d0b04a-0f50-4d30-9cbe-c0347a3d3715
 TQID: 'https://experienceleague.adobe.com/eFeg78-PswBCwtpzMR7j5c8FJ03MyQVcSdzo6ctZt3Q'
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 5ed511322cc9f04c349471f8ad84a17526d4925f
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1347'
 ht-degree: 55%
@@ -200,3 +202,5 @@ Cuando se hace referencia a `entity.genre=["genre1","genre2"]` en un diseño com
 ## Temas relacionados
 
 * [Atributos de entidad](/help/main/c-recommendations/c-products/entity-attributes.md#entity-attributes)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-custom-entity-attributes.md}}

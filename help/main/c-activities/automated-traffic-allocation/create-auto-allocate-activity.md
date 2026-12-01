@@ -3,6 +3,8 @@ keywords: crear asignación automática;prueba A/B;actividad de asignación auto
 description: Aprenda a usar el [!UICONTROL Compositor de experiencias visuales] (VEC) para crear [!UICONTROL actividades de asignación automática] de prueba A/B.
 title: ¿Cómo creo una actividad [!UICONTROL Asignación automática]?
 feature: Auto-Allocate
+role: User
+level: Intermediate
 exl-id: 30bc95e0-4f5e-4d1f-bad2-7b20b8f3c7d2
 TQID: 'https://experienceleague.adobe.com/dInypDH72qyoj5UygbEt-BWpq1gZkbxJiSXSheNPO54'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1172'
 ht-degree: 10%
@@ -172,3 +174,5 @@ En la página **[!UICONTROL Objetivos y configuración]**, le dices a [!DNL Targ
 1. Haz clic en **[!UICONTROL Guardar y cerrar]** o en **[!UICONTROL Guardar]**.
 
 Después de crear la actividad, la ficha **[!UICONTROL Información general]** muestra información sobre la actividad, incluido un diagrama de la actividad.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-create-auto-allocate-activity.md}}

@@ -3,6 +3,8 @@ keywords: Target;informes;configuración de informes;entorno;alza;límite de alz
 description: Aprenda a interpretar los informes de Adobe [!DNL Target], que incluyen puntos de datos y representaciones de visualización, para ayudarle a comprender los límites de crecimiento y el nivel de confianza de sus actividades.
 title: ¿Cómo puedo ver el promedio de alza, los límites de alza y el intervalo de confianza?
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 0453aec1-cca5-462c-8eed-0d40bb4cf323
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -121,3 +123,5 @@ En algunos casos, [!DNL Target] no muestra los límites de alza:
 
 * Para cualquier actividad, cuando el número total de visitas o visitantes es menor a 30.
 * Para las actividades [!UICONTROL Asignación automática], no se muestran límites de alza hasta que una experiencia alcance un 60% de confianza.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

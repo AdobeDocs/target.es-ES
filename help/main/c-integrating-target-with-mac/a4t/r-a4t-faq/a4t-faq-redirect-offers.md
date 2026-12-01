@@ -3,6 +3,8 @@ keywords: faq;preguntas más frecuentes;analytics para target;a4T;redireccionami
 description: Encuentre respuestas a preguntas acerca del uso de ofertas de redireccionamiento al usar Analytics for [!DNL Target] (A4T). A4T le permite utilizar los informes de Analytics para [!DNL Target] actividades.
 title: ¿Dónde puedo encontrar preguntas frecuentes acerca de ofertas de redireccionamiento con A4T?
 feature: Analytics for Target (A4T)
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 4706057f-bd8b-4562-94e0-be22b2e19297
 TQID: 'https://experienceleague.adobe.com/hB-Umhf7zuD0T13ArxfxId2JA1SAi7siLBdPQklWLmA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1475'
 ht-degree: 46%
@@ -193,3 +195,5 @@ No, debe utilizar una oferta de redireccionamiento integrada para las actividade
 No, debe utilizar una oferta de redireccionamiento integrada para las actividades que utilizan A4T. Desde la perspectiva de [!DNL Target], las ofertas de HTML son opacas. [!DNL Target] no puede saber que un fragmento particular de HTML contiene JavaScript que crea una instancia de redireccionamiento.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-redirect-offers.md}}

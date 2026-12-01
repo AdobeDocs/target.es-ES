@@ -4,6 +4,8 @@ description: Aprenda a utilizar los grupos de informes de ofertas en [!DNL Adobe
 title: ¿Puedo usar los grupos de informes de ofertas en las actividades de [!UICONTROL Automated Personalization]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 9058a6c5-c651-480f-9b23-d0782a13b042
 TQID: 'https://experienceleague.adobe.com/VW3zVGXb3IuQMDaRyidbkjsbUrojvwFsvwP3yRVeHp4'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '926'
 ht-degree: 3%
@@ -101,3 +103,5 @@ El informe **[!UICONTROL Nivel de oferta]** muestra el rendimiento de las oferta
    ![Grupos de ofertas: Control y segmentado](/help/main/c-reports/assets/offer-groups.png)
 
 Para obtener información sobre el uso de los informes de **[!UICONTROL Automated Personalization]** (incluido el informe de **[!UICONTROL Nivel de oferta]**), consulte [Informes de resumen de Automated Personalization](/help/main/c-reports/personalization-reports/reports-ap.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-offer-reporting-groups-in-automated-personalization.md}}

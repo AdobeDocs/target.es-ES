@@ -3,6 +3,8 @@ keywords: mvt;prueba multivariable;ofertas;combinaciones
 description: Aprenda a usar el [!UICONTROL Compositor de experiencias visuales] (VEC) en Adobe [!DNL Target] para crear las ofertas que desee incluir en su [!UICONTROL prueba multivariable] (MVT).
 title: ¿Cómo se crean combinaciones en una [!UICONTROL prueba multivariable] (MVT)?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 8b5883de-de76-403d-ae20-c933a8665555
 TQID: 'https://experienceleague.adobe.com/3vxuP07ZViE1etmmvBdYVHIOrtZqRZfL3nE5RMHo9rU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '347'
 ht-degree: 29%
@@ -74,3 +76,5 @@ Pruebe varias ofertas de HTML en una ubicación para determinar qué oferta logr
 Cada oferta de HTML se convierte en una experiencia independiente en esa ubicación.
 
 Para obtener recomendaciones sobre cuántas combinaciones incluir y cómo revisarlas antes de iniciar la prueba, vea [Prácticas recomendadas de pruebas multivariable](/help/main/c-activities/c-multivariate-testing/best-practices.md#create).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-add-offers.md}}

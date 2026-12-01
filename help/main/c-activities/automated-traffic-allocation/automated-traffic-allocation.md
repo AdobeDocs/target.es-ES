@@ -3,6 +3,8 @@ keywords: asignación de tráfico automatizada;segmentación;aumentar recuento y
 description: Aprenda a usar una actividad [!UICONTROL Asignación automática] en [!DNL Adobe Target] que identifique un ganador entre dos o más experiencias y le reasigne automáticamente más tráfico.
 title: ¿Qué es una actividad de [!UICONTROL asignación automática]?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 2d1ddd71-2ca6-4f00-9d0c-eb25ede8fdb8
 TQID: 'https://experienceleague.adobe.com/V5ZS2vBGVilH0-4bacB4x7iQi8M6qroLe3R9LNMoVEc'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 16%
@@ -307,3 +309,5 @@ En este vídeo se explica cómo crear una prueba A/B siguiendo el flujo de traba
 * Asignar tráfico usando una división manual o una asignación automática
 
 >[!VIDEO](https://video.tv.adobe.com/v/30133?captions=spa)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

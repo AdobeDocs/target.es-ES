@@ -4,6 +4,8 @@ description: Aprenda a seleccionar una experiencia para utilizarla como control 
 title: ¿Cómo puedo usar una experiencia específica como control en una actividad de [!UICONTROL Automated Personalization]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization, Auto-Target
+role: User
+level: Intermediate, Experienced
 solution: Target,Analytics
 exl-id: a0a36ace-3cba-4d8d-9bbd-e35204ff6453
 TQID: 'https://experienceleague.adobe.com/a-lIVDWxeAi-VCp7-lLD-zaClCDCKJGfa25XMKF0vZA'
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '801'
 ht-degree: 3%
@@ -96,3 +98,5 @@ Especificar una experiencia específica como control proporciona al tráfico per
 1. Continúe con la página **[!UICONTROL Objetivos y configuración]**.
 
 Una vez que la actividad está activa, sus informes comparan el tráfico personalizado con la experiencia de control seleccionada. Revise las [consideraciones](#considerations) antes de cambiar una actividad en directo, ya que algunos cambios restablecen automáticamente el control a las experiencias servidas aleatoriamente.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

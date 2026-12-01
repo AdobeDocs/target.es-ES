@@ -4,6 +4,7 @@ description: Realice las primeras tareas que los administradores de Adobe Target
 title: ¿Dónde Empiezo A Administrar [!DNL Target]?
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: b60236da-20ae-4bab-b261-6a33d2f70e23
 TQID: 'https://experienceleague.adobe.com/GfadY-knTwzXCB-n1AZ9u3PtoAyJokn1OXu3elRhgXk'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 9%
@@ -93,3 +94,5 @@ Luego puede configurar usuarios para [!DNL Target Standard] o [!DNL Target Premi
 **A partir del 22 de abril de 2025**: Solo los administradores de [!UICONTROL productos] y [!UICONTROL soluciones] pueden actualizar la configuración en las secciones de [[!UICONTROL Administración]](/help/main/administrating-target/administrating-target.md), independientemente de sus roles en [!DNL Target] espacios de trabajo. Los usuarios sin este permiso tienen acceso de solo lectura a las secciones [!UICONTROL Administración].
 
 Este cambio mejora el control de la organización sobre la configuración de la instancia [!DNL Target] y ayuda a evitar actualizaciones accidentales que podrían afectar a la entrega de la actividad en los equipos de prueba y personalización.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-start-target.md}}

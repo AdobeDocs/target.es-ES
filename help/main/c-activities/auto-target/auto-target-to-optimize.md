@@ -4,6 +4,8 @@ description: Descubra cómo una actividad de [!UICONTROL Segmentación automáti
 title: ¿Qué es una actividad de [!UICONTROL Segmentación automática]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: 59ca30dc-45a0-4129-b832-84e1132d3b69
 TQID: 'https://experienceleague.adobe.com/uKmfIlOcT-tZgOjuvERXuif-Y5-2Jw3prtPbuBjv1is'
 product_v2:
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -168,3 +170,5 @@ Las siguientes reglas generales ayudan a comprender los requisitos de tráfico:
 **[!UICONTROL Segmentación automática]** también proporciona un amplio marco de pruebas en línea. El método multi-armed bandit forma parte de un marco de pruebas en línea más amplio que permite a [!DNL Adobe] científicos e investigadores de datos comprender los beneficios de sus continuas mejoras en condiciones reales. En el futuro, este banco de pruebas permitirá que [!DNL Adobe] abra su plataforma de aprendizaje automático a clientes expertos en datos para que puedan incorporar sus propios modelos y aumentar los modelos de [!DNL Target].
 
 Para obtener más información sobre los informes, consulte [Informes y segmentación automática](/help/main/c-activities/auto-target/reporting-and-auto-target.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-to-optimize.md}}

@@ -3,6 +3,8 @@ keywords: Target;informes;configuración de informes;pedidos extremos;valores ex
 description: Aprenda a excluir los valores extremos de los informes que se ven afectados en Adobe [!DNL Target], de modo que algunos pedidos inusuales no afecten a los resultados de la actividad.
 title: ¿Cómo se excluyen los valores extremos en los informes?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: fd2d0c18-62c0-41e0-800c-b2ae123f0e74
 TQID: 'https://experienceleague.adobe.com/yQtG4u-sLVJ66PezWW9ZgmY8ZuK177m-hLdQq-zlmfI'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '336'
 ht-degree: 53%
@@ -42,3 +44,5 @@ Cuando se marca un valor como extremo, su valor se reemplaza por el valor de ped
 
 1. Deslice el botón de alternancia **[!UICONTROL Excluir valores extremos]** a la posición &quot;activado&quot; u &quot;desactivado&quot;, según desee.
 1. Haga clic en **[!UICONTROL Guardar]**.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

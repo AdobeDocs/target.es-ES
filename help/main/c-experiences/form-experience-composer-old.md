@@ -3,6 +3,8 @@ keywords: compositor de experiencias basadas en formularios;compositor basado en
 description: Aprenda a utilizar el Compositor de experiencias basadas en formularios de Adobe [!DNL Target] para la creación de experiencias no visuales. Utilice este compositor cuando el VEC no esté disponible o su uso no sea práctico.
 title: ¿Cómo utilizo el Compositor de experiencias basadas en formularios?
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: b39680ca-97f2-4fca-8fdd-bea7ed8010de
     internal-label: Form based Experience Composer
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '890'
 ht-degree: 39%

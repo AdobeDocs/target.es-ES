@@ -4,6 +4,8 @@ description: Aprenda a definir secuencias de hasta cinco criterios para ejercer 
 title: ¿Cómo se crean secuencias de criterios en Recommendations?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 5366c86c-7685-478b-a621-9b3f24296ab7
 TQID: 'https://experienceleague.adobe.com/dxO5cKxesTxgzZyfcvydQUlSq4TAgFN0ztT5VIe1WKU'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 8%
@@ -103,3 +105,5 @@ Los siguientes pasos suponen que se accede a la pantalla **[!UICONTROL Crear sec
 La secuencia de criterios se muestra en la lista **[!UICONTROL Criterios]**.
 
 Para obtener más información acerca de las opciones de lógica de recomendación, vea [Introducción a los criterios](/help/main/c-recommendations/c-algorithms/algorithms.md).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-criteria-sequence.md}}

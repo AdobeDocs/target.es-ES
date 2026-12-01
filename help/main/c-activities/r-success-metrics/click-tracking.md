@@ -3,6 +3,8 @@ keywords: Rastreo de clics;rastrear clics;clics;AppMeasurement
 description: Descubra cómo [!DNL Adobe Target] le permite rastrear clics en cualquier elemento como una métrica de éxito.
 title: ¿Qué es el rastreo de clics?
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 9181424b-179e-49fc-b760-b764a0c3458a
 TQID: 'https://experienceleague.adobe.com/Nk1MANDrtYMHmUQfcJi-gT-HoW1j--sikurxSloM2LU'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 50%
@@ -151,3 +153,5 @@ Este vídeo contiene información sobre la creación de métricas de éxito del 
 * Compilar una métrica para el rastreo de clics
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507818?captions=spa)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

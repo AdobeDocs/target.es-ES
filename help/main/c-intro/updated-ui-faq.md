@@ -3,6 +3,8 @@ keywords: interfaz de usuario de target;interfaz de usuario;iu;preguntas más fr
 description: Preguntas y respuestas acerca de la interfaz de usuario de [!DNL Target]t actualizada.
 title: ¿Dónde puedo encontrar preguntas frecuentes acerca de la interfaz de usuario de [!DNL Target] actualizada?
 feature: Overview
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 75db4791-ca51-472d-99dd-583f7a74b222
 TQID: 'https://experienceleague.adobe.com/yMMNq7GL-lvpzJL9nw9mPm8QHmp0A0hgDK3spB1Z2r0'
 product_v2:
@@ -33,7 +35,7 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2022'
 ht-degree: 1%
@@ -268,3 +270,5 @@ La integración de [!DNL Adobe Analytics] (AA) o [!DNL Customer Journey Analytic
 * Validar la recopilación de datos y la configuración de atribución
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-updated-ui-faq.md}}

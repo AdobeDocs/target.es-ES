@@ -3,6 +3,8 @@ keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;intr
 description: Ha creado su primera actividad en Adobe Target. ¿Cuál es el siguiente paso? Utilice este artículo para buscar vínculos a recursos adicionales, tutoriales de aprendizaje y vídeos explicativos.
 title: ¿Dónde puedo encontrar recursos adicionales para utilizar Target de forma más eficaz?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 76bd62e6-07fa-40b9-9d81-529a825500fb
 TQID: 'https://experienceleague.adobe.com/gnPAfU7eUX1v-Ku2KYzbn4l1SNqdLLtwcnpbVbiyrQM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '708'
 ht-degree: 77%
@@ -68,3 +70,5 @@ Hemos compilado una lista organizada de información valiosa para ayudarle a obt
 * **Experience League**: descubra las guías, los eventos y el aprendizaje que necesita para poner en marcha su empresa de experiencias, conectarse a la comunidad de Target y encontrar las respuestas que busca. Consulte la [Página principal de Adobe Experience League](https://experienceleague.adobe.com/es?lang=es#home).
 * **Certificación de Adobe Target**: Obtenga el estado certificado por Adobe con nuevos exámenes de Adobe Target. Programe un examen aquí o cursos de aprendizaje. Consulte [Aprendizaje y certificación](/help/main/c-intro/training-and-certification.md).
 * **Notas de la versión de Adobe Target**: Información sobre funciones, mejoras y correcciones de cada versión de [!DNL Target Standard] y [!DNL Target Premium]. Además, también se incluyen notas de la versión de la API de Target, el SDK, la biblioteca JavaScript (at.js) y otros cambios de plataforma, cuando corresponda. Consulte [Notas de la versión de Target (actual)](/help/main/r-release-notes/release-notes.md).
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: opciones del compositor de experiencias visuales;opciones del compositor de experiencias;opciones de experiencia;decisión de ofertas;Offer decisioning;ajo;optimizador de recorridos
-description: Aprenda a agregar una decisión de oferta creada en  [!DNL Adobe Journey Optimizer]  a una actividad.
+description: Obtenga información sobre cómo agregar una decisión de oferta creada en [!DNL Adobe Journey Optimizer] a una actividad.
 title: ¿Cómo Se Utilizan Las Decisiones De Oferta?
 feature: Integrations
+role: User
+level: Intermediate
 exl-id: cec46d5c-bb5e-4cc9-8785-370f158d3f8e
 badge: label="Heredado" type="Informative"
 TQID: https://experienceleague.adobe.com/xEae4As4rNbPv-an3Iu8PCMzxftSAmN4iu0PEq6VDFQ
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7ececdaa52eb07e65f62723a09961f1471921e1a
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 1018
-ht-degree: 3%
-
+source-wordcount: '1019'
+ht-degree: 4%
 ---
-
 # Uso de decisiones de oferta
 
 Use [!DNL Adobe Target] con [!DNL Adobe Journey Optimizer] decisiones de oferta para determinar y entregar la siguiente mejor oferta para sus visitantes en la web y dispositivos móviles.
@@ -129,3 +129,5 @@ Tenga en cuenta la siguiente información al trabajar con decisiones de oferta:
 * Los informes de [!DNL Target] no proporcionan informes de nivel de decisión de oferta.
 
 * La visualización de [vínculos de control de calidad](/help/main/c-activities/c-activity-qa/activity-qa.md) para [!DNL Target] experiencias que contienen decisiones de oferta afecta al límite de frecuencia establecido en [!DNL Adobe Journey Optimizer] para esas decisiones de oferta.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-offer-decision.md}}

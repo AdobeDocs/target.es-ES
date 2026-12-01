@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;errores;inconvenientes;error;inconvenientes;relevancia;g
 description: Aprenda a evitar los inconvenientes y errores más comunes que las empresas cometen al realizar pruebas A/B en [!DNL Adobe Target] y otras soluciones de pruebas.
 title: ¿Cómo evito errores comunes de pruebas A/B?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: db085819-1a85-4936-bdc9-7501cf9b26ce
 TQID: 'https://experienceleague.adobe.com/w5ICZthuuhm1Czd2-xKv6Ud4CZR9rhSKNPCBgchB-QQ'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%
@@ -222,3 +224,5 @@ Los pasos siguientes sirven para evitar estos escollos y lograr mejores resultad
 * Calcule el tamaño de la muestra (número de visitantes) antes de que iniciar la prueba.
 * Antes de detener la prueba, espere a que se llegue al tamaño de la muestra calculado.
 * Ajuste el nivel de confianza al realizar la segmentación posterior a la prueba o al evaluar más de una alternativa, por ejemplo, mediante la corrección de Bonferroni.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

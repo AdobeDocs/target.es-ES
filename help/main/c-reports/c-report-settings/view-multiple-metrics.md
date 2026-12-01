@@ -3,6 +3,8 @@ keywords: Target;informes;configuración de informes;varias métricas;métricas 
 description: Obtenga información sobre cómo seleccionar varias métricas para verlas en un informe mediante Adobe Target.
 title: ¿Cómo puedo ver varias métricas en un informe?
 feature: Reports
+role: User
+level: Beginner
 exl-id: 8d8aedd8-4583-4131-8ae0-df14e071940a
 TQID: 'https://experienceleague.adobe.com/mXLlrS1wwfISfxWxq2c-sMDJP1vqxQjbqM-DsLJK9bY'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '439'
 ht-degree: 55%
@@ -55,3 +57,5 @@ Tenga en cuenta la siguiente información cuando trabaje con varias métricas en
    Solo puede expandir una métrica/coluna a la vez. Vuelva a hacer clic en la flecha para contraer las columnas.
 
 1. (Condicional) Mientras ve el informe en la [!UICONTROL vista de gráfico], puede seleccionar métricas individuales para mostrar en la lista desplegable.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-view-multiple-metrics.md}}

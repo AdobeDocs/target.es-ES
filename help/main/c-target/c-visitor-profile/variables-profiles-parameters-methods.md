@@ -1,8 +1,10 @@
 ---
 keywords: variables;perfiles;parámetros;perfiles integrados;métodos;variables de url;perfiles geográficos;perfiles de terceros;variables de mbox;variables de campaña;atributos de cliente
 description: Vea una lista de varios perfiles, variables y parámetros que son útiles en los scripts de perfil en Adobe Target.
-title: ¿Qué perfiles, variables y parámetros se usan en  [!DNL Target]?
+title: ¿Qué perfiles, variables y parámetros se usan en [!DNL Target]?
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # Glosario de perfiles y variables
 
 Esta página contiene una lista de perfiles, variables y parámetros que son útiles en los scripts de perfil.
@@ -116,3 +116,5 @@ Esta página contiene una lista de perfiles, variables y parámetros que son út
 Se puede hacer referencia a los atributos del cliente en las secuencias de comandos de perfil con el formato `crs.get('<Datasource Name>.<Attribute name>')`.
 
 Estos atributos también están disponibles como tokens en secuencias de comandos de perfil y directamente en ofertas sin que resulte necesario requerir primero una secuencia de comandos de perfil. El token debe tener el siguiente formato: `${crs.datasourceName.attributeName}`. Tenga en cuenta que los espacios en `datasourceName` deben eliminarse de cualquier llamada de API.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-variables-profiles-parameters-methods.md}}

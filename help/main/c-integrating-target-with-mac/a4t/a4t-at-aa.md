@@ -3,6 +3,8 @@ keywords: a4t;A4T;Analytics como fuente de informes para Target;analytics para T
 description: Aprenda a crear actividades de [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática] en [!DNL Target] que usen [!DNL Analytics] como fuente de informes (A4T).
 title: ¿Admite A4T actividades de [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática]?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 3302f26d-c445-4779-8435-be142d5cea8c
 TQID: 'https://experienceleague.adobe.com/VVbjMp7jYDyslZ8ubn8ntPufLK8nKGI9k3ZGh1DLWWs'
 product_v2:
@@ -35,7 +37,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1511'
 ht-degree: 6%
@@ -180,3 +182,4 @@ Este tutorial lo guiará por las modificaciones recomendadas para analizar las a
 Para obtener más información, consulte [Cómo configurar informes de A4T en Analysis Workspace para actividades de segmentación automática](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=es){target=_blank} en *Tutoriales de Adobe Target*.
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

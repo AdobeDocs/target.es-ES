@@ -3,6 +3,8 @@ keywords: público;inclinación;atributo de perfil;comparar;comparación;crear p
 description: Obtenga información sobre cómo definir una audiencia para comparar dos atributos de perfil.
 title: ¿Puedo comparar dos atributos de perfil para usarlos en audiencias?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 033e90f1-5a05-4fce-a520-68826860a908
 TQID: https://experienceleague.adobe.com/ri17ME4xHa-HoBjcwOg4fnG7QwIoy2r9Pa3-tB-ECJ8
 product_v2:
@@ -18,13 +20,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 444
+source-wordcount: '444'
 ht-degree: 55%
-
 ---
-
 # Crear un público de comparación de atributos de perfil
 
 Defina una audiencia en [!DNL Adobe Target] para comparar dos atributos de perfil para su [biblioteca de audiencias](/help/main/c-target/c-audiences/audiences.md) o en una [audiencia solo de actividad](/help/main/c-target/creating-activity-only-audience.md). Mediante operadores como mayor que, menor que o igual a, defina un público que compare de forma dinámica el valor de dos atributos de perfil diferentes.
@@ -80,3 +80,5 @@ Para obtener más información, consulte [Métodos para obtener datos en Target]
 Vea el siguiente vídeo para obtener más información y ver un caso en el que podría utilizar esta función:
 
 >[!VIDEO](https://video.tv.adobe.com/v/328109?captions=spa)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

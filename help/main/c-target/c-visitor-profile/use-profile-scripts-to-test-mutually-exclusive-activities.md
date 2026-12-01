@@ -1,8 +1,10 @@
 ---
 keywords: Script de perfil;atributos de script de perfil;actividades mutuamente exclusivas
-description: Aprenda a utilizar los atributos de perfil para configurar pruebas en Adobe [!DNL Target] que comparan varias actividades pero que no permiten que los mismos visitantes participen en cada actividad.
+description: Aprenda a utilizar atributos de perfil para configurar pruebas en Adobe [!DNL Target] que comparen varias actividades pero que no permitan que los mismos visitantes participen en cada actividad.
 title: ¿Puedo usar scripts de perfil para probar actividades mutuamente exclusivas?
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: b0b23887-3339-411e-9f5c-64f9d1ba778c
 TQID: https://experienceleague.adobe.com/9BA1U7UXUyrBWjUohZpXj-v-O-DepEISMFgkaDnVuPU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 708
-ht-degree: 73%
-
+source-wordcount: '709'
+ht-degree: 72%
 ---
-
 # Uso de scripts de perfil para probar actividades mutuamente exclusivas
 
 Puede usar atributos de perfil en [!DNL Adobe Target] para configurar pruebas que comparen dos o más actividades pero que no permitan que los mismos visitantes participen en cada actividad.
@@ -108,3 +108,5 @@ if (!user.get('threegroups')) {
     } 
 }
 ```
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-use-profile-scripts-to-test-mutually-exclusive-activities.md}}

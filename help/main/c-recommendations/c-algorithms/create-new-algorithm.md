@@ -4,6 +4,8 @@ description: Aprenda a crear criterios que controlen el contenido de sus activid
 title: ¿Cómo creo [!UICONTROL criterios] en [!DNL Recommendations]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 3f4f59b2-6637-4c33-bf17-bff11bef7173
 TQID: 'https://experienceleague.adobe.com/r9FWgHWw6NX1CmhqI-7MLoamNFDepeCq1bpiJ8eyISM'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2840'
 ht-degree: 17%
@@ -283,3 +285,5 @@ Por ejemplo, se puede aplicar una ponderación más alta a los artículos en ven
 Cuando termine, haga clic en **[!UICONTROL Crear]**.
 
 Cuando se crea una nueva actividad de **[!UICONTROL Recommendations]** o se edita una existente, la casilla de verificación **[!UICONTROL Guardar criterios para más adelante]** está seleccionada de forma predeterminada. Para evitar el uso de criterios en otras actividades, desactive la casilla de verificación antes de guardar.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-new-algorithm.md}}

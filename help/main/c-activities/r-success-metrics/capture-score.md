@@ -3,6 +3,8 @@ keywords: puntuación de captación;puntuación
 description: Obtenga información acerca de la métrica de participación Puntuación de captación en Adobe [!DNL Target] que calcula una puntuación acumulada basada en el valor asignado a páginas visitadas del sitio.
 title: ¿Qué es la métrica Puntuación de captación?
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%
@@ -75,3 +77,5 @@ Se recomienda asignar valores en la solicitud [!DNL Target]. Este método permit
 Puede combinar ambos métodos, pero esto dará como resultado una puntuación mayor de la esperada. Por ejemplo, asigne un valor de 10 a cada una de las tres solicitudes [!DNL Target] y ninguna puntuación a una cuarta solicitud. A continuación, pase el parámetro de dirección URL `?mboxPageValue=5`. La puntuación de página es 50: 30 para las tres solicitudes con valores asignados, más 20 para el parámetro de URL (5 para cada una de las cuatro solicitudes de la página).
 
 También puede pasar valores negativos en determinadas páginas que le cuesten dinero o que no sean adecuadas para que las vea un visitante. Los valores negativos también afectan a la puntuación general. Esta técnica se puede utilizar en una página a la que los visitantes llegan desde un anuncio para saber cuánto fue el CPC. También se puede utilizar en una página de soporte o de contacto, donde los visitantes pueden llamar o solicitar ayuda.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-capture-score.md}}

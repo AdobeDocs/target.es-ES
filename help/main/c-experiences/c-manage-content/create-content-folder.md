@@ -1,8 +1,10 @@
 ---
 keywords: contenido;activos;carpeta;crear carpeta;mover carpeta;copiar carpeta;eliminar carpeta;descargar carpeta
-description: ¿Cómo se crean carpetas en la biblioteca [!UICONTROL Ofertas]?
-title: Aprenda a crear carpetas en la biblioteca [!UICONTROL Ofertas] para guardar ofertas de código e imagen, así como otras carpetas.
+description: Aprenda a crear carpetas en la biblioteca [!UICONTROL Ofertas] para albergar ofertas de código, ofertas de imágenes y otras carpetas.
+title: Creación de carpetas de ofertas
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 64d1a24a-5ce1-4f64-9ff2-1c2f13a112bb
 TQID: 'https://experienceleague.adobe.com/Z-iggfiOB-GEAhHr-J-IpK6qD9T-TGoASkVwcVMP3oY'
 product_v2:
@@ -17,51 +19,57 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
-source-wordcount: '291'
-ht-degree: 6%
+source-wordcount: '321'
+ht-degree: 4%
 ---
-# Creación de carpetas de ofertas
+# Creación de carpetas de ofertas {#create-offer-folders}
 
-Cree carpetas en la biblioteca [!DNL Adobe Target] [!UICONTROL Oferta] para albergar ofertas de código y ofertas de imagen. También puede crear carpetas para crear una estructura de subcarpetas.
+>[!BEGINSHADEBOX]
 
-El proceso de creación de carpetas para ofertas de código y ofertas de imagen difiere ligeramente. Las secciones siguientes contienen más información.
+**En esta página:** Aprenda a crear carpetas en la biblioteca [!UICONTROL Ofertas] de [!DNL Adobe Target] para organizar ofertas de código, ofertas de imágenes y otras carpetas.
+
+>[!ENDSHADEBOX]
+
+Las carpetas de la biblioteca [!UICONTROL Ofertas] contienen ofertas de código y ofertas de imagen. Una carpeta también puede contener otras carpetas, lo que crea una estructura de subcarpetas.
+
+Las ofertas de código y las ofertas de imagen utilizan pasos ligeramente diferentes, que se describen en las secciones siguientes.
 
 ## [!UICONTROL Oferta de código] carpetas
 
-1. Haga clic en **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]**.
+Las carpetas de ofertas de código organizan las ofertas de código de la ficha [!UICONTROL Ofertas de código]. Para crear uno:
 
+1. Haga clic en **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]**.
 1. Haga clic en **[!UICONTROL Crear carpeta]**.
 
-1. Proporcione un nombre descriptivo para la carpeta.
+![Página de ofertas](assets/offers-1.png)
 
-1. (Condicional) Si tiene una cuenta de [Target Premium](/help/main/c-intro/intro.md#premium) y usa [espacios de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC), seleccione un espacio de trabajo.
-
+1. Escriba un nombre que describa la carpeta.
+1. (Condicional) Cuando la cuenta sea [Target Premium](/help/main/c-intro/intro.md#premium) y use [espacios de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), seleccione el espacio de trabajo de la carpeta.
 1. Haga clic en **[!UICONTROL Crear]**.
 
-Para obtener información sobre las tareas que puede realizar en ofertas y carpetas, consulte [Trabajar con contenido en la biblioteca de recursos](/help/main/c-experiences/c-manage-content/assets-working.md).
+Para ver las tareas disponibles en ofertas y carpetas, consulte [Trabajar con contenido en la biblioteca](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 ## [!UICONTROL Oferta de imagen] carpetas
 
+Las carpetas de ofertas de imágenes organizan las ofertas de imágenes de la ficha [!UICONTROL Ofertas de imágenes]. Para crear uno:
+
 1. Haga clic en **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de imágenes]**.
-
 1. Haga clic en **[!UICONTROL Crear]** > **[!UICONTROL Carpeta]**.
+1. Escriba un **[!UICONTROL Título]** que describa la carpeta, por ejemplo, el tipo de contenido que contiene.
 
-1. Especifique un **[!UICONTROL Título]** descriptivo para la carpeta.
+   El título no puede contener ninguno de los siguientes caracteres: signo de porcentaje `%`, barra diagonal `/`, barra diagonal inversa `\`, dos puntos `:`, asterisco `*`, signo de interrogación `?`, comillas dobles `"`, corchetes `[` y `]`, signo más `+`, barra vertical `|`, punto `.`, signo de número `#`, llaves `{` y `}`, acento circunflejo `^` o punto y coma `;`. Un guión ( `-`) puede reemplazar cualquiera de estos caracteres.
 
-   Por ejemplo, puede incluir el tipo de contenido que contiene.
-
-   El nombre no puede contener los siguientes caracteres: Signo de porcentaje `%`, Barra diagonal `/`, Barra invertida `\`, Dos puntos `:`, Asterisco `*`, Signo de interrogación `?`, Comillas dobles `"`, Corchete `[`, Corchete `]`, Signo más: `+`, Barra vertical: `|`, Punto: `.`, Signo de número: `#`, Llave: `{`, Llave `}`, Acento circunflejo invertido `^` o Punto y Punto y coma `;`. Puede usar un guión (`- `) en lugar de estos caracteres.
-
-1. (Opcional) Especifique un **[!UICONTROL Nombre]** descriptivo.
-1. (Opcional) Seleccione **[!UICONTROL Privada]** para especificar que la carpeta es privada y que solo usted pueda verla y ver su contenido.
-1. (Opcional) Seleccione **[!UICONTROL Se puede volver a ordenar en la vista de lista]** para especificar que usted y otros usuarios puedan reordenar la posición de la carpeta en la [!UICONTROL vista de lista].
-
+1. (Opcional) Escriba un **[!UICONTROL Nombre]** para la carpeta.
+1. (Opcional) Seleccione **[!UICONTROL Privado]** para que la carpeta y su contenido solo sean visibles para su creador.
+1. (Opcional) Seleccione **[!UICONTROL Se puede volver a ordenar en la vista de lista]** para permitir que su creador y otros cambien la posición de la carpeta en la [!UICONTROL vista de lista].
 1. Haga clic en **[!UICONTROL Crear]**.
 
 >[!NOTE]
 >
 >Las ofertas de imágenes no forman parte del modelo [Permisos de usuario de Enterprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
 
-Para obtener información sobre las tareas que puede realizar en ofertas y carpetas, consulte [Trabajar con contenido en la biblioteca de recursos](/help/main/c-experiences/c-manage-content/assets-working.md).
+Para ver las tareas disponibles en ofertas y carpetas, consulte [Trabajar con contenido en la biblioteca](/help/main/c-experiences/c-manage-content/assets-working.md).
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-content-folder.md}}

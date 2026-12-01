@@ -3,6 +3,8 @@ keywords: vec;compositor de experiencias visuales; vec;iframe;extensión;explora
 description: Descubra por qué algunos sitios web podrían no abrirse de forma fiable en el [!UICONTROL Compositor de experiencias visuales] (VEC). La extensión de explorador [!UICONTROL Ayuda de edición visual] le permite cargar sitios web de forma fiable dentro del VEC.
 title: ¿Cómo utilizo la extensión [!UICONTROL Ayuda de edición visual]?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: e5aeb8b9-fab5-4ad4-882e-2106d2c9daab
 TQID: 'https://experienceleague.adobe.com/wUWUT-FvVIAo52PDaBMfmT7vxv8VOR71hSGhxFvylus'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -107,3 +109,5 @@ La extensión solo se activa cuando el sitio web se carga dentro de un iFrame en
 Cuando se carga un sitio web dentro de un iFrame en [!DNL Adobe] productos ([!DNL Target], [!DNL AJO]), la extensión inserta código que está empaquetado con la extensión en el sitio web y descarga archivos de ayuda de la CDN [!DNL Adobe] para habilitar la creación visual.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-visual-editing-helper-extension.md}}

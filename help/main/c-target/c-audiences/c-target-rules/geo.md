@@ -1,8 +1,10 @@
 ---
 keywords: segmentación;a4t;segmentación geográfica;geografía;precisión de segmentación geográfica;país;estado;ciudad;código postal;dma;operador de telefonía móvil;códigos de ciudad;códigos regionales;códigos de país;códigos de metro;scripts de perfil;scripts de perfil de segmentación geográfica;segmentación geográfica móvil
-description: Aprenda a crear audiencias en  [!DNL Adobe Target]  para segmentar usuarios según su ubicación geográfica.
+description: Aprenda a crear audiencias en [!DNL Adobe Target] para segmentar usuarios según su ubicación geográfica.
 title: ¿Puedo segmentar visitantes según la ubicación?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U
@@ -19,13 +21,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1078
+source-wordcount: '1079'
 ht-degree: 40%
-
 ---
-
 # Geografía
 
 Use audiencias en [!DNL Adobe Target] para segmentar usuarios según su ubicación geográfica.
@@ -197,3 +197,5 @@ Este vídeo contiene información sobre el uso de las categorías de audiencias.
 * Definir categorías de audiencias
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

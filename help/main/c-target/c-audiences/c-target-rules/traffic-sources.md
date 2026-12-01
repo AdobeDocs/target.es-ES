@@ -1,8 +1,10 @@
 ---
 keywords: Segmentación;fuentes de tráfico;fuentes de tráfico de Target;motor de búsqueda Target;motor de búsqueda;página de destino;página de destino Target;página de destino de referencia
-description: Aprenda a crear audiencias en Adobe [!DNL Target]  para segmentar visitantes en función del motor de búsqueda o de la página de aterrizaje que les lleve a su sitio.
+description: Aprenda a crear audiencias en Adobe [!DNL Target] para segmentar visitantes en función del motor de búsqueda o de la página de aterrizaje que les lleve a su sitio.
 title: ¿Puedo segmentar visitantes según el motor de búsqueda o el sitio de referencia?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 61902d29-36ea-4d9a-8650-f6f6690a545b
 TQID: https://experienceleague.adobe.com/rRGb2gG1f43Y3lapuZlQMdVYx7cc-fe1IMCjLS2km5I
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 267
+source-wordcount: '268'
 ht-degree: 51%
-
 ---
-
 # Informe de
 
 Cree audiencias en [!DNL Adobe Target] para segmentar visitantes en función del motor de búsqueda o de la página de aterrizaje que les lleve a su sitio.
@@ -61,3 +61,5 @@ Este vídeo contiene información sobre el uso de las categorías de audiencias.
 * Definir categorías de audiencias
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

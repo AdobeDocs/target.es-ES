@@ -3,6 +3,8 @@ keywords: customer recorrido analytics;customer recorrido analytics for target;f
 description: Use los informes de [!DNL Target] en [!DNL Adobe Customer Journey Analytics] para crear actividades basadas en [!DNL Customer Journey Analytics] métricas de conversión y segmentos de audiencia y use [!DNL Customer Journey Analytics] informes para examinar los resultados.
 title: ¿Qué es el informe de [!DNL Target] en [!DNL Adobe Customer Journey Analytics]?
 feature: Integrations
+role: User, Admin
+level: Intermediate, Experienced
 exl-id: 67b20bf6-ffbe-4220-9455-cb3886bb9227
 TQID: https://experienceleague.adobe.com/bEwtqdwOsXyDbBUdxZKMl3I3LLTgxdxURvXjrfco-WI
 product_v2:
@@ -35,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea519da13a7a2e5dad0ea5303980347489b824df
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1935'
 ht-degree: 20%
@@ -229,3 +231,5 @@ Una vez que la actividad esté activa y complete la configuración de conexión 
    ![Experimentación](/help/main/c-integrating-target-with-mac/cja/assets/experimentation.png)
 
 Si el panel [!UICONTROL Experimentación] muestra 0 para las columnas de la métrica de éxito [!UICONTROL Conversión], [!UICONTROL Alza] y [!UICONTROL Confianza], es posible que la métrica de éxito no se produzca en el mismo evento que la actividad [!DNL Target]. Revise si [persistence](#set-up-data-views) está habilitado para sus dimensiones [!DNL Target] y si es apropiado para su caso de uso. Para obtener más información, consulte [Persistencia](https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-cja-target-reporting-in-cja.md}}

@@ -3,6 +3,8 @@ keywords: vídeos de aprendizaje;YouTube;vídeos;aprendizaje en vídeo;tutorial;
 description: Vea vídeos de formación para sacarle el máximo partido a [!DNL Target] Standard y [!DNL Target] Premium.
 title: ¿Dónde puedo encontrar [!DNL Target] vídeos de aprendizaje?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 649eaf48-210c-4192-b727-53f0d146a1e2
 TQID: 'https://experienceleague.adobe.com/-jBPe4kOv1SBOEooHqskLy5s0DC5PiAGMTEjk4SkLCs'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '164'
 ht-degree: 85%

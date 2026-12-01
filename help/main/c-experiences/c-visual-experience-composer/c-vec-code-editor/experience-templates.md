@@ -3,6 +3,8 @@ keywords: plantilla de experiencia;código personalizado;banner;lightbox;carruse
 description: Aprenda a utilizar las plantillas de experiencia, que son muestras precodificadas con entradas configurables que se utilizan para ejecutar casos de uso habituales para expertos en marketing en Adobe Target.
 title: ¿Qué plantillas de experiencia están disponibles en Target?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate
 exl-id: 83bee583-656f-47d4-8892-e41b6629696f
 TQID: 'https://experienceleague.adobe.com/0FXZ1swtrMyiz9mT8tvb9VIQxIIXsBrW0HelZ3sygm8'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '701'
 ht-degree: 21%
@@ -78,3 +80,5 @@ La [plantilla de experiencia Lightbox](https://github.com/Adobe-Marketing-Cloud/
 La [plantilla de experiencia Cinta](https://github.com/Adobe-Marketing-Cloud/target-experience-templates/tree/master/ribbon) es una cinta con una anchura del 100% que se inserta en la parte superior de la página web. Por lo general, se utiliza para indicar una venta flash, envío gratuito, un evento de seguridad o meteorológico u otro anuncio importante.
 
 ![Plantilla de cinta de opciones: una cinta de ancho completo en la parte superior de la página con el texto Ver la promoción que estamos ejecutando](assets/exp-template-ribbon.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-experience-templates.md}}

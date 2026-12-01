@@ -4,6 +4,7 @@ description: Información sobre la resolución de problemas de la administració
 title: ¿Cómo puedo solucionar problemas con la administración de usuarios?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 4848b811-04f8-4857-8309-f5d3f9086197
 TQID: 'https://experienceleague.adobe.com/EnqgqdxG6QiRrLCzhgq2oErL-PNsHBcXRfMbp094cxI'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 085b75c108111c88655413dfa343979e1e1483ff
 workflow-type: tm+mt
 source-wordcount: '84'
 ht-degree: 64%
@@ -34,3 +35,4 @@ Información sobre la resolución de problemas de la administración de usuarios
 ## He invitado a un usuario a Target, pero su nombre no aparece en la lista Usuarios (Administración > Usuarios). {#section_13A1A9697BA44537BA569C81CF136160}
 
 No verá el nombre del usuario nuevo en la página [!UICONTROL Usuarios] hasta que el usuario inicie sesión con la cuenta de Adobe Experience Cloud y luego inicie sesión en [!DNL Target Standard/Premium].
+

@@ -3,6 +3,8 @@ keywords: Preguntas Más Frecuentes, Preguntas Más Frecuentes, Analytics Para T
 description: Encuentre preguntas más frecuentes sobre cómo compartir métricas, audiencias e informes al usar Analytics para [!DNL Target] (A4T). A4T le permite utilizar los informes de Analytics para las actividades de Adobe [!DNL Target].
 title: ¿Dónde puede encontrar preguntas frecuentes sobre uso compartido de métricas, audiencias e informes en A4T?
 feature: Analytics for Target (A4T)
+role: User, Admin
+level: Intermediate
 exl-id: 59084e19-dfac-4796-a0b4-1da27ca9d43a
 TQID: 'https://experienceleague.adobe.com/eCcPdeeOZ2h9wDrkT-wZxN2meh5dD0QW9rNsQU1ytLA'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '250'
 ht-degree: 65%

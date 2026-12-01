@@ -3,6 +3,8 @@ keywords: mbox;mbox3rdPartyId;sincronización de perfiles;sinc. de perfiles;PCID
 description: Aprenda a utilizar el mbox3rdPartyId, que es el ID de visitante de su organización, como el ID de pertenencia o el programa de lealtad de su organización.
 title: ¿Cómo utilizo la sincronización de perfiles en tiempo real para mbox3rdPartyId?
 feature: Audiences
+role: Developer
+level: Intermediate, Experienced
 exl-id: ed409225-fa35-49da-87d1-1770221f2ae0
 TQID: https://experienceleague.adobe.com/72tenrUdLD52p36hO1O70-zhr1Cg0jTVLfKXUR7iNhU
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '742'
 ht-degree: 78%
@@ -80,3 +82,4 @@ Cuando el visitante cierra sesión, se conserva el perfil combinado.
   >
   >Si debe usar ambos métodos de forma intercambiable, asegúrese de que el primer identificador de la lista usado por `setCustomerID`/`customerIds` sea el que usa `thirdPartyId`/`mbox3rdPartyId` y viceversa.
 
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-3rd-party-id.md}}

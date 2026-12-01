@@ -3,6 +3,8 @@ keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;intr
 description: Obtenga información sobre un proceso de mostrado de seis pasos con el que podrá mejorar sus ideas de prueba y personalización antes de crear actividades en Adobe Target.
 title: ¿Cómo puedo desarrollar mis ideas de prueba y personalización?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 1f1af086-70bf-43ab-80aa-36d98d8d8d8f
 TQID: 'https://experienceleague.adobe.com/jjs7B9nDwYBr7b6TYl2mG3f7wfO1pmgJSfV8NY5-UfU'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 88%
@@ -110,3 +112,5 @@ Para ello, haga lo siguiente:
 * Defina y ejecute del plan para implementar la experiencia ganadora.
 
 Por ejemplo: Si la actividad de Lightbox logró aumentar las compras de los visitantes que acceden al sitio por primera vez, es posible que desee mantener esta actividad en marcha. Asegúrese de comunicar el valor obtenido con la prueba a las partes interesadas y a los ejecutivos mediante la plantilla de resumen ejecutivo que se incluye en el kit de bienvenida. Considere también cómo puede volver a aplicar este aprendizaje; quizá pueda dirigirse a aquellos nuevos compradores con una segunda oferta para obtener más valor de cada cliente.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

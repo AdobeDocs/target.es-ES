@@ -3,6 +3,8 @@ keywords: preguntas más frecuentes;faq;analytics para target;a4T;configuración
 description: Encuentre respuestas a preguntas acerca de la configuración de actividades al usar Analytics for [!DNL Target] (A4T). A4T le permite utilizar los informes de Analytics para [!DNL Target] actividades.
 title: ¿Dónde puedo encontrar preguntas frecuentes acerca de la configuración de actividades de con A4T?
 feature: Analytics for Target (A4T)
+role: User, Admin
+level: Intermediate
 exl-id: 8a8cdbb9-89f6-4e4a-a53e-8f33adab4d61
 TQID: 'https://experienceleague.adobe.com/y4pSMxqYoXPMyrkG7ZW9XuJP-R2iVaH2OqhcXn02Vs8'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '646'
 ht-degree: 13%
@@ -97,3 +99,5 @@ Si los porcentajes no se ajustan a mitad de la actividad, siempre se envía a un
 No puede usar una métrica [!DNL Analytics] con un segmento aplicado como objetivo de optimización en una actividad [!UICONTROL Asignación automática]. Como solución alternativa, puede definir un Evento personalizado que logre el mismo objetivo y utilizarlo como métrica de objetivo de optimización.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-activity-setup.md}}

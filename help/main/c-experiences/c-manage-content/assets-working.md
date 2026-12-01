@@ -3,6 +3,8 @@ keywords: biblioteca de contenido;recursos;anotar;copiar;eliminar recurso;descar
 description: Organizar y optimizar las ofertas de código e imagen en la biblioteca [!UICONTROL Ofertas].
 title: Explorar la administración de contenido en la biblioteca [!UICONTROL Ofertas]
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 TQID: 'https://experienceleague.adobe.com/xETbt9jN1zca-gyeKLFVxPvcYEQVBJn-N1zoimiDJko'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 11%
@@ -78,3 +80,5 @@ Al ver la página [!UICONTROL Ofertas de imágenes], puede realizar las siguient
 * Puede eliminar una carpeta entera que contenga cualquier número de recursos y subcarpetas. Esta característica también está disponible en la interfaz de usuario de [!DNL Target] en la interfaz de usuario de [!DNL Adobe Experience Cloud Assets].
 * Si elimina una carpeta con un gran número de imágenes, el proceso que se ejecuta entre bastidores puede tardar varios minutos antes de que la interfaz de usuario se actualice para mostrar el estado final. La cantidad de tiempo necesaria es una función del número de imágenes, no del tamaño de estas. Diez minutos para 2000 imágenes sería una buena estimación. Puede continuar con otros trabajos y comprobar el estado final más tarde para verificar la eliminación.
 * Las carpetas que no estén vacías en la [!UICONTROL biblioteca de ofertas de imágenes] se pueden eliminar. Si no se hace referencia a todas las imágenes de la carpeta en ninguna actividad, se eliminará toda la carpeta y su contenido. Si se hace referencia a algunas imágenes dentro de la carpeta en cualquier actividad, se eliminan todas las imágenes sin referencia. Se conservan las imágenes y carpetas que contienen esas imágenes a las que se hace referencia.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

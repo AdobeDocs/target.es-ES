@@ -4,6 +4,7 @@ description: Descubra cómo la preocultación de contenido reduce el parpadeo al
 title: Ocultamiento previo del contenido para experiencias personalizadas
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
@@ -13,9 +14,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a12dea5df94b20aecd8bf30da62646d01b0b07fe
+source-git-commit: 97bd22453250c6025600854059d3d948781c4c63
 workflow-type: tm+mt
-source-wordcount: '591'
+source-wordcount: '594'
 ht-degree: 1%
 ---
 # Ocultamiento previo del contenido para experiencias personalizadas
@@ -32,7 +33,7 @@ Así es como funciona la preocultación de contenido, desde la cuenta predetermi
 
 1. [!DNL Target] crea un conjunto de reglas a partir de las actividades activas de [!UICONTROL Compositor de experiencias visuales] y [!UICONTROL Compositor de experiencias mejorado]. El conjunto de reglas enumera selectores y regiones que la entrega puede cambiar.
 
-   Tenga en cuenta que las actividades de [!UICONTROL Compositor basado en formularios] no son compatibles.
+   No se admiten las actividades de [!UICONTROL Compositor basado en formularios], el código personalizado y las experiencias de redireccionamiento.
 
 1. La biblioteca recupera ese conjunto de reglas de la CDN de Adobe y oculta previamente los elementos coincidentes solo mientras el contenido personalizado aún se está cargando.
 
@@ -85,3 +86,5 @@ Cuando crea o edita una actividad:
 Después de guardar y como las actividades se activan o desactivan, el conjunto de reglas se actualiza para que la ocultación previa permanezca alineada con lo que realmente se entrega, sin ediciones en el código de página para cada lanzamiento.
 
 En el lado del visitante, la biblioteca recupera ese conjunto de reglas de la CDN de Adobe en cada carga de página y preoculta los elementos coincidentes solo cuando es necesario hasta que el contenido personalizado está listo.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}

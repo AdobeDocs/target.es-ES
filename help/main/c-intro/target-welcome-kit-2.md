@@ -3,6 +3,8 @@ keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;intr
 description: Eche un vistazo general a Adobe Target. Obtenga información sobre actividades, canales, implementación, integraciones, etc. que haya disponibles.
 title: ¿Dónde puedo encontrar una introducción general de Target?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -49,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -165,3 +167,5 @@ Considere las siguientes ideas antes de pasar al siguiente capítulo: Desarrollo
 * Suponiendo que sepamos por qué algo funciona o no funciona. Suponiendo que no necesitamos probar algo. Por ejemplo, las habitaciones de hotel siempre aparecen en orden de precio de mayor a menor de manera predeterminada.
 * ¿Está actuando en función de las suposiciones? No es necesario probarlo, pues hemos comprobado los análisis. (Sí, pero puede haber más variables de lo que revela el análisis).
 * ¿O tiene mentalidad de optimización? Lo probamos todo.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

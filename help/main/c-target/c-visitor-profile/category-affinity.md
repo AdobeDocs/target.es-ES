@@ -1,8 +1,10 @@
 ---
 keywords: afinidad;afinidad de la categoría
-description: Obtenga información acerca de la afinidad de la categoría en  [!DNL Adobe Target] que captura automáticamente las categorías que visita un usuario y, a continuación, calcula la afinidad del usuario hacia la categoría para que se pueda establecer como objetivo y se le apliquen segmentos.
+description: Obtenga información acerca de la afinidad de la categoría en [!DNL Adobe Target] que captura automáticamente las categorías que visita un usuario y, a continuación, calcula la afinidad del usuario hacia la categoría para que se pueda establecer como objetivo y se le apliquen segmentos.
 title: ¿Qué Es La Afinidad De Categoría?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:
@@ -14,20 +16,18 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 880
+source-wordcount: '881'
 ht-degree: 57%
-
 ---
-
 # Afinidad de la categoría
 
 La característica de afinidad de la categoría de [!DNL Adobe Target] captura automáticamente las categorías del sitio que visita un usuario y, a continuación, calcula la afinidad del usuario por cada categoría para que se pueda establecer como objetivo y se le apliquen segmentos. La afinidad de la categoría ayuda a garantizar que el contenido se orienta a los visitantes que tienen más probabilidades de modificar esa información.
 
 ## Pasando información de afinidad de la categoría a [!DNL Target] {#section_B0C8E46EEBAC4549AD90352A47787D04}
 
-Cada vez que un usuario visite su sitio web, en la base de datos de [!DNL Target] se registrarán unos parámetros de perfil exclusivos para ese visitante. Dichos datos están unidos a la cookie del usuario. Un parámetro útil es `user.categoryId`, un parámetro de mbox asignado en una página de producto. A medida que el visitante continúa la visita, o vuelve para otra sesión, se pueden registrar las categorías de productos que un visitante concreto elige ver. También puede registrar información de categoría pasándola como el parámetro de mbox `user.categoryId` en cualquier mbox (incluido un mbox anidado), como un parámetro de URL `user.categoryId` o en [!DNL Target] parámetros de página con un mbox global. Si desea obtener más detalles, consulte a su representante de cuentas.
+Cada vez que un usuario visite su sitio web, en la base de datos de [!DNL Target] se registrarán unos parámetros de perfil exclusivos para ese visitante. Dichos datos están unidos a la cookie del usuario. Un parámetro útil es `user.categoryId`, un parámetro de mbox asignado en una página de producto. A medida que el visitante continúa la visita, o vuelve para otra sesión, se pueden registrar las categorías de productos que un usuario concreto elige ver. También puede registrar información de categoría pasándola como el parámetro de mbox `user.categoryId` en cualquier mbox (incluido un mbox anidado), como un parámetro de URL `user.categoryId` o en [!DNL Target] parámetros de página con un mbox global. Si desea obtener más detalles, consulte a su representante de cuentas.
 
 Separe las categorías con una coma para incluir un elemento en varias categorías. Por ejemplo:
 
@@ -153,3 +153,5 @@ Las secciones siguientes contienen información para ayudarle a utilizar una aud
 ### Uso de la audiencia de afinidad de la categoría en una actividad {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
 Puede utilizar audiencias de afinidad de la categoría en cualquier actividad. Durante el flujo de trabajo guiado de tres pasos, en el paso [!UICONTROL Target], elija la audiencia que desee.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

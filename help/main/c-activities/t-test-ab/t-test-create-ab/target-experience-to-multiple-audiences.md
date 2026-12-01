@@ -3,6 +3,8 @@ keywords: varios públicos;versiones de experiencias;versiones de experiencias d
 description: Descubra cómo dirigirse a diferentes segmentos de audiencia con versiones de la misma experiencia en actividades A/B.
 title: ¿Puedo utilizar varias versiones de una experiencia en una actividad A/B?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 7afe36f0-ec46-4d63-bfff-45d2c8923a04
 TQID: 'https://experienceleague.adobe.com/FleyH-u5cWI5vku9E4-RMWeIc95WgPy-VQ-eytxka18'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 8%
@@ -69,3 +71,5 @@ Para configurar las versiones específicas de cada ubicación geográfica:
 * Elija audiencias que se excluyan mutuamente. Si un visitante cumple los requisitos de más de una audiencia, se devuelve el contenido de todas estas audiencias y el contenido de la audiencia enumerada en último lugar se muestra en la página. Esto se aplica a las actividades creadas en el VEC.
 * Las audiencias de entrada de actividad definidas en el diagrama se combinan con las audiencias de experiencia mediante una condición Y. Para entrar en la actividad, un visitante debe cumplir los requisitos de la audiencia de actividad y de una de las audiencias de experiencia.
 * Añada las mismas audiencias como segmentos para los informes. Esto le ayuda a ver los resultados de las pruebas en el nivel superior de experiencia, A frente a B, y en el nivel inferior de experiencia, A frente a B solo para &quot;idioma del explorador ja_JP&quot;. Esto solo funciona para informes basados en [!DNL Target], no para informes basados en [!DNL Analytics].
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-target-experience-to-multiple-audiences.md}}

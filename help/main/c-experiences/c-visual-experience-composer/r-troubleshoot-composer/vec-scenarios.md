@@ -3,6 +3,8 @@ keywords: Recommendations
 description: Explore escenarios comunes que muestran cómo los cambios realizados en la página en el Compositor de experiencias visuales (VEC) afectan a la capacidad de Adobe Target para mostrar una experiencia.
 title: ¿Cuáles Son Algunos Escenarios Comunes De Modificación De Página?
 feature: Visual Experience Composer (VEC)
+role: Developer
+level: Experienced
 exl-id: 7a05fbf9-3427-436e-a54f-4f1dd16d885a
 TQID: 'https://experienceleague.adobe.com/BI2SnUU5ilCf0auld15q1rpCrnLoPEwbe1fZO6G1quc'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 4%
@@ -336,3 +338,5 @@ La clase del elemento de lista seleccionado cambia.
     </ul>
 </div> 
 ```
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-scenarios.md}}

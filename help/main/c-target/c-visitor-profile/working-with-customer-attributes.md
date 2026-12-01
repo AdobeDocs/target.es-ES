@@ -1,8 +1,10 @@
 ---
 keywords: administración de la relación con los clientes;servicio de registro de clientes;crs;crm;mbox3rdpartyid;atributos del cliente;segmentación;csv;crm;adobe experience cloud people
-description: Aprenda a utilizar los datos de clientes empresariales de una base de datos de administración de la relación con los clientes (CRM) para la segmentación de contenido en  [!DNL Adobe Target].
+description: Aprenda a utilizar los datos de clientes empresariales de una base de datos de administración de la relación con los clientes (CRM) para la segmentación de contenido en [!DNL Adobe Target].
 title: ¿Qué son los atributos del cliente y cómo se utilizan?
 feature: Audiences
+role: User, Admin, Developer
+level: Intermediate, Experienced
 exl-id: 4a36230a-ae86-42a2-b6fe-60e7ab45e1a8
 TQID: https://experienceleague.adobe.com/Ahg5FSw4ugzcnpccVs6s5r5JMe37Oet4lEbC8CS21u4
 product_v2:
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1617
+source-wordcount: '1617'
 ht-degree: 29%
-
 ---
-
 # Atributos del cliente
 
 Información sobre el uso de datos de clientes empresariales en bases de datos de administración de la relación con los clientes (CRM) para la segmentación de contenido en [!DNL Adobe Target] mediante el uso de Atributos del cliente en el servicio [!DNL Adobe Experience Cloud People].
@@ -52,8 +52,8 @@ Tenga en cuenta lo siguiente al trabajar con atributos del cliente y [!DNL Targe
 * Deben cumplirse algunos requisitos previos para poder usar la característica [!UICONTROL Atributos del cliente] en el servicio [!DNL People]. Para obtener más información, consulte &quot;Requisitos previos para cargar atributos del cliente&quot; en [Atributos del cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=es#section_BD38693AFBF34926BA28E964963B4EA0) en la guía de *interfaz y administración de Experience Cloud*.
 * Tenga en cuenta las limitaciones relacionadas con las cargas de archivos, como se documenta en [Fuentes y archivos de datos de atributos del cliente](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=es) en la guía de *Administración e interfaz de Experience Cloud*. Como práctica recomendada:
 
-   * Cargar archivos grandes únicos (dentro de los [límites especificados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=es)). Se prefieren archivos grandes únicos sobre varios archivos más pequeños.
-   * Si debe dividir la carga en varios archivos, asegúrese de que los archivos se procesen completamente antes de enviar los nuevos archivos. Asegúrese de que cada archivo de un lote se procesa completamente antes de enviar el siguiente archivo del lote.
+  * Cargar archivos grandes únicos (dentro de los [límites especificados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=es)). Se prefieren archivos grandes únicos sobre varios archivos más pequeños.
+  * Si debe dividir la carga en varios archivos, asegúrese de que los archivos se procesen completamente antes de enviar los nuevos archivos. Asegúrese de que cada archivo de un lote se procesa completamente antes de enviar el siguiente archivo del lote.
 
 * [!DNL Adobe] no garantiza que el 100% de los datos de atributos del cliente (perfil del visitante) procedentes de bases de datos CRM se incorporarán a [!DNL Experience Cloud] y, por lo tanto, estarán disponibles para su uso como destino en [!DNL Target]. En el diseño actual, existe la posibilidad de que no se incorpore un pequeño porcentaje de datos (hasta el 0,1 % de los lotes de producción grandes).
 * La duración de los datos de Atributos del cliente importados de [!DNL Experience Cloud] a [!DNL Target] depende de la duración del perfil del visitante, que es de 14 días de forma predeterminada. Para obtener más información, consulte [Duración del perfil del visitante](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md#concept_D9F21B416F1F49159F03036BA2DD54FD).
@@ -209,3 +209,5 @@ Si no encuentra los datos de Atributos del cliente en Target, asegúrese de que 
 Este vídeo muestra cómo se importan sin conexión datos de CRM, servicio de asistencia, punto de venta y otros datos de marketing al servicio [!DNL Experience Cloud People] y cómo dichos datos se asocian a los visitantes mediante sus identificadores conocidos.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17802t1/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-working-with-customer-attributes.md}}

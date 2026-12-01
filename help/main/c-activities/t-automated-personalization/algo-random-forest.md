@@ -4,6 +4,8 @@ description: Descubra cómo [!DNL Adobe Target] usa el algoritmo de bosque aleat
 title: ¿Cómo usa [!DNL Target] el algoritmo de bosque aleatorio?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
+role: User
+level: Experienced
 exl-id: 07a89525-4071-4434-ac96-c59a4f4422ad
 TQID: 'https://experienceleague.adobe.com/Ui8E8CkiiJSdqim9fzIgPDdsKG1MMtuu3EUuAqgmm0M'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1312'
 ht-degree: 6%
@@ -98,3 +100,5 @@ Antes de que los datos pasen por el algoritmo de personalización, se someten a 
 Después de que [!DNL Target] haya creado los modelos de personalización, se enfrenta a un dilema para los visitantes futuros de su actividad. Puede personalizar todo el tráfico en función del modelo actual o puede seguir aprendiendo de los nuevos visitantes ofreciéndoles ofertas aleatorias de forma aleatoria. El algoritmo de personalización siempre debe conocer las nuevas tendencias en sus visitantes, a la vez que personaliza la mayor parte del tráfico. El método multi-armed bandit es cómo [!DNL Target] cumple este objetivo: garantiza que el modelo siempre &quot;gasta&quot; una pequeña fracción de tráfico para seguir aprendiendo a lo largo de la vida de la actividad y evitar la sobreexplotación de las tendencias aprendidas anteriormente.
 
 En el mundo de la ciencia de datos, el problema de los bandidos multiarmados es un ejemplo clásico del dilema de exploración contra explotación, en el que se da una colección de bandidos con un solo brazo, cada uno con una probabilidad de recompensa desconocida. La idea clave es desarrollar una estrategia que resulte en el brazo con la mayor probabilidad de éxito que se juega, de modo que la recompensa total obtenida se maximice. El multi-armed bandit se utiliza en el sistema para la puntuación en línea después de crear los modelos en línea. Este proceso ayuda con el aprendizaje en línea durante la exploración. El algoritmo multiarmado actual es un algoritmo voraz épsilon (). En este algoritmo, con la probabilidad 1 -, se elige el mejor brazo. Con la probabilidad de que se produzca el error, se elige aleatoriamente cualquier otro brazo.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-algo-random-forest.md}}

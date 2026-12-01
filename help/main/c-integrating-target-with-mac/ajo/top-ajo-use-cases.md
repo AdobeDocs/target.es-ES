@@ -1,9 +1,11 @@
 ---
 keywords: optimización;personalización;adobe recorrido optimizer;ajo;casos de uso;escenarios;web;basado en código
 description: Aprenda a implementar los casos de uso de optimización principales en Adobe Journey Optimizer para lograr el máximo impacto.
-title: 'Principales casos de uso de optimización en  [!DNL Adobe Journey Optimizer] : canales web y basados en código'
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#beta newtab=true" tooltip="¿Qué son las funciones beta en  [!DNL Adobe Target]?"
+title: 'Principales casos de uso de optimización en [!DNL Adobe Journey Optimizer]: canales web y basados en código'
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#beta newtab=true" tooltip="¿Qué son las características de Beta en [!DNL Adobe Target]?"
 feature: Integrations
+role: User
+level: Beginner, Intermediate
 hide: true
 hidefromtoc: true
 exl-id: a00b4732-2740-4b35-a1c5-1ef2d78fecff
@@ -21,13 +23,11 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 198
-ht-degree: 9%
-
+source-wordcount: '198'
+ht-degree: 7%
 ---
-
 # Casos de uso de optimización principales en [!DNL Adobe Journey Optimizer]: canales web y basados en código
 
 Aprenda a implementar los casos de uso de optimización principales en [!DNL Adobe Journey Optimizer] para lograr el máximo impacto en los canales web y basados en código. Descubra estrategias procesables y prácticas recomendadas para mejorar sus esfuerzos de marketing digital.

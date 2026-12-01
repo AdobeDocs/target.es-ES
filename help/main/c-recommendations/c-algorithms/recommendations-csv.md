@@ -4,6 +4,8 @@ description: Obtenga información sobre cómo cargar un archivo CSV para persona
 title: Cargar criterios personalizados
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
+role: User, Developer
+level: Experienced
 exl-id: 33434121-e0ae-4b82-b1dd-78b9738026cb
 TQID: 'https://experienceleague.adobe.com/8gSKOQxHGB5TPe6vdhjgy5sAFxN8O7dodITo7wgrR50'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '671'
 ht-degree: 14%
@@ -91,3 +93,5 @@ Los criterios personalizados se crean a partir de la pantalla **[!UICONTROL Crea
   | Error de credenciales | Proporcione un usuario y una contraseña válidos para una cuenta activa en el servidor. |
   | No se ha encontrado el directorio | Indique un directorio que exista en el servidor. |
   | No se ha encontrado el archivo | Proporcione el nombre de un archivo que exista en el servidor en el directorio especificado. |
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-csv.md}}

@@ -5,7 +5,6 @@ title: Referencia de herramientas del servidor Adobe Target MCP
 description: Referencia de parámetro completa para todas las herramientas expuestas por el servidor MCP de Adobe Target, incluidas las operaciones de lectura y escritura.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: Developer, User
 level: Intermediate, Experienced
 product_v2:
@@ -24,9 +23,9 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '3805'
+source-wordcount: '3804'
 ht-degree: 14%
 ---
 # Referencia de herramientas del servidor MCP [!DNL Adobe Target] {#target-mcp-tools-reference}
@@ -928,3 +927,5 @@ Herramientas de solo lectura para inspeccionar el catálogo de contenido/product
 
 * [Trabajar con clientes de MCP](target-mcp.md)
 * [Referencia de la API de administración [!DNL Adobe Target]](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

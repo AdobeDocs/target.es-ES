@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;comparar experiencias;Segmentación;comparar contenido;S
 description: Explore las actividades de prueba A/B en [!DNL Target] - [!UICONTROL Manual], [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática].
 title: Descubra las actividades de prueba A/B disponibles en [!DNL Target].
 feature: A/B Tests
+role: User
+level: Beginner
 exl-id: e8ff8994-a0a9-4fc7-8fcb-e3a1b7697604
 TQID: 'https://experienceleague.adobe.com/wcflYDj0VB7dJODNO6XjFHB0PPIhN4aUrBJxbKPoNdg'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '668'
 ht-degree: 19%
@@ -71,3 +73,5 @@ Para obtener más información sobre cuál de estas **[!UICONTROL pruebas A/B]**
 >[!NOTE]
 >
 >Puede incluir recomendaciones dentro de las actividades **[!UICONTROL Prueba A/B]**, **[!UICONTROL Asignación automática]** y **[!UICONTROL Segmentación automática]** (así como las actividades **[!UICONTROL Segmentación de experiencias]** (XT) ). Para obtener más información, consulte [Recomendaciones como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md). Para esta funcionalidad, es necesaria una [licencia de Target Premium](/help/main/c-intro/intro.md#premium).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-test-ab.md}}

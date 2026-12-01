@@ -3,6 +3,8 @@ keywords: segmentación;conflictos;conflictos
 description: Evite los conflictos de entrega de contenido en la misma página configurando correctamente las actividades en Adobe Target.
 title: ¿Cómo puedo evitar conflictos de actividades?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 1af90dd1-69c9-41ec-8785-095dcc557b32
 TQID: 'https://experienceleague.adobe.com/R6cwp4KnoYPO9Wxr47HswtBX6jKPJ0i-UGdtA1ZHawU'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '354'
 ht-degree: 18%
@@ -53,3 +55,5 @@ La lista también muestra el estado y la prioridad de cada posible colisión, ju
 * Si una actividad no está activa actualmente, no puede producirse un conflicto. Una colisión solo es posible si la actividad inactiva se activa.
 * Si se produce un conflicto entre dos actividades activas con la misma prioridad y la misma audiencia, se producirá un conflicto. La prioridad o el estado se pueden cambiar para evitar la colisión.
 * Si las audiencias son diferentes, existe la posibilidad de que se produzca un conflicto, ya que un visitante en particular podría pertenecer a varias audiencias.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-activity-collisions.md}}

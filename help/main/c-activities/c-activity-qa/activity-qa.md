@@ -3,6 +3,8 @@ keywords: control de calidad;modo de control de calidad; control de calidad de l
 description: Aprenda a utilizar las URL de control de calidad de Adobe [!DNL Target] para realizar sencillos controles de calidad de las actividades integrales con vínculos de vista previa invariables, segmentar audiencias de forma opcional y crear informes de control de calidad que permanecen segmentados a partir de datos de actividades activas.
 title: ¿Cómo realizo actividades de control de calidad?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -219,3 +221,5 @@ En la tabla siguiente se enumeran los distintos tipos de actividades y se indica
 | [!UICONTROL Segmentación de experiencias] (XT) | Sí | Sí | Sí |
 | [!UICONTROL Prueba multivariada] (MVT) | Sí | Sí | Sí |
 | [!UICONTROL Recommendations] | Sí | Sí | Sí |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

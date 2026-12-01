@@ -1,9 +1,10 @@
 ---
 keywords: tokens de respuesta;tokens;complementos;complementos;at.js;respuesta;sdk web de platform;google analytics
-description: Aprenda a utilizar tokens de respuesta en  [!DNL Adobe Target] para generar información específica para la depuración y la integración con herramientas de terceros.
+description: Aprenda a utilizar tokens de respuesta en [!DNL Adobe Target] para generar información específica de salida para la depuración y la integración con herramientas de terceros.
 title: ¿Qué son los tokens de respuesta y cómo se utilizan?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
@@ -43,13 +44,11 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
-source-wordcount: 1767
+source-wordcount: '1768'
 ht-degree: 22%
-
 ---
-
 # Tokens de respuesta
 
 Los tokens de respuesta le permiten mostrar automáticamente información específica de [!DNL Adobe Target] en la página web de su marca. Esta información puede incluir detalles sobre la actividad, oferta, experiencia, perfil de usuario, información geográfica y más. Estos detalles proporcionan datos de respuesta adicionales para compartirlos con herramientas internas o de terceros, o para utilizarlos en la depuración.
@@ -208,7 +207,7 @@ El siguiente ejemplo de código añade un controlador de evento personalizado [!
 
 ## Preguntas frecuentes sobre token de respuesta {#section_3DD5F32C668246289CDF9B4CDE1F536D}
 
-**¿Qué rol se necesita para activar o desactivar tokens de respuesta?**
+**¿Qué función se necesita para activar o desactivar tokens de respuesta?**
 
 Solo los usuarios con el rol [!DNL Target] [!UICONTROL Administrador] pueden activar o desactivar los tokens de respuesta.
 
@@ -465,3 +464,5 @@ En el siguiente vídeo se explica cómo utilizar tokens de respuesta y eventos p
 >El vídeo menciona `option.name` y `option.id`, que han sido reemplazados con `offer.name` y `offer.id`, respectivamente.
 
 >[!VIDEO](https://video.tv.adobe.com/v/33709?captions=spa)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}
