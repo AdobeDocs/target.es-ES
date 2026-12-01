@@ -30,7 +30,7 @@ Por ejemplo, puede segmentar según el navegador, el motor de búsqueda o la pá
 Puede combinar varias fuentes de tráfico para crear una regla de segmentación compleja.
 
 1. En la interfaz [!DNL Target], haga clic en **[!UICONTROL Audiencias]** > **[!UICONTROL Crear audiencia]**.
-1. 
+1. &#x200B;
    1. Asigne un nombre a la audiencia y añada una descripción opcional.
 1. Arrastre y suelte **[!UICONTROL Fuentes de tráfico]** en el panel Generador de audiencias.
 
