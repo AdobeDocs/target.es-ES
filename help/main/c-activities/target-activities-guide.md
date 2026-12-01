@@ -3,6 +3,8 @@ keywords: guía de actividades;actividades;actividad;tipos de actividad;acciones
 description: Descargue un PDF interactivo con descripciones de los diferentes tipos de actividades de [!DNL Adobe Target].
 title: ¿Qué tipos de actividades están disponibles en [!DNL Target]?
 feature: Activities
+role: User
+level: Beginner
 exl-id: fa62592d-230a-4388-94bb-d9bc3bdfe973
 TQID: 'https://experienceleague.adobe.com/-q-l6teGnZIZWbS7MR9-yCoBKnEbc156-YybqoYZ0a0'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1573'
 ht-degree: 61%
@@ -47,7 +49,7 @@ Descargue un PDF interactivo con descripciones de los diferentes tipos de activi
 >
 >Para lograr la mejor experiencia y compartir contenido con otros usuarios, descargue el archivo [PDF Guía de actividades de Adobe Target](/help/main/assets/activities_guide_82817.pdf).
 >
->Este artículo no contiene información sobre [**[!UICONTROL Recommendations &#x200B;]**&#x200B;actividades](/help/main/c-recommendations/recommendations.md). Sin embargo, puede incluir recomendaciones dentro de las actividades de&#x200B;**[!UICONTROL &#x200B; Prueba A/B &#x200B;]**,**[!UICONTROL &#x200B; Asignación automática &#x200B;]**,**[!UICONTROL &#x200B; Segmentación automática &#x200B;]**&#x200B;y&#x200B;**[!UICONTROL &#x200B; Segmentación de experiencias &#x200B;]**(XT). Para obtener más información, consulte [Recomendaciones como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md). Para esta funcionalidad, es necesaria una [licencia de Target Premium](/help/main/c-intro/intro.md#premium).
+>Este artículo no contiene información sobre [**[!UICONTROL Recommendations ]**actividades](/help/main/c-recommendations/recommendations.md). Sin embargo, puede incluir recomendaciones dentro de las actividades de**[!UICONTROL  Prueba A/B ]**,**[!UICONTROL  Asignación automática ]**,**[!UICONTROL  Segmentación automática ]**y**[!UICONTROL  Segmentación de experiencias ]**(XT). Para obtener más información, consulte [Recomendaciones como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md). Para esta funcionalidad, es necesaria una [licencia de Target Premium](/help/main/c-intro/intro.md#premium).
 
 ## ¿Qué hace? {#section_4ECAACC68723402EB3649033190E1BBC}
 
@@ -103,3 +105,5 @@ Descargue un PDF interactivo con descripciones de los diferentes tipos de activi
 | **[!UICONTROL Automated Personalization]** (AP) | Con **[!UICONTROL Automated Personalization]**, puede recopilar todas las ofertas en un solo lugar y el algoritmo determina la mejor combinación de ofertas. No es necesario especificar o crear experiencias individuales. **[!UICONTROL Automated Personalization]** utiliza los mismos algoritmos de aprendizaje automático que **[!UICONTROL Segmentación automática]**. | Cuando combina múltiples ofertas se produce una explosión combinatoria que resulta en la necesidad de aumentar el tráfico de forma significativa. El algoritmo **[!UICONTROL Automated Personalization]** tiene en cuenta muchos factores, por lo que requiere la mayor cantidad de tráfico.<P>**[!UICONTROL Automated Personalization]** no puede consumir informes en [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). |
 | **[!UICONTROL Multivariate Testing]** (MVT) | Con **[!UICONTROL Multivariate Testing]**, puede probar varios elementos simultáneamente. | Una **[!UICONTROL prueba multivariable]** requiere tiempo y, debido a las múltiples variables en juego, no produce necesariamente una experiencia ganadora con confianza.<P>A menudo es complicado alcanzar la cantidad de tráfico necesario para completar la prueba. Todos los experimentos de **[!UICONTROL prueba multivariable]** son factoriales completos, por lo que en caso de producirse demasiados cambios en los elementos al mismo tiempo, pueden agregarse rápidamente muchas combinaciones posibles que es preciso probar.<P>Incluso un sitio con tráfico muy elevado puede tener problemas para completar una prueba con más de 25 combinaciones en un tiempo razonable. |
 | **[!UICONTROL Segmentación de experiencias]** (XT) | Con **[!UICONTROL Segmentación de experiencias]**, puede actuar rápidamente con las perspectivas deducidas de los resultados de cualquier actividad.<P>Por ejemplo, si ejecutó una prueba A/B en la que el aspirante no superó al control, pero los resultados indican que un segmento específico de visitantes realizó cuatro veces más conversiones con el aspirante que con el control, puede usar **[!UICONTROL Segmentación de experiencias]** para dirigir la experiencia del aspirante a ese segmento en particular. | **[!UICONTROL Segmentación de experiencias]** no permite controlar el porcentaje de división de una experiencia entre varias audiencias. |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-target-activities-guide.md}}

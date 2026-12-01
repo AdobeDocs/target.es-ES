@@ -3,6 +3,8 @@ keywords: mvt;prueba multivariable;informe de contribución de ubicación
 description: Aprenda a utilizar el informe Contribución de ubicación para las actividades de [!UICONTROL Segmentación de experiencias] de Adobe [!DNL Target] que muestran el rendimiento de cada elemento y cada oferta.
 title: ¿Cómo utilizo el informe de [!UICONTROL contribución de ubicación] para las actividades de [!UICONTROL prueba multivariable]?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 2fb7d2b3-d981-44fd-9bb2-021903605a09
 TQID: 'https://experienceleague.adobe.com/oS9GtjO8wG2bcAWQWj3IWtwAgtfGHnHMYwPd-8u0zjc'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '285'
 ht-degree: 35%
@@ -47,4 +49,6 @@ La segunda tabla proporciona un informe de nivel de oferta. Muestra la tasa de c
 
 En este vídeo se muestra cómo crear una prueba multivariable mediante el flujo de trabajo guiado de tres pasos de [!DNL Target]. El informe Contribución de ubicación se describe a partir del minuto 8:45.
 
->[!VIDEO](https://video.tv.adobe.com/v/29713?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

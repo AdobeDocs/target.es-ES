@@ -1,8 +1,10 @@
 ---
 keywords: contenido;actualizar contenido;activos;cargar contenido;cargar recurso;eliminar contenido
-description: Obtenga información sobre cómo cargar o eliminar imágenes utilizadas como ofertas de imágenes.
-title: ¿Cómo puedo cargar o eliminar contenido en la biblioteca [!UICONTROL Ofertas]?
+description: Aprenda a cargar imágenes para utilizarlas como ofertas de imágenes y a eliminar ofertas o carpetas de imágenes en la biblioteca [!UICONTROL Ofertas de imágenes].
+title: Cargar o eliminar ofertas de imagen
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 TQID: 'https://experienceleague.adobe.com/3bsdqJBJekyAbxUUe1bbWEcxRFzYWMcVKLlQ4Lqe4Ns'
 product_v2:
@@ -17,26 +19,40 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
-source-wordcount: '199'
+source-wordcount: '257'
 ht-degree: 0%
 ---
-# Cargar o eliminar ofertas de imagen
+# Cargar o eliminar ofertas de imagen {#upload-image-offers}
 
-Puede cargar imágenes a la biblioteca [!UICONTROL Ofertas de imágenes] en [!DNL Adobe Target] para usarlas como ofertas de imágenes en las actividades. También puede eliminar ofertas de imágenes cuando ya no las necesite en las actividades.
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a cargar imágenes en la biblioteca de [!UICONTROL Ofertas de imágenes] de [!DNL Adobe Target] para usarlas como ofertas de imágenes en actividades y a eliminar ofertas de imágenes o carpetas que ya no sean necesarias.
+
+>[!ENDSHADEBOX]
+
+Las imágenes cargadas a la biblioteca [!UICONTROL Ofertas de imágenes] se convierten en ofertas de imágenes que las actividades pueden utilizar. Las ofertas de imágenes que ya no necesitan actividades se pueden eliminar.
 
 ## Añadir ofertas de imágenes a la lista
 
+Al cargar una imagen, se añade a la biblioteca como una oferta de imagen. Para cargar una imagen:
+
 1. Haga clic en **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de imágenes]**.
 1. Haga clic en **[!UICONTROL Crear]** > **[!UICONTROL Archivos]**.
-1. Busca y selecciona el artículo que deseas agregar y luego haz clic en **[!UICONTROL Abrir]**.
-1. Si es necesario, edita el nombre de archivo del artículo y haz clic en **[!UICONTROL Cargar]**.
+1. Busque la imagen que desea agregar, selecciónela y haga clic en **[!UICONTROL Abrir]**.
+1. Si es necesario, edite el nombre de archivo de la imagen y luego haga clic en **[!UICONTROL Cargar]**.
 
 ## Eliminar ofertas o carpetas de imagen
 
+Al eliminar, se elimina una oferta de imagen o una carpeta de la biblioteca. Para eliminar una oferta de imagen o una carpeta:
+
 1. (Condicional) Para alternar entre [!UICONTROL Vista de tarjeta] y [!UICONTROL Vista de lista], haga clic en el icono [!UICONTROL Vista de tarjeta] ( ![Icono de vista de tarjeta](/help/main/assets/icons/ViewCard.svg) ) o en el icono [!UICONTROL Vista de lista] ( ![Icono de vista de lista](/help/main/assets/icons/ViewList.svg) ) en la esquina superior derecha de la biblioteca de contenido.
+1. Seleccione la oferta de imagen o la carpeta:
 
-1. En la [!UICONTROL vista de tarjeta], pase el ratón sobre la carpeta o la oferta de imagen que quiera, haga clic en el icono **[!UICONTROL Seleccionar]** ( ![Seleccionar icono](/help/main/assets/icons/CheckmarkCircleOutline.svg) ) y luego haga clic en el icono **[!UICONTROL Eliminar]** ( ![Eliminar icono](/help/main/assets/icons/DeleteOutline.svg) ).
+   * En la [!UICONTROL vista de tarjeta], pase el ratón sobre la carpeta o la oferta de la imagen y, a continuación, haga clic en el icono **[!UICONTROL Seleccionar]** ( ![Icono Seleccionar](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
+   * En la [!UICONTROL vista de lista], haga clic en la miniatura situada en la parte izquierda de la lista.
 
-1. En la [!UICONTROL vista de lista], haga clic en la imagen en miniatura que aparece a la izquierda de la lista para seleccionar la carpeta u oferta de imágenes que desee y, a continuación, haga clic en el icono **[!UICONTROL Eliminar]** ( ![Eliminar icono](/help/main/assets/icons/DeleteOutline.svg) ).
+1. Haga clic en el icono **[!UICONTROL Eliminar]** ( ![Eliminar icono](/help/main/assets/icons/DeleteOutline.svg) ).
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

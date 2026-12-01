@@ -3,6 +3,8 @@ keywords: límite de caracteres;parámetros de mbox;api de entrega por lotes;par
 description: Vea una lista de límites de caracteres y otros límites que afectan a las actividades y otros elementos de [!DNL Adobe Target].
 title: ¿Cuáles son los diversos límites de caracteres, tamaños y de otro tipo de [!DNL Adobe Target]?
 feature: Troubleshooting
+role: Admin, Developer
+level: Intermediate
 mini-toc-levels: 3
 exl-id: b318ab16-1382-4f3a-8764-064adf384d6b
 TQID: 'https://experienceleague.adobe.com/C9NXf7sgqNPwX-vH5VmU-GhJApj-tHzQcf7t7w-P8i4'
@@ -34,7 +36,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
 workflow-type: tm+mt
 source-wordcount: '1772'
 ht-degree: 73%
@@ -365,3 +367,5 @@ El identificador de sesión puede ser cualquier cadena imprimible, excepto un es
 * **Límite recomendado**: 2500 caracteres por valor de regla de direccionamiento.
 * **Límite recomendado**: 50 000 valores únicos por audiencia en reglas de segmentación.
 * **Límite recomendado**: 100 000 valores únicos de reglas de segmentación por actividad.
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

@@ -3,6 +3,8 @@ keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;intr
 description: Eche un vistazo general a Adobe Target. Obtenga información sobre actividades, canales, implementación, integraciones, etc. que haya disponibles.
 title: ¿Dónde puedo encontrar una introducción general de Target?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -49,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -95,7 +97,7 @@ Es posible que muchos usuarios deseen usar [!DNL Target] para probar y personali
 
 | Tipo de implementación | Detalles |
 | --- | --- |
-| Lado del cliente | Con esta implementación de [!DNL Target], [!DNL Target] envía las experiencias asociadas a una actividad directamente al explorador del cliente. El explorador decide qué experiencia mostrar y lo hace. En el lado del cliente, puede usar un editor de WYSIWYG, el **[!UICONTROL Compositor de experiencias visuales]** (VEC) o una interfaz no visual, el **[!UICONTROL Compositor de experiencias basadas en formularios]**, para crear experiencias de prueba y personalización. [Más información](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=es){target=_blank}. |
+| Lado del cliente | Con esta implementación de [!DNL Target], [!DNL Target] envía las experiencias asociadas a una actividad directamente al explorador del cliente. El explorador decide qué experiencia mostrar y lo hace. En el lado del cliente, puede usar un editor de WYSIWYG, el **[!UICONTROL Compositor de experiencias visuales]** (VEC) o una interfaz no visual, el **[!UICONTROL Compositor de experiencias basadas en formularios]**, para crear experiencias de prueba y personalización. [Más información](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}. |
 | Lado del servidor | En este tipo de implementación de [!DNL Target], un dispositivo cliente realiza una solicitud de una experiencia a través del servidor, el servidor envía esa solicitud a [!DNL Target], [!DNL Target] devuelve la respuesta al servidor y este toma la decisión sobre la experiencia que debe ofrecerse al dispositivo cliente para que se procese. La experiencia no necesita mostrarse en un explorador; puede mostrarse en un correo electrónico o quiosco, a través de un asistente de voz o a través de otro dispositivo no visual o no basado en un explorador. Dado que su servidor se encuentra entre el cliente y [!DNL Target], este tipo de implementación también es ideal si necesita mayor control y seguridad o si tiene procesos backend complejos que desee ejecutar en el servidor. [Más información](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=es){target=_blank}. |
 | Implementación híbrida | En esta implementación, elige el método de implementación que mejor se adapte a un caso de uso determinado. Por ejemplo, puede utilizar una implementación del lado del cliente para probar una oferta en un banner principal en la página de inicio, pero también utilizar una implementación del lado del servidor para determinar los resultados de búsqueda interna que se mostrarán en el explorador del cliente, la experiencia que se mostrará en el salpicadero de un coche inteligente o la respuesta de voz que ofrezca un asistente de voz. |
 
@@ -165,3 +167,5 @@ Considere las siguientes ideas antes de pasar al siguiente capítulo: Desarrollo
 * Suponiendo que sepamos por qué algo funciona o no funciona. Suponiendo que no necesitamos probar algo. Por ejemplo, las habitaciones de hotel siempre aparecen en orden de precio de mayor a menor de manera predeterminada.
 * ¿Está actuando en función de las suposiciones? No es necesario probarlo, pues hemos comprobado los análisis. (Sí, pero puede haber más variables de lo que revela el análisis).
 * ¿O tiene mentalidad de optimización? Lo probamos todo.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

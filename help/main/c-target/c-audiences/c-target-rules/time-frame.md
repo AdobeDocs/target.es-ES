@@ -3,6 +3,8 @@ keywords: periodo de tiempo;fecha de inicio;fecha de finalización;fechas de ini
 description: Aprenda a utilizar las fechas y horas de inicio y finalización para aproximarse a los usuarios que visitan el sitio durante un lapso de tiempo específico.
 title: ¿Puedo segmentar visitantes que visitan mi sitio en momentos específicos?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 814d545d-baee-4f8b-a2ed-ed68fceaeb7f
 TQID: https://experienceleague.adobe.com/EilEXJtLuzmytW8OmhGbhOTfsVxx4WuTKfT6zgmFYdc
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 454
-ht-degree: 24%
-
+source-wordcount: '456'
+ht-degree: 26%
 ---
-
 # [!UICONTROL Lapso de tiempo]
 
 Puede agregar fechas y horas de inicio y finalización en [!DNL Adobe Target] para segmentar usuarios que visiten el sitio durante un lapso de tiempo específico. También puede establecer opciones de Partición por semana y día para crear patrones recurrentes en la segmentación de audiencia.
@@ -72,4 +72,6 @@ Este vídeo contiene información sobre el uso de las categorías de audiencias.
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

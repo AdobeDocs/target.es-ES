@@ -3,8 +3,10 @@ keywords: calculadora de tamaño de muestra;A/B;Asignación automática;relevanc
 description: Utilice la calculadora de tamaño de muestra de Adobe Target para estimar la duración del experimento, el volumen de tráfico o el efecto mínimo detectable.
 title: Calculadora de tamaño de muestra
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -163,7 +165,7 @@ Calcule las entradas de planificación para una actividad A/B que se basa en dat
 
    * **[!UICONTROL Varianza]**: La dispersión de los valores de las métricas. Una tasa de pulsaciones suele tener una varianza baja, los ingresos por usuario pueden ser mucho más altos. Si no lo tiene claro, deje el valor predeterminado de 1.
 
-     Aprenda a calcular una **[!UICONTROL variación]** en [documentación de Analytics](https://experienceleague.adobe.com/es/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)
+     Aprenda a calcular una **[!UICONTROL variación]** en [documentación de Analytics](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)
 
      ![](assets/calculator-cja-analytics-2.png)
 
@@ -180,3 +182,5 @@ El panel **[!UICONTROL Resultado]** muestra la estimación después de completar
 ![](assets/calculator-cja-analytics-4.png)
 
 La calculadora proporciona una estimación para planificar un experimento. Utilice el resultado junto con el diseño del experimento, el tráfico esperado, el rendimiento de línea de base y los requisitos estadísticos para decidir cuánto tiempo se debe ejecutar la actividad.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

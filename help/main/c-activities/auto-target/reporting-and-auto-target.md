@@ -2,8 +2,10 @@
 keywords: segmentación automática;segmentación;asignación de tráfico;preguntas más frecuentes;faq;solución de problemas;informes;informes;informe de resumen de segmentación automática;informe de resumen;segmentos automatizados;atributos importantes
 description: Aprenda a interpretar los informes de actividad [!UICONTROL Segmentación automática] en [!DNL Target].
 title: ¿Cómo interpreto un informe de [!UICONTROL Segmentación automática]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: df3f2d91-13f8-4acb-ba31-68f91500610b
 TQID: 'https://experienceleague.adobe.com/kULapGCJA-c5IUDhu-2opyah6rRuU4l91KetAJ-oHYs'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 90943644c64269a8f34b79cf1b6dac35ffd57bb2
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '247'
 ht-degree: 5%
@@ -48,3 +50,5 @@ ht-degree: 5%
 | [Informe sobre atributos importantes](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md) | El informe **[!UICONTROL Atributos importantes]** muestra cómo, en diferentes actividades, distintos atributos son más (o menos) importantes para el modo en que el modelo decide realizar la personalización. Muestra los principales atributos que influyeron en el modelo y su importancia relativa. |
 
 Para obtener información general sobre los informes, consulte [Informes](/help/main/c-reports/reports.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-reporting-and-auto-target.md}}

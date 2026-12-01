@@ -3,6 +3,8 @@ keywords: experiencia;compositor de experiencias visuales;compositor de experien
 description: 'Obtenga más información sobre los Compositores de experiencias visuales de Adobe: Compositor de experiencias visuales (VEC), Compositor de experiencias basadas en formularios y Compositor de experiencias visuales de una sola página.'
 title: ¿Qué Compositores De Experiencias Ofrece [!DNL Target]?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 83daca9f-c154-487e-83cd-e458d50cece2
 TQID: 'https://experienceleague.adobe.com/M6qSdXMgnhZjKOwvH6dMI35uetwpnt7oa9GmlrMkMjw'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5eb9c52c66c309a3db66cf01e01f6a3f09dc2ac5
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%
@@ -49,3 +51,5 @@ Una actividad generalmente contiene más de una experiencia. Por ejemplo, los vi
 | [Compositor de experiencias visuales (VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) | El VEC es una de las características principales de [!DNL Adobe Target]. Es un editor que permite a los especialistas en marketing y a los diseñadores crear y cambiar contenido mediante una interfaz visual. Se pueden realizar muchas opciones de diseño sin editar directamente el código. HTML y JavaScript también se pueden editar mediante las opciones de edición disponibles en el compositor. |
 | [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md) | El Compositor de experiencias basadas en formularios proporciona una creación de experiencias no visual. Permite que las pruebas A/B [!DNL Target Standard], la segmentación de experiencias, Automated Personalization y las actividades [!DNL Recommendations] se entreguen en correos electrónicos, kioscos y otros lugares que no trabajan con un Compositor de experiencias visuales. |
 | [Compositor de experiencias visuales (VEC) de una aplicación de una sola página (SPA)](/help/main/c-experiences/spa-visual-experience-composer.md) | El VEC para SPA permite a los especialistas en marketing crear pruebas y personalizar el contenido de las SPA de forma independiente, sin dependencias de desarrollo continuo. Se puede utilizar para crear pruebas A/B y actividades de segmentación de experiencias (XT) en marcos populares, como React y Angular. |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-experiences.md}}

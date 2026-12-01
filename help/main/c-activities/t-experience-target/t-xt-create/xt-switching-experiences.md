@@ -3,6 +3,8 @@ keywords: prioridad;crear experiencia;prioridad;experiencia;público;experiencia
 description: Descubra cómo los visitantes pueden cambiar entre experiencias en una actividad [!DNL Adobe Target] [!UICONTROL Segmentación de experiencias] (XT) a medida que evolucionan sus perfiles.
 title: ¿Pueden los visitantes cambiar de experiencia en una actividad de [!UICONTROL segmentación de experiencias]?
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: 8d931764-8ba7-4eac-99db-60659086b8be
 TQID: 'https://experienceleague.adobe.com/4bBukCristluFUClhewMcSsNMTPjLjXEqM1QyyropKU'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aaa094f4f36b6088ca180637d8054b6d5ff59d60
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%
@@ -94,3 +96,5 @@ Si no desea que ocurra esto, puede crear un público nuevo que esté definido de
 Con una actividad de **[!UICONTROL Segmentación de experiencias]** de una sola experiencia, los visitantes permanecerán en una experiencia aunque dejen de cumplir los requisitos para la audiencia que les asigne dicha experiencia. Si no desea que ocurra esto, puede crear otra experiencia dirigida a la audiencia contraria (por ejemplo, &quot;No Estados Unidos&quot; en oposición a &quot;Estados Unidos&quot;). Como otra opción, puede crear una actividad **[!UICONTROL Prueba A/B]** dirigida a la audiencia deseada con una asignación del tráfico del 100 %, como se muestra en el siguiente ejemplo:
 
 ![Experiencia de prioridad 1](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

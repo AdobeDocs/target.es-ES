@@ -3,6 +3,8 @@ keywords: servidor de seguimiento de analytics;A4T;Adobe Experience Cloud Debugg
 description: Obtenga información sobre cómo especificar un servidor de seguimiento de Analytics para actividades que usan Analytics for [!DNL Target] (A4T) si usa una versión anterior de at.js.
 title: ¿Cómo se utiliza un servidor de seguimiento de Analytics?
 feature: Analytics for Target (A4T)
+role: User, Developer
+level: Intermediate
 exl-id: 8066d6a6-661e-428b-9d5c-18537a80fb43
 TQID: 'https://experienceleague.adobe.com/mJM5kZPQfnWodzwQ3qDKxu1e1Oq2Y53fA2LpSB4SVSc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 17%
@@ -46,7 +48,7 @@ El depurador debe verse en una página en la que se publique la actividad para g
 
 1. En la página en la que esté creando su actividad, abra [!DNL Adobe Experience Platform Debugger].
 
-   Si no ha instalado el depurador, consulte [Información general de Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=es).
+   Si no ha instalado el depurador, consulte [Información general de Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html).
 
 1. Haga clic en **[!UICONTROL Analytics]** en el menú de navegación de la izquierda.
 
@@ -93,3 +95,5 @@ Las herramientas para desarrolladores deben verse en una página a la que se env
    >[!NOTE]
    >
    >Seleccione [!UICONTROL Analytics como el Source de informes] de su actividad para que el campo [!UICONTROL Servidor de seguimiento] esté disponible.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

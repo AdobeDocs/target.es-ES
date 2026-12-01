@@ -3,6 +3,8 @@ keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;intr
 description: Empecemos con su primera actividad en Adobe [!DNL Target] para que pueda obtener el retorno de su inversión.
 title: Necesito crear mi primera actividad en Target. ¿Por dónde empiezo?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 4d07b088-a577-4c82-b35f-18d0be8428d8
 TQID: 'https://experienceleague.adobe.com/q9wWzcT6SV-CjcPBnxGmf4Nqwh8hIFBclxBo5O8nQ-M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1754'
 ht-degree: 69%
@@ -127,3 +129,5 @@ Los resultados de la actividad a menudo proporcionan información sobre las acci
 ## Abra [!DNL Target], y cree e inicie su actividad
 
 Ha rellenado su planificador de actividades. Ahora es el momento de entrar en la solución y crear su actividad. [!DNL Target] facilita la modificación de la página web en [!UICONTROL Compositor de experiencias visuales].
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-7.md}}

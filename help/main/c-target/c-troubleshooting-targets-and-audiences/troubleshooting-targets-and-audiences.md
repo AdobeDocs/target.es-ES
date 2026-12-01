@@ -3,6 +3,8 @@ keywords: resolución de problemas;preguntas más frecuentes;FAQ;FAQs;objetivos;
 description: Vea las preguntas más frecuentes (FAQ) sobre audiencias y segmentación de experiencias utilizadas en actividades de Adobe [!DNL Target].
 title: ¿Dónde puedo encontrar preguntas y respuestas acerca de objetivos y audiencias?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f829bd4a-852a-4eb1-85d1-89e74c14b37e
 TQID: https://experienceleague.adobe.com/WI8A9wqYpjiCCUABg5cBxJ92WwFLYN7qM-0DeYkrxOk
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -137,3 +139,5 @@ Los números escritos en notación científica siempre se comparan como cadenas.
 Por ejemplo,
 
 “4e-2” solo es igual a “4e-2”. *No* será igual a “0,04”.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-troubleshooting-targets-and-audiences.md}}

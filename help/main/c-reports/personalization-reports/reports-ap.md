@@ -2,8 +2,10 @@
 keywords: Segmentación;informes AP;informes de personalización automatizada;informe de nivel de actividad;informe de nivel de oferta;informe de detalle de oferta;faq
 description: Obtenga información sobre cómo interpretar el informe Resumen de Automated Personalization en Adobe Target. Puede cambiar a los informes Segmentos automatizados y Atributos importantes desde este informe.
 title: ¿Cómo utilizo los informes de resumen de Automated Personalization?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 2708eba4-72d5-4e6b-b01b-d27de03463b2
 TQID: 'https://experienceleague.adobe.com/Gj9Jo0NHnSxGE4BpvFbd0SudYjbkP4yrV3GFHWHNPjw'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '702'
 ht-degree: 21%
@@ -81,10 +83,12 @@ Para obtener más información, consulte [Informe sobre atributos importantes](/
 
 ### ¿Por qué hay diferencias en los datos entre los informes Nivel de actividad y Nivel de oferta?
 
-**[!UICONTROL Informe de nivel de actividad]**: Las visitas registradas en el informe de nivel de actividad [!UICONTROL 4&rbrace; capturan el número de visitas a las experiencias de control en comparación con el tráfico &quot;segmentado&quot;. &#x200B;]El tráfico segmentado incluye una combinación de tráfico de exploración y tráfico personalizado.
+**[!UICONTROL Informe de nivel de actividad]**: Las visitas registradas en el informe de nivel de actividad [!UICONTROL 4} capturan el número de visitas a las experiencias de control en comparación con el tráfico &quot;segmentado&quot;. ]El tráfico segmentado incluye una combinación de tráfico de exploración y tráfico personalizado.
 
 **Informe de nivel de oferta**: Las impresiones registradas en el informe [!UICONTROL Nivel de oferta] capturan el número de impresiones de cada oferta. Por lo tanto, en una actividad con más de una ubicación, el número total de visitas registradas en el informe [!UICONTROL Nivel de oferta] en todos los grupos de informes es igual al múltiplo del número de visitas registradas para tráfico de control o segmentado en el informe [!UICONTROL Nivel de actividad] multiplicado por el número total de ubicaciones en la actividad. Las impresiones de contenido predeterminado que se producen en ubicaciones donde el contenido predeterminado era una opción disponible se registran en el grupo de ofertas &quot;Contenido predeterminado&quot;. Las impresiones de ofertas que no se han asignado a un grupo de informes se registran en el grupo de ofertas &quot;Desagrupadas&quot;.
 
 >[!NOTE]
 >
 >El número de impresiones registradas en el informe [!UICONTROL Nivel de oferta] podría no ser un múltiplo entero exacto del número de visitas registradas en el informe [!UICONTROL Nivel de actividad]. Esto se debe a discrepancias de poca envergadura que se producen en la captura del tráfico de datos de informes a través de Internet (la tasa de discrepancia típica es inferior al 5 %). Por lo tanto, el número de impresiones no será un múltiplo exacto cuando el número de ubicaciones disponibles en la actividad cambie después de activarse la actividad.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-reports-ap.md}}

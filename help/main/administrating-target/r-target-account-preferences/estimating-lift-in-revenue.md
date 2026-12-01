@@ -4,6 +4,7 @@ description: Calcule el alza que podría lograr si todos los visitantes ven la e
 title: ¿Qué calculo para el alza de ingresos?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: a3c5e20e-f5d5-4b6f-b169-59d5916584ab
 TQID: 'https://experienceleague.adobe.com/eWWLgz5vRvlFKz5k52nASWHGRx4uzbxbPqcWD8sSzBE'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '536'
 ht-degree: 84%
@@ -62,3 +63,5 @@ El alza estimada en el campo de ingresos se muestra como “---” en las siguie
 Al configurar los objetivos de una actividad, el campo Valor estimado proporciona un valor para el objetivo. Este valor permite a Target calcular el alza estimada de ingresos. Este campo es opcional; sin embargo, los ingresos en aumento de las métricas sin ingresos no se pueden calcular sin él. El tipo de datos es moneda. Este campo se muestra de forma progresiva después de que el usuario indique la acción realizada para alcanzar el objetivo.
 
 Los ingresos estimados si el 100 % de los visitantes ven la experiencia ganadora se muestra en la parte superior de los informes de Target.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

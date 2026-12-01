@@ -3,6 +3,8 @@ keywords: adaptable;ventanillas móviles;ventanilla;dispositivos;móvil;diseño 
 description: Las ventanillas móviles ayudan a ver el aspecto de las actividades de Adobe [!DNL Target] en Screens de diversos tamaños. Encuentre una lista de tamaños y resoluciones populares de las ventanillas móviles.
 title: ¿Cómo utilizo las ventanillas móviles para las experiencias adaptables?
 feature: Visual Experience Composer (VEC)
+role: User, Admin
+level: Intermediate
 exl-id: 1062e7a1-10b4-4746-bce9-67017978578d
 TQID: 'https://experienceleague.adobe.com/uBJtaoaCh28mRGwc-SlK-XhU6sOIK3RaT58-ZXxSsHw'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1126'
 ht-degree: 19%
@@ -157,10 +159,12 @@ El siguiente vídeo de demostración incluye información sobre el uso del Compo
 * Obtener una vista previa y generar experiencia para sitios web adaptables
 * Usar superposiciones para destacar tipos de elementos
 
->[!VIDEO](https://video.tv.adobe.com/v/30130?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17401)
 
 ### Preferencias de cuenta en Adobe Target ![Distintivo Información general](/help/main/assets/overview.png)
 
 En este vídeo se explica cómo configurar las ventanillas móviles a partir del minuto 4:40.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507628?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17379)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-mobile-viewports.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: público;reglas de público;crear público;creación de público
-description: Aprenda a crear audiencias personalizadas y a guardarlas en la biblioteca  [!DNL Adobe Target] [!UICONTROL Audiencias] para usarlas en las actividades.
+description: Aprenda a crear audiencias personalizadas y a guardarlas en la biblioteca [!DNL Adobe Target] [!UICONTROL Audiencias] para usarlas en actividades.
 title: ¿Cómo Se Generan Audiencias?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 59057461-d958-4d38-9725-53aacbe1f7eb
 TQID: https://experienceleague.adobe.com/-t5UqbGCl2EwCyScCq1B8X9bWxQQYWSd0e7RBoUoYQg
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 538
+source-wordcount: '539'
 ht-degree: 50%
-
 ---
-
 # Generar audiencias en [!DNL Target]
 
 Cree audiencias personalizadas y guárdelas en la biblioteca [!DNL Adobe Target] [!UICONTROL Audiencias] para usarlas en sus actividades. También puede copiar una audiencia existente y editarla para crear una similar y combinar varias audiencias.
@@ -92,4 +92,6 @@ Este vídeo contiene información sobre la creación de audiencias.
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

@@ -3,6 +3,8 @@ keywords: datos parciales;A4T;discrepancias;analytics for target;huérfano;grupo
 description: Aprenda a minimizar los efectos de los recuentos inflados de visitas y visitantes al utilizar Analytics para [!DNL Target] (A4t). Conozca qué son los “datos parciales” y cómo reducirlos.
 title: ¿Cómo minimizo los recuentos inflados de visitas y visitantes en A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 308711f7-e630-4f6b-8a6d-a1f36ed7902d
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -101,3 +103,5 @@ Para minimizar estos hits &quot;huérfanos&quot;, puede crear un [grupo de infor
 ## Consecuencias para los informes de [!DNL Target] {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 Una vez que se realice este cambio, es probable que observe que disminuyen los nuevos visitantes y las visitas en las pruebas en directo, porque [!DNL Adobe] no procesa la entrada de datos parciales. Las conversiones y hits a otras métricas [!DNL Analytics] no se verán afectadas.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

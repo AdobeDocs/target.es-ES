@@ -3,6 +3,8 @@ keywords: a/b;a/a;aa;
 description: Descubra qué es una prueba A/A, por qué podría querer realizarla, durante cuánto tiempo debe ejecutarla y cómo interpretar los resultados.
 title: ¿Qué es la prueba A/A?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 7489f4f5-3655-45f9-a743-651ba1c23c53
 TQID: 'https://experienceleague.adobe.com/-kLz0mG8LaFqEbB-9M89vJWTFjfypupbcOQ3MjQz-jQ'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '915'
 ht-degree: 1%
@@ -83,3 +85,5 @@ Para obtener información sobre cuánto tiempo debe durar una actividad y otros 
 
 * [¿Durante cuánto tiempo se debe ejecutar una prueba A/B?](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 * [Diez dificultades A/B comunes y cómo evitarlas](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-aa-testing.md}}

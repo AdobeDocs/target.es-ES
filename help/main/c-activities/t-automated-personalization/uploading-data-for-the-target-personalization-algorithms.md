@@ -3,7 +3,9 @@ keywords: Automated Personalization;aplicación;cargar datos;datos sin conexión
 description: Aprenda a cargar datos sin conexión al crear modelos de personalización en [!DNL Adobe Target] actividades de [!UICONTROL Automated Personalization] (AP) y [!UICONTROL Segmentación automática].
 title: ¿Cómo puedo cargar datos para algoritmos de Personalization?
 feature: Automated Personalization, Auto-Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+role: Developer, User
+level: Intermediate, Experienced
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 exl-id: c750e0e5-8ebd-49a2-9705-05f593aaf0b9
 TQID: 'https://experienceleague.adobe.com/B1vwWrii4DfQzXftwcmgzbhBkDAZFo5mDRn3a7dULj0'
 product_v2:
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '365'
 ht-degree: 7%
@@ -65,3 +67,5 @@ Siga estas prácticas recomendadas al cargar datos para los algoritmos de person
 * Revise qué datos [!DNL Target] recopila automáticamente ([Recopilación de datos para algoritmos de Personalization de Target](/help/main/c-activities/t-automated-personalization/ap-data.md)) para que no envíe información duplicada. Por ejemplo, [!DNL Target] usa direcciones IP para determinar los códigos postales de los visitantes. No es necesario pasar esta información como variable independiente.
 * No pase varios valores en el mismo atributo o variable. Si se concatenan varias variables, los algoritmos de personalización de [!DNL Target] tratan cada cadena como un valor único, lo que reduce el valor de la información para la personalización.
 * Use una convención de nombres significativa y fácil de recordar para que sus [informes de Personalization Insights](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) sean más comprensibles.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

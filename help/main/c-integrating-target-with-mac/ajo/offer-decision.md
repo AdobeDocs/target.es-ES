@@ -1,8 +1,10 @@
 ---
 keywords: opciones del compositor de experiencias visuales;opciones del compositor de experiencias;opciones de experiencia;decisión de ofertas;Offer decisioning;ajo;optimizador de recorridos
-description: Aprenda a agregar una decisión de oferta creada en  [!DNL Adobe Journey Optimizer]  a una actividad.
+description: Obtenga información sobre cómo agregar una decisión de oferta creada en [!DNL Adobe Journey Optimizer] a una actividad.
 title: ¿Cómo Se Utilizan Las Decisiones De Oferta?
 feature: Integrations
+role: User
+level: Intermediate
 exl-id: cec46d5c-bb5e-4cc9-8785-370f158d3f8e
 badge: label="Heredado" type="Informative"
 TQID: https://experienceleague.adobe.com/xEae4As4rNbPv-an3Iu8PCMzxftSAmN4iu0PEq6VDFQ
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7ececdaa52eb07e65f62723a09961f1471921e1a
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 1018
-ht-degree: 3%
-
+source-wordcount: '1019'
+ht-degree: 4%
 ---
-
 # Uso de decisiones de oferta
 
 Use [!DNL Adobe Target] con [!DNL Adobe Journey Optimizer] decisiones de oferta para determinar y entregar la siguiente mejor oferta para sus visitantes en la web y dispositivos móviles.
@@ -41,7 +41,7 @@ Agregue decisiones de oferta creadas en [!DNL Adobe Journey Optimizer] a [!DNL T
 
 Para obtener más información acerca de [!DNL Adobe Journey Optimizer] y las decisiones de oferta, consulte los siguientes temas en la documentación de *[!DNL Journey Optimizer]*:
 
-* [Introducción a Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html?lang=es)
+* [Introducción a Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html)
 
 * [Acerca de Administración de decisiones](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=es)
 
@@ -94,7 +94,7 @@ En [!DNL Adobe Journey Optimizer], puede crear una oferta de imagen a pantalla c
 
 1. En el carril **[!UICONTROL Agregar decisión de oferta]** que se encuentra en el lado derecho del VEC, seleccione la zona protegida que desee y, a continuación, haga clic en Seleccionar decisión de oferta.placement.
 
-   Una [zona protegida](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html?lang=es){target=_blank} en [!DNL Adobe Experience Platform] le permite particionar la instancia en entornos virtuales. Por ejemplo, puede tener un entorno de producción y un entorno de ensayo. Una [ubicación](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html?lang=es){target=_blank} en [!DNL Adobe Journey Optimizer] ayuda a garantizar que el contenido de la oferta correcta se muestre en la ubicación correcta.
+   Una [zona protegida](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank} en [!DNL Adobe Experience Platform] le permite particionar la instancia en entornos virtuales. Por ejemplo, puede tener un entorno de producción y un entorno de ensayo. Una [ubicación](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank} en [!DNL Adobe Journey Optimizer] ayuda a garantizar que el contenido de la oferta correcta se muestre en la ubicación correcta.
 
    ![Listas desplegables de zona protegida y ubicaciones en el cuadro de diálogo Agregar decisión de oferta](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 
@@ -129,3 +129,5 @@ Tenga en cuenta la siguiente información al trabajar con decisiones de oferta:
 * Los informes de [!DNL Target] no proporcionan informes de nivel de decisión de oferta.
 
 * La visualización de [vínculos de control de calidad](/help/main/c-activities/c-activity-qa/activity-qa.md) para [!DNL Target] experiencias que contienen decisiones de oferta afecta al límite de frecuencia establecido en [!DNL Adobe Journey Optimizer] para esas decisiones de oferta.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-offer-decision.md}}

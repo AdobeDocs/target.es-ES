@@ -3,6 +3,8 @@ keywords: varias páginas;prueba de trayecto;actividad de varias páginas
 description: Aprenda a crear una actividad de varias páginas en Adobe [!DNL Target] para crear una historia en varias páginas, con un diseño específico para cada página.
 title: ¿Cómo se crea una actividad de varias páginas?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: d000cc73-4729-4ce0-ab30-756dd3ca8545
 TQID: 'https://experienceleague.adobe.com/ZFqgbNp-sLF-ahG-uXKvWY0XPcxO0oZScGkpNX8hDHY'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -58,3 +60,5 @@ Cada página agregada a la actividad puede tener su propio diseño de oferta.
    Haga clic en **[!UICONTROL Agregar página]** ( ![Agregar icono](/help/main/assets/icons/Add.svg) ) para agregar una página adicional, especifique el nombre de página y la dirección URL y haga clic en **[!UICONTROL Guardar]**.
 
 1. Use [!UICONTROL Compositor de experiencias visuales] para diseñar el aspecto de la oferta en cada página.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

@@ -3,6 +3,8 @@ keywords: contenido mixto;seguro;inseguro;chrome;solución de problemas;vec;comp
 description: Obtenga información sobre cómo habilitar contenido mixto en [!DNL Chrome], [!DNL Firefox] y [!DNL Edge].
 title: Cómo se habilita el contenido mixto en mi explorador
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: a2209af6-65e5-427e-b2cb-53b803728ef3
 TQID: 'https://experienceleague.adobe.com/6Q1UvNmU-vSr9sp3pe2JN-wkjFUMWFxtPkgQegArrVw'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '624'
 ht-degree: 11%
@@ -92,3 +94,5 @@ De manera predeterminada, [!DNL Firefox] bloquea las páginas que mezclan conten
 1. Desplácese hasta **[!UICONTROL Contenido no seguro]** y haga clic en él.
 1. Junto a **[!UICONTROL Permitir]**, haz clic en **[!UICONTROL Agregar]**, ingresa el sitio en el que deseas permitir contenido no seguro y luego haz clic en **[!UICONTROL Agregar]**.
 1. Vuelva a cargar la página del VEC.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-mixed-content.md}}

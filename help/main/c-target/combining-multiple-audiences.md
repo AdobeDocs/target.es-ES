@@ -3,6 +3,8 @@ keywords: público;reglas de público;combinar públicos;combinación de públic
 description: Aprenda a combinar varias audiencias (incluidas las de Adobe Experience Cloud y las de [!DNL Target]) sobre la marcha para crear audiencias específicas.
 title: ¿Puedo combinar varias audiencias para crear una nueva audiencia?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 1d9bff9c-f63b-4e15-9809-71b046158b71
 TQID: https://experienceleague.adobe.com/Y46Mlx-YgD1-N5U9tC4stYJeS0SfOpTJ87TAhTrSPQc
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 58%
@@ -27,7 +29,7 @@ Combine varias audiencias (incluidas las audiencias [!DNL Adobe Experience Cloud
 
 >[!NOTE]
 >
->El origen de [!DNL Adobe Experience Platform] está disponible para todos los clientes de [!DNL Target] que usan [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=es){target=_blank}. Las audiencias disponibles de [!DNL Adobe Experience Platform] se pueden usar tal cual o combinadas con audiencias existentes, como se explica en este tema.
+>El origen de [!DNL Adobe Experience Platform] está disponible para todos los clientes de [!DNL Target] que usan [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=en){target=_blank}. Las audiencias disponibles de [!DNL Adobe Experience Platform] se pueden usar tal cual o combinadas con audiencias existentes, como se explica en este tema.
 >
 >Para obtener más información, consulte [Usar audiencias de Adobe Experience Platform](/help/main/c-target/c-audiences/audiences.md#aep).
 
@@ -134,3 +136,5 @@ Cuando edita una actividad existente, puede crear un público combinado ad-hoc.
    ![Cambiar público](assets/combine_multiple_audiences8.png)
 
 1. Realice el [paso 2](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) de la sección “Crear un público combinado al crear una actividad” para crear un público combinado.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-combining-multiple-audiences.md}}

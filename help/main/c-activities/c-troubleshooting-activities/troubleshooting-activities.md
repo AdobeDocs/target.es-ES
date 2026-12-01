@@ -3,6 +3,8 @@ keywords: solucionar problemas de target;resolución de problemas de target;cont
 description: Encontrará sugerencias para la resolución de problemas en caso de que la actividad de Adobe [!DNL Target] no aparezca en el sitio.
 title: ¿Cómo puedo solucionar problemas de actividades?
 feature: Activities
+role: User, Developer
+level: Beginner, Intermediate
 exl-id: 6aa0486a-9ca3-4545-ae06-9b02e586d777
 TQID: 'https://experienceleague.adobe.com/L-011t7q6c3aICs0ZrM01m9pZByH86FKGiLG1A7Rl2s'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9621044454d3e1b47c06cac2ad5d08cba8e482c0
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -209,3 +211,5 @@ En casos excepcionales, si la métrica de conversión de la actividad que clasif
 Si desea enviar ambas métricas en la misma solicitud, puede usar **[!UICONTROL Configuración avanzada]** para especificar que el visitante permanezca en la misma experiencia después de la conversión.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-troubleshooting-activities.md}}

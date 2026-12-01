@@ -3,6 +3,8 @@ keywords: varios valores;atributos;recomendaciones;varios valores;varios valores
 description: Aprenda a trabajar con un campo de varios valores en [!DNL Target Recommendations] mediante operadores especiales de varios valores.
 title: Trabajo con atributos de varios valores
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 82018a9a-0983-458c-9387-3602dab4409b
 TQID: 'https://experienceleague.adobe.com/FrjVxvYfGh2o-qomXRbVh6WS6f65Mja41gBMhejEPlE'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '502'
 ht-degree: 2%
@@ -169,3 +171,5 @@ Esta llamada está emparejada con JavaScript en la página que pasa el contenido
    mboxCreate('myMbox','entity.id=<key>','favorites=["a","b","c"]');
 </script>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-work-with-multi-value-attributes.md}}

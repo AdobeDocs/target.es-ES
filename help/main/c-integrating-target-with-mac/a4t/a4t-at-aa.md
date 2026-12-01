@@ -3,6 +3,8 @@ keywords: a4t;A4T;Analytics como fuente de informes para Target;analytics para T
 description: Aprenda a crear actividades de [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática] en [!DNL Target] que usen [!DNL Analytics] como fuente de informes (A4T).
 title: ¿Admite A4T actividades de [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática]?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 3302f26d-c445-4779-8435-be142d5cea8c
 TQID: 'https://experienceleague.adobe.com/VVbjMp7jYDyslZ8ubn8ntPufLK8nKGI9k3ZGh1DLWWs'
 product_v2:
@@ -35,7 +37,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1511'
 ht-degree: 6%
@@ -49,7 +51,7 @@ La integración con A4T le permite:
 * Usa la capacidad de bandido multibrazo de [Asignación automática](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) para dirigir el tráfico a las experiencias ganadoras.
 * Use el algoritmo de aprendizaje automático de [Segmentación automática](/help/main/c-activities/auto-target/auto-target-to-optimize.md) para elegir la mejor experiencia para cada visitante. [!UICONTROL La segmentación automática] elige la mejor experiencia en función del perfil, el comportamiento y el contexto de cada usuario, todo ello con una métrica de objetivos de [!DNL Adobe Analytics] y las abundantes capacidades de análisis e informes de [!DNL Adobe Analytics].
 
-Asegúrese de que ha [implementado A4T para su uso con pruebas A/B y actividades de segmentación de experiencias](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Si usa `analyticsLogging = client_side`, también debe pasar el valor `sessionId` a [!DNL Analytics]. Para obtener más información, consulte [Informes de Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=es){target=_blank} en la *Guía para desarrolladores de Adobe Target*.
+Asegúrese de que ha [implementado A4T para su uso con pruebas A/B y actividades de segmentación de experiencias](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Si usa `analyticsLogging = client_side`, también debe pasar el valor `sessionId` a [!DNL Analytics]. Para obtener más información, consulte [Informes de Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} en la *Guía para desarrolladores de Adobe Target*.
 
 En primer lugar:
 
@@ -149,7 +151,7 @@ Algunas limitaciones y notas se aplican a las actividades [!UICONTROL Asignació
 ### Asignación automática {#aa}
 
 * **Frecuencia de entrenamiento**: [!UICONTROL Asignación automática] modelos continúan entrenando cada hora, como de costumbre.
-* **Modelos de atribución**: [!DNL Target] usa el modelo de atribución predeterminado de [!DNL Adobe Analytics] para [!UICONTROL &#x200B; actividades de Asignación automática] que usan A4T.
+* **Modelos de atribución**: [!DNL Target] usa el modelo de atribución predeterminado de [!DNL Adobe Analytics] para [!UICONTROL  actividades de Asignación automática] que usan A4T.
 * **Confianza**: La fórmula de confianza utilizada por las actividades [!UICONTROL Asignación automática] es diferente de la fórmula mostrada de forma predeterminada en el panel [!DNL Adobe Analytics] [!UICONTROL A4T]. [Como se describe aquí](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), [!UICONTROL Asignación automática] usa intervalos de confianza más conservadores que las actividades de [!UICONTROL Prueba A/B] normales. Estos niveles de confianza conservadores compensan las evaluaciones repetidas (picos) de los datos. Como resultado, el informe predeterminado de [!DNL Adobe Analytics] muestra intervalos de confianza más estrechos en comparación con los intervalos que usa el algoritmo de asignación automática [!UICONTROL Auto-Allocate]. Sin embargo, puede determinar qué experiencia se ve favorecida por los algoritmos en función de qué experiencia se le envían más visitantes únicos.
 * **Estado del ganador**: Actualmente, las insignias [&quot;Ningún ganador aún&quot; y &quot;Ganador&quot;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) no están disponibles en el panel [!UICONTROL A4T] en [!DNL Analysis Workspace]. Estas insignias tampoco están disponibles si se ve el mismo informe en [!DNL Target]. Se debe ignorar un distintivo de &quot;estrella&quot; ganador que se muestra en un informe [!DNL Target] para una actividad de [!UICONTROL Asignación automática] que usa A4T. Este distintivo refleja los cálculos de confianza habituales y no los cálculos utilizados por [!UICONTROL Asignación automática].
 
@@ -161,7 +163,7 @@ Algunas limitaciones y notas se aplican a las actividades [!UICONTROL Asignació
 
 * Cuando se usa [!DNL Analytics] como origen de datos para una actividad de [!UICONTROL segmentación automática], las sesiones finalizan después de que hayan transcurrido seis horas. No se contabilizan las conversiones que se producen después de seis horas.
 
-Para obtener más información, consulte [Modelos de atribución y ventanas retroactivas](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=es) en la *Guía de herramientas de Analytics*.
+Para obtener más información, consulte [Modelos de atribución y ventanas retroactivas](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html) en la *Guía de herramientas de Analytics*.
 
 ## Tutoriales
 
@@ -180,3 +182,4 @@ Este tutorial lo guiará por las modificaciones recomendadas para analizar las a
 Para obtener más información, consulte [Cómo configurar informes de A4T en Analysis Workspace para actividades de segmentación automática](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=es){target=_blank} en *Tutoriales de Adobe Target*.
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

@@ -3,6 +3,8 @@ keywords: compositor de experiencias visuales;vec;wysiwyg
 description: Aprenda los conceptos básicos del uso del Compositor de experiencias visuales (VEC) en Adobe Target. El VEC es un editor de WYSIWYG que permite crear fácilmente experiencias personalizadas.
 title: ¿Cómo utilizo el Compositor de experiencias visuales (VEC)?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: 51650f2a-1f24-40c7-8692-77f55656b4f6
 TQID: 'https://experienceleague.adobe.com/X4nfYuOtD3TVusnVIIEZhXwUdCZ-dMvbZeJlrkmI9Hs'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -114,3 +116,5 @@ Una vez cancelada la carga de la página, es posible cambiar entre experiencias 
 Para detener la carga de la página, haga clic en **[!UICONTROL Cancelar carga]** mientras se carga la página. La página permanece descargada para esta actividad durante la sesión de edición actual, a menos que se vuelva a cargar.
 
 Haga clic en **[!UICONTROL Recargar]** para reanudar la administración de experiencias en la actividad actual o agregar nuevas modificaciones.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-visual-experience-composer.md}}

@@ -3,6 +3,8 @@ keywords: Segmentación;eec;compositor de experiencias visuales;resolución de p
 description: Aprenda a solucionar problemas que a veces ocurren en el [!DNL Adobe Target] [!UICONTROL Compositor de experiencias mejorado] (EEC) en ciertas condiciones.
 title: ¿Cómo puedo solucionar problemas relacionados con [!UICONTROL Enhanced Experience Composer]?
 feature: Visual Experience Composer (VEC)
+role: Admin
+level: Intermediate
 exl-id: 7dea7707-5d9f-49c4-9ccd-618eeb7b3568
 TQID: 'https://experienceleague.adobe.com/Yan2cKWjs-u9JHQzT-PiRAFdxUJa1JSHS-fT68yxIjg'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 5%
@@ -168,7 +170,7 @@ Este mensaje de error tiene dos causas posibles:
 
 +++ El EEC no se carga en páginas seguras de un sitio que utiliza TLS 1.0
 
-El mensaje de error descrito en el elemento anterior se puede mostrar cuando las direcciones IP están incluidas en la lista de permitidos, pero el sitio web no admite TLS 1.2. [!DNL Target] actualmente usa la versión 1.2 como configuración predeterminada. Antes de [!DNL Target] 18.4.1 (25 de abril de 2018), la configuración predeterminada admitía TLS 1.0. Para obtener más información, consulte [Cambios de cifrado de TLS (Transport Layer Security)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=es){target=_blank}.
+El mensaje de error descrito en el elemento anterior se puede mostrar cuando las direcciones IP están incluidas en la lista de permitidos, pero el sitio web no admite TLS 1.2. [!DNL Target] actualmente usa la versión 1.2 como configuración predeterminada. Antes de [!DNL Target] 18.4.1 (25 de abril de 2018), la configuración predeterminada admitía TLS 1.0. Para obtener más información, consulte [Cambios de cifrado de TLS (Transport Layer Security)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html){target=_blank}.
 
 Para comprobar la versión TLS de un sitio web en Firefox (otros navegadores tienen pasos similares):
 
@@ -185,7 +187,7 @@ Para comprobar la versión TLS de un sitio web en Firefox (otros navegadores tie
 
    ![Ventana de información de página de Firefox, ficha Seguridad, con la versión TLS resaltada en Detalles técnicos](assets/firefox_more_info_3.png)
 
-1. Si el sitio web muestra TLS 1.0, consulte [Cambios en el cifrado de TLS (Seguridad de capa de transporte)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=es){target=_blank} para obtener información acerca de la directiva de compatibilidad con TLS de [!DNL Target]. Para solucionar la situación por el momento (válido hasta el 12 de septiembre de 2018), póngase en contacto con el [Servicio de atención al cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para configurar con la versión TLS y el dominio.
+1. Si el sitio web muestra TLS 1.0, consulte [Cambios en el cifrado de TLS (Seguridad de capa de transporte)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html){target=_blank} para obtener información acerca de la directiva de compatibilidad con TLS de [!DNL Target]. Para solucionar la situación por el momento (válido hasta el 12 de septiembre de 2018), póngase en contacto con el [Servicio de atención al cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para configurar con la versión TLS y el dominio.
 
 +++
 
@@ -194,3 +196,5 @@ Para comprobar la versión TLS de un sitio web en Firefox (otros navegadores tie
 Asegúrese de que las direcciones IP del proxy no estén bloqueadas en el entorno. Las direcciones se enumeran en [Lista de permitidos de las direcciones IP del proxy EEC](#eec-ip-addresses).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md}}

@@ -3,6 +3,8 @@ keywords: Crear A/B;prueba A/B;actividad A/B;nueva actividad a/b;crear a/b
 description: Use el [!UICONTROL Compositor de experiencias visuales] (VEC) para crear actividades de prueba A/B directamente en una página habilitada para [!DNL Target].
 title: ¿Cómo se crea una prueba A/B?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 76002873-0b7c-44a8-8e89-8ad28b63eccb
 TQID: 'https://experienceleague.adobe.com/3oJeJ1q8KeFLZhUJseG6hOe6xJqH4CKILIUglcL7E3M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 10%
@@ -42,7 +44,7 @@ Use **[!UICONTROL Compositor de experiencias visuales]** (VEC) en [!DNL Adobe Ta
 
 >[!NOTE]
 >
->Además de la actividad **[!UICONTROL Prueba A/B]** manual **(predeterminada) (que se describe en este artículo), [!DNL Target] proporciona dos tipos adicionales de actividades de**&#x200B;[!UICONTROL &#x200B; Prueba A/B &#x200B;]&#x200B;**:**&#x200B;[!UICONTROL &#x200B; Asignación automática &#x200B;]&#x200B;**y**&#x200B;[!UICONTROL &#x200B; Segmentación automática &#x200B;]&#x200B;**.**
+>Además de la actividad **[!UICONTROL Prueba A/B]** manual ]**(predeterminada) (que se describe en este artículo), [!DNL Target] proporciona dos tipos adicionales de actividades de**[!UICONTROL  Prueba A/B ]**:**[!UICONTROL  Asignación automática ]**y**[!UICONTROL  Segmentación automática ]**.**[!UICONTROL 
 >
 >Consulte [Tipos de actividades de pruebas A/B](/help/main/c-activities/t-test-ab/test-ab.md#types) en *Información general sobre las pruebas A/B*.
 
@@ -143,7 +145,7 @@ El diagrama de flujo le guía a través de la asignación de una audiencia y su 
    | Método | Qué hace |
    |---|---|
    | **[!UICONTROL Manual (predeterminado)]** | Especifique el porcentaje de visitantes que quiere que vean cada experiencia. Puede dividir los porcentajes de manera uniforme entre todas las experiencias, o especificar porcentajes superiores o inferiores para cada experiencia. El total de todas las experiencias debe ser igual al 100%. |
-   | **[!UICONTROL Asignación automática a la mejor experiencia]** | La mayoría de los participantes en la actividad se dirigen automáticamente a experiencias de mejor rendimiento. Algunos visitantes se asignan a todas las experiencias para mantener la exploración de las experiencias y para detectar cambios en las tendencias de rendimiento. Para obtener más información, consulte [**[!UICONTROL Información general sobre la asignación automática &#x200B;]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview). |
+   | **[!UICONTROL Asignación automática a la mejor experiencia]** | La mayoría de los participantes en la actividad se dirigen automáticamente a experiencias de mejor rendimiento. Algunos visitantes se asignan a todas las experiencias para mantener la exploración de las experiencias y para detectar cambios en las tendencias de rendimiento. Para obtener más información, consulte [**[!UICONTROL Información general sobre la asignación automática ]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview). |
    | **[!UICONTROL Segmentación automática para experiencias personalizadas]** | [!DNL Target] utiliza aprendizaje automático avanzado para personalizar el contenido y dirigir las conversiones al identificar varias experiencias de alto rendimiento definidas por expertos en marketing; a continuación, ofrece a los visitantes la experiencia más adaptada en función de sus perfiles de cliente y del comportamiento pasado de visitantes similares. Para obtener más información, consulte [Información general sobre la segmentación automática](/help/main/c-activities/auto-target/auto-target-to-optimize.md). |
 
    +++
@@ -168,3 +170,5 @@ En la página **[!UICONTROL Objetivos y configuración]**, le dices a [!DNL Targ
 1. Haz clic en **[!UICONTROL Guardar y cerrar]** o en **[!UICONTROL Guardar]**.
 
 Después de crear la actividad, la ficha **[!UICONTROL Información general]** muestra información sobre la actividad, incluido un diagrama de la actividad.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-test-create-ab.md}}

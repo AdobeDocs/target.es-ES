@@ -3,6 +3,8 @@ keywords: preguntas frecuentes;faq;analytics para target;a4T;informe;informes;vi
 description: Encuentre respuestas a preguntas que se plantean a menudo sobre la visualización de informes al usar Analytics for [!DNL Target] (A4T). A4T le permite utilizar los informes de Analytics para [!DNL Target] actividades.
 title: ¿Desea encontrar respuestas a preguntas sobre la visualización de informes con A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: a02eeb34-3975-424b-a046-e51f10ae1823
 TQID: 'https://experienceleague.adobe.com/H1hpX9csogL5grp85Zn1HZleM9GF85W5LU-y-k9MSyc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '2716'
 ht-degree: 26%
@@ -100,7 +102,7 @@ Para obtener más información, consulte [Cómo configurar informes de A4T en An
 +++Respuesta
 [!DNL Reports & Analytics] aplica un modelo de atribución del mismo contacto a las &quot;impresiones de actividad&quot; y a las &quot;conversiones de actividad&quot;, mientras que [!DNL Analysis Workspace] muestra las métricas sin procesar, que pueden aparecer infladas debido a la persistencia de la dimensión [!DNL Target].
 
-Para evaluar las métricas precisas de [!UICONTROL Impresiones de actividad] y [!UICONTROL Conversiones de actividad] en [!DNL Analysis Workspace], asegúrese de que ambas métricas tengan aplicados los modelos de atribución de [!UICONTROL Mismo contacto]. Los modelos se pueden aplicar haciendo clic en el engranaje de configuración de columna, habilitando [!UICONTROL Modelos de atribución no predeterminados] y, a continuación, seleccionando [!UICONTROL Mismo contacto]. Obtenga más información acerca de la atribución en [Información general sobre la inteligencia de atributos](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=es) en la *Guía de herramientas de Analytics*.
+Para evaluar las métricas precisas de [!UICONTROL Impresiones de actividad] y [!UICONTROL Conversiones de actividad] en [!DNL Analysis Workspace], asegúrese de que ambas métricas tengan aplicados los modelos de atribución de [!UICONTROL Mismo contacto]. Los modelos se pueden aplicar haciendo clic en el engranaje de configuración de columna, habilitando [!UICONTROL Modelos de atribución no predeterminados] y, a continuación, seleccionando [!UICONTROL Mismo contacto]. Obtenga más información acerca de la atribución en [Información general sobre la inteligencia de atributos](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html) en la *Guía de herramientas de Analytics*.
 
 +++
 
@@ -166,7 +168,7 @@ El usuario regresa el 1 de abril, ve otras cinco páginas y realiza una compra. 
 
 Dado que ambas experiencias se vieron antes de la conversión, ambas reciben &quot;crédito&quot; por el pedido. Sin embargo, en el sistema solo se ha efectuado un pedido y esto se refleja en el total. Para la creación de informes de [!DNL Target], ya que no va a colocar una actividad de [!DNL Target] en otra actividad para ver cuál tiene más éxito, no importa que todas las actividades que el usuario haya visto obtengan crédito. Está comparando los resultados de dos elementos dentro de la sola actividad. Un usuario no puede ver diferentes experiencias en la misma actividad, por lo que no tiene que preocuparse por la contaminación cruzada del crédito de pedidos.
 
-Para obtener más información, consulte [Variables de conversión (eVar](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=es)) en la *Guía de administración de Analytics*.
+Para obtener más información, consulte [Variables de conversión (eVar](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html)) en la *Guía de administración de Analytics*.
 
 +++
 
@@ -238,9 +240,11 @@ Tenga en cuenta lo siguiente al ver los informes de [!DNL Analytics]:
 Para ver impresiones de actividad en [!DNL Analysis Workspace]:
 
 1. En la interfaz de usuario [!DNL Target], haga clic en **[!UICONTROL Ver en Analytics]**.
-1. Agregue la columna **[!UICONTROL Impresiones de actividad]** al informe [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=es){target=_blank}.
+1. Agregue la columna **[!UICONTROL Impresiones de actividad]** al informe [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank}.
 1. En la columna **[!UICONTROL Impresiones de actividad]**, haga clic en el icono [!UICONTROL Engranaje].
 1. Haga clic en **[!UICONTROL Usar modelo de atribución no predeterminado]**.
 1. Seleccione **[!UICONTROL Mismo modelo táctil]** > **[!UICONTROL Aplicar]**.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-viewing-reports.md}}

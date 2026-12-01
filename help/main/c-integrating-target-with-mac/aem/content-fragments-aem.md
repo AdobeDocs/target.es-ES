@@ -3,6 +3,8 @@ keywords: experiencia;json;aem;adobe experience manager;exportar a adobe target;
 description: Aprenda a utilizar [!DNL Adobe Experience Manager] [!UICONTROL fragmentos de contenido] en [!DNL Adobe Target] actividades.
 title: ¿Cómo Uso [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Fragmentos De Contenido]?
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 2057d9fe-c0f9-41d5-82e1-529db9ef7ca5
 TQID: https://experienceleague.adobe.com/tb500kFSZoR3czs10Gs3EIOWEX2ybnd7tSWwDmWSMWQ
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 20%
@@ -51,7 +53,7 @@ Tenga en cuenta lo siguiente al trabajar con AEM [!UICONTROL Fragmentos de conte
 
 * Solo puede consumir [!UICONTROL fragmentos de contenido] en [!DNL Target] actividades usando el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md). Usted *no puede* consumir [!UICONTROL fragmentos de contenido] en [!DNL Target] actividades usando el [!UICONTROL Compositor de experiencias visuales] (VEC).
 
-Para obtener más información sobre [!UICONTROL Fragmentos de contenido] y [!UICONTROL Fragmentos de experiencia] de AEM, consulte [Fragmentos de experiencia[[!UICONTROL 6 y [!UICONTROL Fragmentos de contenido] de AEM]](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).]
+Para obtener más información sobre [!UICONTROL Fragmentos de contenido] y [!UICONTROL Fragmentos de experiencia] de AEM, consulte [Fragmentos de experiencia[!UICONTROL 6 y [!UICONTROL Fragmentos de contenido] de AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).]
 
 ## Requisitos {#requirements}
 
@@ -71,7 +73,7 @@ Después de realizar las tareas anteriores, [!UICONTROL Fragmento de contenido] 
 
 [!DNL Target] busca [!UICONTROL Fragmentos de contenido] para importar cada diez minutos. El [!UICONTROL fragmento de contenido] importado debería estar disponible en [!DNL Target] en un plazo de diez minutos, pero este lapso de tiempo debería ser menor en adelante.
 
-El [!UICONTROL fragmento de contenido] se ha importado a [!DNL Target] como una oferta JSON. La versión &quot;principal&quot; del fragmento de contenido [!UICONTROL 1 permanece en [!DNL AEM]. &#x200B;]No puede editar el [!UICONTROL Fragmento de contenido] en [!DNL Target].
+El [!UICONTROL fragmento de contenido] se ha importado a [!DNL Target] como una oferta JSON. La versión &quot;principal&quot; del fragmento de contenido [!UICONTROL 1 permanece en [!DNL AEM]. ]No puede editar el [!UICONTROL Fragmento de contenido] en [!DNL Target].
 
 Puede filtrar y buscar por [!UICONTROL XF de HTML], [!UICONTROL XF de JSON] y [!UICONTROL Fragmentos de contenido] para ayudarle a distinguir entre los distintos tipos de ofertas que se exportan a [!DNL Target].
 
@@ -91,7 +93,7 @@ Solo puede consumir [!UICONTROL fragmentos de contenido] en [!DNL Target] activi
 
 **Para consumir [!UICONTROL Fragmentos de contenido] usando el [!UICONTROL Compositor de experiencias basadas en formularios]:**
 
-1. En [!DNL Target], mientras crea o edita una experiencia en el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E), seleccione la ubicación de la página donde desea insertar contenido de [!DNL AEM] y, a continuación, seleccione **[!UICONTROL Cambiar fragmento de contenido]** para mostrar la lista [!UICONTROL Elegir un fragmento de contenido].
+1. En [!DNL Target], mientras crea o edita una experiencia en el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), seleccione la ubicación de la página donde desea insertar contenido de [!DNL AEM] y, a continuación, seleccione **[!UICONTROL Cambiar fragmento de contenido]** para mostrar la lista [!UICONTROL Elegir un fragmento de contenido].
 
    ![content_fragment_list image](/help/main/c-integrating-target-with-mac/aem/assets/choose-content-fragment.png)
 
@@ -103,6 +105,8 @@ Solo puede consumir [!UICONTROL fragmentos de contenido] en [!DNL Target] activi
 ## Información adicional
 
 * [!DNL Target] busca [!UICONTROL Fragmentos de contenido] para importar cada diez minutos. El [!UICONTROL fragmento de contenido] importado debería estar disponible en [!DNL Target] en un plazo de diez minutos, pero este lapso de tiempo debería ser menor en adelante.
-* El [!UICONTROL fragmento de contenido] se ha importado a [!DNL Target] como una oferta JSON. La versión &quot;principal&quot; del fragmento de contenido [!UICONTROL 1 permanece en [!DNL AEM]. &#x200B;]No puede editar el [!UICONTROL Fragmento de contenido] en [!DNL Target].
+* El [!UICONTROL fragmento de contenido] se ha importado a [!DNL Target] como una oferta JSON. La versión &quot;principal&quot; del fragmento de contenido [!UICONTROL 1 permanece en [!DNL AEM]. ]No puede editar el [!UICONTROL Fragmento de contenido] en [!DNL Target].
 * No puede crear [!UICONTROL Fragmentos de contenido] usando [!DNL Adobe I/O]. Cree [!UICONTROL fragmentos de contenido] mediante AEM, tal como se explicó anteriormente.
 * Si actualiza el [!UICONTROL Fragmento de contenido] en AEM, el [!UICONTROL Fragmento de contenido] debe publicarse y exportarse de nuevo a [!DNL Target] para que [!DNL Target] pueda usar los cambios más recientes.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-content-fragments-aem.md}}

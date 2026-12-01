@@ -3,6 +3,8 @@ keywords: asignación de tráfico automatizada;segmentación;aumentar recuento y
 description: Aprenda a usar una actividad [!UICONTROL Asignación automática] en [!DNL Adobe Target] que identifique un ganador entre dos o más experiencias y le reasigne automáticamente más tráfico.
 title: ¿Qué es una actividad de [!UICONTROL asignación automática]?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 2d1ddd71-2ca6-4f00-9d0c-eb25ede8fdb8
 TQID: 'https://experienceleague.adobe.com/V5ZS2vBGVilH0-4bacB4x7iQi8M6qroLe3R9LNMoVEc'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 16%
@@ -105,7 +107,7 @@ La ilustración muestra cómo progresa el tráfico asignado a cada experiencia d
 | ![Ronda 2](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-2.png){width="200" zoomable="yes"} | **Ronda 2**: el 80% del tráfico se asigna a las experiencias A y D (un 40% a cada una). El 20 % del tráfico se asigna de forma aleatoria, por lo que las experiencias A, B, C y D obtienen cada una el 5 % del tráfico. Durante esta ronda, la experiencia B presenta un buen rendimiento.<ul><li>El algoritmo decide que la experiencia D pasa a la siguiente ronda porque tiene la tasa de conversión más alta (tal y como indica la escala vertical de cada actividad).</li><li>El algoritmo decide que la experiencia B también supera esta segunda prueba porque tiene la cota superior más alta del intervalo de confianza del 95 % de Bernstein en comparación con las demás experiencias.</li></ul>Las experiencias D y B pasan a la siguiente ronda. |
 | ![Ronda 3](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-3.png){width="200" zoomable="yes"} | **Ronda 3**: el 80% del tráfico se asigna a las experiencias B y D (un 40% a cada una). El 20 % del tráfico se asigna de forma aleatoria, por lo que las experiencias A, B, C y D obtienen cada una el 5 % del tráfico. Durante esta ronda, la experiencia D sigue teniendo un buen rendimiento y la experiencia C también logra buenos resultados.<ul><li>El algoritmo decide que la experiencia D pasa a la siguiente ronda porque tiene la tasa de conversión más alta (tal y como indica la escala vertical de cada actividad).</li><li>El algoritmo decide que la experiencia C también pasa a la siguiente ronda porque tiene la cota superior más alta del intervalo de confianza del 95 % de Bernstein de las experiencias restantes.</li></ul>Las experiencias D y C pasan a la siguiente ronda. |
 | ![Ronda 4](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-4.png){width="200" zoomable="yes"} | **Ronda 4**: el 80% del tráfico se asigna a las experiencias C y D (un 40% a cada una). El 20 % del tráfico se asigna de forma aleatoria, por lo que las experiencias A, B, C y D obtienen cada una el 5 % del tráfico. Durante esta ronda, la experiencia C presenta un buen rendimiento.<ul><li>El algoritmo decide que la experiencia C pasa a la siguiente ronda porque tiene la tasa de conversión más alta (tal y como indica la escala vertical de cada actividad).</li><li>El algoritmo decide que la experiencia D también supera esta cuarta prueba porque tiene la cota superior más alta del intervalo de confianza del 95 % de Bernstein en comparación con las demás experiencias.</li></ul>Las experiencias C y D pasan a la siguiente ronda. |
-| ![Ronda n](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-n.png){width="200" zoomable="yes"} | **Ronda *n***: a medida que progresa la actividad, una experiencia de alto rendimiento comienza a emerger y el proceso continúa hasta que haya una experiencia ganadora. Cuando el intervalo de confianza de la experiencia con la tasa de conversión más alta no se superponga con el intervalo de confianza de ninguna otra experiencia, se etiqueta el ganador. Se muestra un distintivo [en la página de la actividad ganadora](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) y en la lista&#x200B;**[!UICONTROL &#x200B; Actividad &#x200B;]**.<ul><li>El algoritmo decide que la experiencia C es la clara ganadora.</li></ul>En este punto, el algoritmo proporciona el 80 % del tráfico a la experiencia C, mientras que el 20 % del tráfico sigue proporcionándose aleatoriamente a todas las experiencias (A, B, C y D). En total, C recibe el 85 % del tráfico. En el improbable caso de que el intervalo de confianza del ganador comience a superponerse de nuevo, el algoritmo vuelve al comportamiento de la ronda 4.<br>**Importante**: Si elige un ganador de forma manual antes de que finalice el proceso, sería fácil elegir la experiencia incorrecta. Por ese motivo, lo más recomendable es esperar a que el algoritmo determine cuál es la experiencia ganadora. |
+| ![Ronda n](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-n.png){width="200" zoomable="yes"} | **Ronda *n***: a medida que progresa la actividad, una experiencia de alto rendimiento comienza a emerger y el proceso continúa hasta que haya una experiencia ganadora. Cuando el intervalo de confianza de la experiencia con la tasa de conversión más alta no se superponga con el intervalo de confianza de ninguna otra experiencia, se etiqueta el ganador. Se muestra un distintivo [en la página de la actividad ganadora](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) y en la lista**[!UICONTROL  Actividad ]**.<ul><li>El algoritmo decide que la experiencia C es la clara ganadora.</li></ul>En este punto, el algoritmo proporciona el 80 % del tráfico a la experiencia C, mientras que el 20 % del tráfico sigue proporcionándose aleatoriamente a todas las experiencias (A, B, C y D). En total, C recibe el 85 % del tráfico. En el improbable caso de que el intervalo de confianza del ganador comience a superponerse de nuevo, el algoritmo vuelve al comportamiento de la ronda 4.<br>**Importante**: Si elige un ganador de forma manual antes de que finalice el proceso, sería fácil elegir la experiencia incorrecta. Por ese motivo, lo más recomendable es esperar a que el algoritmo determine cuál es la experiencia ganadora. |
 
 >[!NOTE]
 >
@@ -297,7 +299,7 @@ Este vídeo incluye información sobre cómo configurar la asignación de tráfi
 * Seleccionar el método de asignación de tráfico
 * Asignar tráfico entre distintas experiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507592?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
 
 ### Creación de pruebas A/B (8:36) ![Distintivo de tutorial](/help/main/assets/tutorial.png)
 
@@ -306,4 +308,6 @@ En este vídeo se explica cómo crear una prueba A/B siguiendo el flujo de traba
 * Crear una actividad A/B en [!DNL Adobe Target]
 * Asignar tráfico usando una división manual o una asignación automática
 
->[!VIDEO](https://video.tv.adobe.com/v/30133?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17391)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

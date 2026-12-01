@@ -3,6 +3,8 @@ keywords: Recommendations;oferta;previsualización;inicio;estado;criterios;algor
 description: Obtenga información sobre cómo obtener una vista previa de la actividad de Recommendations de Adobe [!DNL Target] para asegurarse de que los resultados estén disponibles antes de iniciar la actividad.
 title: ¿Cómo puedo obtener una vista previa e iniciar una actividad de Recommendations?
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 60391778-4d48-4c41-a7c5-fedcfabf2530
 TQID: 'https://experienceleague.adobe.com/21swhpZie0QN09m0LB7VwVO-9U6GWxQ0kbthPlnns18'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -157,3 +159,5 @@ Cuando los resultados históricos de la creación de informes deban conservarse 
 1. Ponga en pausa la actividad modificada (actividad 2) y cambie la configuración y los criterios por la actividad original (actividad 1).
 1. Previsualice la actividad original (actividad 1) y confirme que los resultados son los deseados.
 1. Vuelva a activar la actividad original (actividad 1).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-previewing-and-launching-your-recommendations-activity.md}}

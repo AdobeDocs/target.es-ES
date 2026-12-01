@@ -2,8 +2,10 @@
 keywords: Automated Personalization;aplicación;previsualización;excluir experiencia
 description: Obtenga información sobre cómo obtener una vista previa de cada experiencia en una actividad de [!UICONTROL Automated Personalization] (AP) con el [!UICONTROL Compositor de experiencias visuales] (VEC).
 title: ¿Cómo puedo obtener una vista previa de las experiencias de [!UICONTROL Automated Personalization] en el VEC?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: b346e9cb-f4db-4777-8671-cf714bed465a
 TQID: 'https://experienceleague.adobe.com/wkD1Z3b72D9Wm31yKFvSKJDNUeyHjKL0tzkeah7teQQ'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '275'
 ht-degree: 7%
@@ -54,3 +56,5 @@ ht-degree: 7%
    * Para excluir una experiencia, haz clic en el icono **[!UICONTROL Más acciones]** (![Más acciones](/help/main/assets/icons/MoreSmallList.svg)) que está junto a la experiencia y, a continuación, haz clic en **[!UICONTROL Excluir]**.
    * Para excluir varias experiencias, selecciona las casillas de verificación de las experiencias y haz clic en **[!UICONTROL Excluir]**.
    * Para incluir varias experiencias que se excluyeron, selecciona las casillas de verificación de las experiencias y haz clic en **[!UICONTROL Incluir]**.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

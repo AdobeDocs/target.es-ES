@@ -3,10 +3,12 @@ keywords: Adobe Target;Compañero de trabajo;IA;habilidades;experimentación;Rec
 title: Aptitudes de compañero para Adobe Target
 description: Obtenga información acerca de las habilidades de Coworker disponibles para Adobe Target, como la detección de actividades, la creación de pruebas, el análisis, la composición de audiencias y la resolución de problemas de Recommendations.
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%
@@ -25,7 +27,7 @@ Las habilidades de los compañeros ayudan a los profesionales de Adobe Target a 
 [!DNL Adobe Target] herramientas MCP y Coworker están documentadas por separado y proporcionan diferentes capacidades:
 
 * [Target MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) documenta las herramientas individuales expuestas por el servidor MCP directo, incluidos los tipos de actividades, parámetros, permisos y ámbito de lectura y escritura admitidos.
-* [Coworker](https://experienceleague.adobe.com/es/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) proporciona una capa de orquestación en lenguaje natural independiente que puede combinar capacidades y aplicar flujos de trabajo adicionales.
+* [Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) proporciona una capa de orquestación en lenguaje natural independiente que puede combinar capacidades y aplicar flujos de trabajo adicionales.
 
 La siguiente tabla es una comparación de alto nivel de las capacidades relacionadas.
 
@@ -212,3 +214,5 @@ Las siguientes habilidades están disponibles en el complemento **Target**:
 * &quot;¿Los problemas de entrega o configuración afectan a mis recomendaciones?&quot;
 
 >[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-coworker-skills.md}}

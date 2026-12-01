@@ -3,6 +3,8 @@ keywords: oferta de redireccionamiento;crear oferta de redireccionamiento;añadi
 description: Aprenda a crear ofertas de redireccionamiento para guiar fácilmente a los navegadores a nuevas páginas.
 title: ¿Cómo Se Crean Ofertas De Redireccionamiento?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 TQID: 'https://experienceleague.adobe.com/-kFkgCCbzb34aNAxW-Q1CqmyK9rETL0qVMQeEP9JtrY'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1191'
 ht-degree: 24%
@@ -130,3 +132,5 @@ Aplique ofertas de redireccionamiento utilizando [[!UICONTROL Compositor de expe
 1. Haga clic en la lista desplegable **[!UICONTROL Contenido]**, haga clic en el icono **[!UICONTROL Lista]** ( ![Lista](/help/main/assets/icons/MoreSmallList.svg) ) y, a continuación, haga clic en **[!UICONTROL Cambiar oferta de redirección]**.
 1. Seleccione la oferta de redireccionamiento deseada del cuadro de diálogo [!UICONTROL Seleccionar oferta de redireccionamiento] y, a continuación, haga clic en **[!UICONTROL Agregar]**.
 1. Termine de configurar la actividad.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}

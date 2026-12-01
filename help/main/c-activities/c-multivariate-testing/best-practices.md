@@ -3,6 +3,8 @@ keywords: mvt;prueba multivariable;prácticas recomendadas de pruebas multivaria
 description: Obtenga información sobre cómo mejorar el rendimiento, evitar problemas y corregir problemas conocidos que podrían producirse al crear y ejecutar actividades de [!UICONTROL Prueba multivariada] en [!DNL Adobe Target].
 title: ¿Cuáles son las prácticas recomendadas para una actividad de [!UICONTROL prueba multivariable]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: bcd15517-1b5f-4425-9404-1d7dd0689e28
 TQID: 'https://experienceleague.adobe.com/nQEf5GZ8-zVZakygPtMAYWk-xoJPdcycFbzCNKTqJ-k'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '868'
 ht-degree: 30%
@@ -104,3 +106,5 @@ Las siguientes sugerencias le ayudarán a mejorar el rendimiento, evitar problem
 * **Si el grupo de informes no se carga cuando edita una actividad que usa métricas basadas en [!DNL Analytics] (se muestra un control de número),** cambia las métricas a [!DNL Target] métricas y, a continuación, cambia de nuevo a las métricas basadas en [!DNL Analytics]. Ahora el grupo de informes debería cargarse.
 
 * **Siga una prueba MVT con una o más pruebas A/B** para determinar el mejor contenido posible para los resultados que desea. Después de elegir qué ubicaciones y qué contenido le resultan más útiles para lograr sus objetivos, puede realizar una prueba A/B para refinar aún más los resultados. Por ejemplo, cuando sepa qué ubicaciones son las más importantes, pruebe dos imágenes específicas entre sí o compare las palabras o los colores de un call to action.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-best-practices.md}}

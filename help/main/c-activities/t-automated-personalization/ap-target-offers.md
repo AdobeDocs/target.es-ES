@@ -2,8 +2,10 @@
 keywords: personalización automatizada;ofertas;target;audiencia;reglas de segmentación;segmentación
 description: Descubra cómo segmentar ofertas individuales para audiencias específicas mediante actividades [!UICONTROL Automated Personalization] (AP).
 title: ¿Cómo Puedo Segmentar [!UICONTROL Ofertas De Automated Personalization]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 solution: Target,Analytics
 exl-id: 633308dd-437b-4525-a7f8-69656c7d89be
 TQID: 'https://experienceleague.adobe.com/AVqyD-Von-gzuVXC09N9qHY5hEe1QLQwSavCE0mp7Ok'
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '494'
 ht-degree: 8%
@@ -83,3 +85,5 @@ Las reglas de segmentación de audiencia controlan qué visitantes pueden ver ca
 1. Haga clic en **[!UICONTROL Finalizado]**.
 
 Las reglas de segmentación ahora se aplican a las ofertas seleccionadas, por lo que solo los visitantes que pertenecen a las audiencias asignadas pueden verlas.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-target-offers.md}}

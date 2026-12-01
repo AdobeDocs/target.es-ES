@@ -2,8 +2,10 @@
 keywords: solución de problemas;preguntas más frecuentes;FAQ;recomendaciones;caracteres especiales;ponderación de atributos;similitud de contenido
 description: Vea una lista de preguntas frecuentes y sus respuestas acerca de [!DNL Target Recommendations] actividades.
 title: ¿Dónde puedo encontrar preguntas y respuestas acerca de [!DNL Recommendations]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: aaa52923-1c2d-44ae-bd89-671329222077
 TQID: 'https://experienceleague.adobe.com/Hz37Dp21q-25Pj6mmbiaGqONY14eImVB9Ebz8VH9hMA'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -59,7 +61,7 @@ Se puede intentar realizar una sola llamada con 50 000 productos. Si la llamada 
 
 No hay un límite estricto en el número de filas o en el tamaño del archivo para la carga de un archivo CSV de fuente. Como práctica recomendada, Adobe recomienda limitar el archivo CSV a 1 GB para evitar errores durante la carga. Lo ideal es que un archivo que supere 1 GB se divida en varios archivos de fuentes.
 
-El número máximo de columnas de atributos personalizados es 100 y los atributos personalizados están limitados a 4096 caracteres. Hay otros límites en la longitud de las columnas requeridas disponibles en la página Limitaciones de [[!DNL Target] &#x200B;](/help/main/r-troubleshooting-target/target-limits.md).
+El número máximo de columnas de atributos personalizados es 100 y los atributos personalizados están limitados a 4096 caracteres. Hay otros límites en la longitud de las columnas requeridas disponibles en la página Limitaciones de [[!DNL Target] ](/help/main/r-troubleshooting-target/target-limits.md).
 
 +++
 
@@ -156,7 +158,7 @@ Si el visitante no tiene dos sesiones activas a la vez, los artículos vistos re
 
 Los criterios disponibles dependen de la categoría actual. Cuando se crean ofertas de recomendaciones, el selector de algoritmo muestra criterios basados en el ID de categoría. Si la ubicación donde se aplican los criterios no contiene el ID de categoría, determinados criterios no están disponibles en el selector de algoritmo. Si se utiliza una ubicación en la que el ID de categoría está presente en el mbox, el selector de criterios contendrá todos los criterios aplicables.
 
-[!DNL Target] tiene un valor de [Filtrar los criterios no compatibles](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=es){target=_blank} que controla el filtrado inteligente del selector de algoritmo. Para obtener acceso al valor **[!UICONTROL Filtrar los criterios no compatibles]**, haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Recommendations]**.
+[!DNL Target] tiene un valor de [Filtrar los criterios no compatibles](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} que controla el filtrado inteligente del selector de algoritmo. Para obtener acceso al valor **[!UICONTROL Filtrar los criterios no compatibles]**, haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Recommendations]**.
 
 ![Página de configuración de Recommendations con la opción Filtrar los criterios no compatibles resaltada](assets/recs_settings_filter.png)
 
@@ -355,3 +357,5 @@ Los siguientes son problemas conocidos de las actividades [!UICONTROL Recommenda
 * Las entidades caducadas caducan correctamente después de 60 días de no recibir actualizaciones a través de una fuente o la API. Sin embargo, las entidades caducadas no se quitan del índice **[!UICONTROL Búsqueda en el catálogo]** después de la caducidad. Las entidades eliminadas a través de una fuente o la API tampoco se eliminan actualmente del índice **[!UICONTROL Búsqueda en el catálogo]**. (IRI-857)
 * Las ofertas [!DNL Recommendations] en las actividades A/B y de segmentación de experiencias no muestran una previsualización concreta de la bandeja [!DNL Recommendations]. (TGT-33426)
 * El estado de la fuente de criterios personalizados que se muestra en la lista de criterios (tarjeta) se actualiza cada diez minutos, y es posible que pasen más de diez minutos de la fecha en circunstancias excepcionales. El estado que se muestra en la vista de edición de criterios personalizados se obtiene en tiempo real y siempre está actualizado. (TGT-35896, TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: opciones del explorador;tipo;tipo de explorador;idioma del explorador;idioma;versión;versión del explorador
-description: Aprenda a crear audiencias en  [!DNL Adobe Target]  para segmentar usuarios que usen un explorador específico u opciones específicas del explorador cuando visiten la página.
+description: Aprenda a crear audiencias en [!DNL Adobe Target] para segmentar usuarios que usen un explorador específico u opciones específicas del explorador cuando visiten la página.
 title: ¿Puedo segmentar visitantes según el tipo de explorador?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1116
+source-wordcount: '1117'
 ht-degree: 35%
-
 ---
-
 # [!UICONTROL Explorador]
 
 Puede segmentar usuarios que usen un navegador específico y opciones del navegador concretas cuando visiten una página.
@@ -48,28 +48,28 @@ Hay dos formar de segmentar según el navegador:
 
 * **Audiencia prediseñada:** utilice la audiencia prediseñada si quiere segmentar solo los visitantes que usan un navegador concreto para visitar el sitio. Por ejemplo, si ofrece una extensión [!DNL Chrome], solo se dirigiría a [!DNL Chrome] usuarios.
 
-   1. Al configurar la actividad, seleccione el explorador en la lista desplegable.
+  1. Al configurar la actividad, seleccione el explorador en la lista desplegable.
 
-      Esta opción dirige la actividad únicamente a los visitantes que usan el navegador especificado.
+     Esta opción dirige la actividad únicamente a los visitantes que usan el navegador especificado.
 
-      ![Usuarios de Chrome de destino](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![Usuarios de Chrome de destino](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **Regla de audiencia de explorador personalizada:** Una audiencia personalizada le permite segmentar varios exploradores o configurar reglas o exclusiones para exploradores, versiones de exploradores o idiomas específicos. Esta funcionalidad proporciona una flexibilidad considerable a la hora de segmentar una actividad según los atributos del explorador.
 
-   1. En la interfaz [!DNL Target], haga clic en **[!UICONTROL Audiencias]** > **[!UICONTROL Crear audiencia]**.
-   1. Asigne un nombre a la audiencia y añada una descripción opcional.
-   1. Arrastre y suelte **[!UICONTROL Browser]** en el Generador de audiencias.
+  1. En la interfaz [!DNL Target], haga clic en **[!UICONTROL Audiencias]** > **[!UICONTROL Crear audiencia]**.
+  1. Asigne un nombre a la audiencia y añada una descripción opcional.
+  1. Arrastre y suelte **[!UICONTROL Browser]** en el Generador de audiencias.
 
-      ![Reglas > Explorador](assets/target_browser.png)
+     ![Reglas > Explorador](assets/target_browser.png)
 
-   1. Haga clic en **[!UICONTROL Seleccionar]** y, a continuación, elija una de estas opciones:
+  1. Haga clic en **[!UICONTROL Seleccionar]** y, a continuación, elija una de estas opciones:
 
-      * **Tipo:** dirija la actividad a un navegador o exclúyalo. Consulte [Tipo](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56).
-      * **Idioma:** Dirija la actividad a ciertos navegadores que están configurados para usar idiomas específicos o exclúyalos. Consulte [Idioma](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1).
-      * **Versión:** dirija la actividad a ciertas versiones del navegador o exclúyalas. Consulte [Versión](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
+     * **Tipo:** dirija la actividad a un navegador o exclúyalo. Consulte [Tipo](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56).
+     * **Idioma:** Dirija la actividad a ciertos navegadores que están configurados para usar idiomas específicos o exclúyalos. Consulte [Idioma](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1).
+     * **Versión:** dirija la actividad a ciertas versiones del navegador o exclúyalas. Consulte [Versión](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
 
-   1. (Opcional) Configure reglas adicionales para la audiencia.
-   1. Haga clic en **[!UICONTROL Finalizado]**.
+  1. (Opcional) Configure reglas adicionales para la audiencia.
+  1. Haga clic en **[!UICONTROL Finalizado]**.
 
   El siguiente ejemplo muestra una audiencia que incluye [!DNL Microsoft Edge] usuarios de las versiones 91 o 92:
 
@@ -129,7 +129,7 @@ Seleccione **[!UICONTROL Versión]** y, a continuación, elija un operador:
 * [!UICONTROL No es igual a]
 * [!UICONTROL Es mayor que]
 * Es mayor que o igual a
-* [!UICONTROL &#x200B; es menor que &#x200B;]
+* [!UICONTROL  es menor que ]
 * [!UICONTROL Es menor o igual que]
 
 Escriba el nombre de la versión. En el campo de texto solo se pueden introducir versiones principales. Es decir, la versión especificada incluye las versiones secundarias de la principal. Por ejemplo, si especifica la versión 10, también se incluyen los visitantes de la versión 10.1.
@@ -143,7 +143,7 @@ Este vídeo contiene información sobre el uso de las categorías de audiencias.
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 ## Actualizaciones para [!DNL iPad] y [!DNL iPhone] en los atributos de audiencia de [!UICONTROL Browser] (30 de abril de 2024) {#updates}
 
@@ -153,7 +153,7 @@ A partir de [!DNL Target] Standard/Premium 24.3.1 (del 4 al 6 de marzo de 2024),
 
 Las audiencias integradas creadas con la interfaz de usuario de [!DNL Target], como `Browser:iPad` y `Browser:iPhone`, se moverán automáticamente a la nueva definición de audiencia y no requiere ninguna acción por parte de los clientes. Sin embargo, en adelante, debería usar la configuración [que se describe a continuación](#ui).
 
-Si usa `user.browserType` en cualquier script de perfil para comprobar si es un [!DNL iPhone] o [!DNL iPad] (por ejemplo, `user.browserType == 'iphone'` o `user.browserType != 'ipad'`), esos scripts de perfil deben cambiarse como se indica a continuación [6&rbrace; antes del 30 de abril de 2024 para garantizar que estas audiencias sigan funcionando según lo esperado.](#profile-scripts)
+Si usa `user.browserType` en cualquier script de perfil para comprobar si es un [!DNL iPhone] o [!DNL iPad] (por ejemplo, `user.browserType == 'iphone'` o `user.browserType != 'ipad'`), esos scripts de perfil deben cambiarse como se indica a continuación [6} antes del 30 de abril de 2024 para garantizar que estas audiencias sigan funcionando según lo esperado.](#profile-scripts)
 
 Las audiencias de JavaScript son audiencias heredadas que utilizan expresiones [!DNL Target] que quedaron obsoletas con la interfaz de usuario [!DNL Target Classic]. Estas audiencias se pueden modificar únicamente mediante API. Los clientes deben actualizar estas audiencias solo si siguen utilizando audiencias heredadas en las actividades de.
 
@@ -230,3 +230,5 @@ Si usa `user.browserType` en audiencias heredadas de [!DNL Target Classic] o en 
   Con:
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

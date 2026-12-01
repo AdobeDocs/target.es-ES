@@ -2,8 +2,10 @@
 keywords: algoritmos de recomendaciones;formación sobre modelos;servicio de modelos;entrega de contenido;basado en elementos;basado en usuarios;basado en popularidad;basado en el carro de compras;criterios personalizados
 description: Obtenga información acerca de los algoritmos utilizados en [!DNL Target Recommendations], incluidos la formación y el servicio de modelos.
 title: La ciencia detrás de los algoritmos de recomendaciones de Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
+role: User
+level: Experienced
 mini-toc-levels: 2
 exl-id: c156952b-8eda-491d-a68e-d3d09846f640
 TQID: 'https://experienceleague.adobe.com/goYsorjFUweT4Aw0XvzQSeiqON7orDcLntZaJliqGl4'
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -92,7 +94,7 @@ El siguiente diagrama esquemático muestra el flujo lógico de la implementació
 
 Los pasos son los siguientes:
 
-* **Datos de entrada**: Datos de comportamiento en forma de compras y vistas de visitantes, recopilados al [implementar Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=es){target=_blank} o desde [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Datos de entrada**: Datos de comportamiento en forma de compras y vistas de visitantes, recopilados al [implementar Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} o desde [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Formación de modelo**:
 
@@ -116,7 +118,7 @@ Los algoritmos de servicio de modelos y de entrega de contenido para similitud d
 
 Los pasos son los siguientes:
 
-* **Datos de entrada**: este algoritmo solo usa datos de catálogo, ingeridos en [!DNL Target] a través de una fuente de catálogo [la API de entidades o actualizaciones en la página](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=es){target=_blank}.
+* **Datos de entrada**: este algoritmo solo usa datos de catálogo, ingeridos en [!DNL Target] a través de una fuente de catálogo [la API de entidades o actualizaciones en la página](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 * **Formación de modelo**:
 
@@ -154,7 +156,7 @@ El diagrama siguiente muestra la lógica de los pasos de formación y puntuació
 
 Los pasos son los siguientes:
 
-* **Datos de entrada**: idénticos a los métodos de filtrado colaborativo (CF) de elementos. Los algoritmos de **[!UICONTROL Recomendado para ti]** y basados en el carro de compras usan datos de comportamiento en forma de compras y vistas de usuarios, recopilados al [implementar Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=es){target=_blank} o desde [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Datos de entrada**: idénticos a los métodos de filtrado colaborativo (CF) de elementos. Los algoritmos de **[!UICONTROL Recomendado para ti]** y basados en el carro de compras usan datos de comportamiento en forma de compras y vistas de usuarios, recopilados al [implementar Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} o desde [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Formación de modelo**:
 
@@ -209,3 +211,5 @@ El algoritmo &quot;Vistos recientemente&quot; proporciona una personalización d
 ## Criterios personalizados
 
 Los criterios personalizados permiten a los clientes [cargar sus propias recomendaciones en Target](/help/main/c-recommendations/c-algorithms/recommendations-csv.md), lo que proporciona flexibilidad y permite capacidades de &quot;traer su propio modelo&quot;. Los criterios personalizados reemplazan la parte de aprendizaje sin conexión de las recomendaciones **[!UICONTROL basadas en elementos]**. Durante la entrega de contenido en línea, se comportan como los algoritmos basados en elementos: se utiliza una sola clave para recuperar recomendaciones y, a continuación, se aplican reglas y filtros empresariales.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

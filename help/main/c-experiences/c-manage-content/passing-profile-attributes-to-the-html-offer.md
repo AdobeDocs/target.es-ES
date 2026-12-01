@@ -3,6 +3,8 @@ keywords: datos dinámicos;activos;datos;ofertas;ofertas personalizadas;ofertas 
 description: Obtenga información sobre cómo pasar datos dinámicos a Ofertas en [!DNL Adobe Target].
 title: ¿Cómo paso datos dinámicos a las ofertas?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
@@ -97,3 +99,5 @@ También puede introducir y extraer valores para mostrar. Si su valor tiene un a
 Para parámetros de oferta (offer.name, offer.id) utilizados en el contenido de una oferta:
 
 Si esa oferta es una de las varias establecidas en una experiencia, el valor de la última oferta añadida rellena el valor del parámetro. Es decir, estos parámetros se evalúan en el nivel de experiencia.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

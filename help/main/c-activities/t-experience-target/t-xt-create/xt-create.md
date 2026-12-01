@@ -3,6 +3,8 @@ keywords: Segmentación de experiencias;xt;create
 description: Aprenda a usar el [!UICONTROL Compositor de experiencias visuales] (VEC) en [!DNL Adobe Target] para crear una actividad de [!UICONTROL Segmentación de experiencias] (XT).
 title: ¿Cómo creo una actividad [!UICONTROL Segmentación de experiencias]?
 feature: Experience Targeting
+role: User
+level: Beginner, Intermediate
 exl-id: fc7fc37f-40bf-4947-a4d0-e51fa09b6c56
 TQID: 'https://experienceleague.adobe.com/RKSF7zTO3lb4hs1VaJuTUR9v8AnOlCjHkp-whqBIcKo'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 32%
@@ -78,3 +80,5 @@ Para obtener más información sobre **[!UICONTROL Segmentación de experiencias
 1. Cree nuevas experiencias dirigidas a diferentes audiencias. Para obtener instrucciones paso a paso, consulte [Añadir experiencia](/help/main/c-activities/t-experience-target/t-xt-create/xt-add-experience.md#xt-add-experience).
 
 1. Especifique los [objetivos y la configuración](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings) para la actividad.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-create.md}}

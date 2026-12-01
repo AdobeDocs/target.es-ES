@@ -3,6 +3,8 @@ keywords: prueba multivariable;mvt;informe de rendimiento de las experiencias
 description: Aprenda a utilizar el informe Rendimiento de las experiencias para las actividades de segmentación de experiencias de Adobe [!DNL Target] que muestra el rendimiento de cada experiencia de la actividad.
 title: ¿Cómo se usa el informe de rendimiento de las experiencias para las pruebas multivariable?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 83ca691c-4392-42f5-9251-f374bf28cc4b
 TQID: 'https://experienceleague.adobe.com/H9FsCRlv9l2tdooTn2KWjTRP84XR6lthSJZd59KtBbg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '333'
 ht-degree: 74%
@@ -49,4 +51,6 @@ Debajo del gráfico, se muestra una tabla con la cantidad de participantes que v
 
 En este vídeo se explica cómo crear una prueba multivariable siguiendo el flujo de trabajo guiado de tres pasos de Target. El informe Rendimiento de las experiencias se describe a partir del minuto 8:20.
 
->[!VIDEO](https://video.tv.adobe.com/v/29713?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

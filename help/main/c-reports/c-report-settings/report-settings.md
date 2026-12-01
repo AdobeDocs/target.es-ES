@@ -3,6 +3,8 @@ keywords: Target;informes;configuración de informes;ajuste preestablecido;ajust
 description: Obtenga información sobre cómo definir la configuración de informes en Adobe Target, incluidas las métricas, las audiencias, los intervalos de fechas y mucho más.
 title: ¿Cómo configuro la configuración de los informes?
 feature: Reports
+role: User
+level: Beginner, Intermediate
 exl-id: 337579d1-c678-43b6-9e80-b5abe159c2d3
 TQID: 'https://experienceleague.adobe.com/Nz7EFST7BeVE2FqfFkbWnp-hRJug7HPlOodak73H-Uo'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1937'
 ht-degree: 44%
@@ -151,7 +153,7 @@ Seleccione el entorno (grupo de hosts) que se utilizará para el informe. Para o
 
 >[!NOTE]
 >
->Si su organización utiliza [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=es){target=_blank} (AEP) para enviar datos de métricas a [!DNL Target], el entorno de la secuencia de datos de AEP debe coincidir con el entorno en la configuración del informe [!DNL Target].
+>Si su organización utiliza [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP) para enviar datos de métricas a [!DNL Target], el entorno de la secuencia de datos de AEP debe coincidir con el entorno en la configuración del informe [!DNL Target].
 
 ### Restablecer datos del informe
 
@@ -271,3 +273,5 @@ Si se desplaza hacia abajo por el panel Experiencias, verá que los nombres de l
 Si pasa el cursor sobre una de las experiencias en gris, en el gráfico se muestra temporalmente su correspondiente nueva línea de diagrama gris.
 
 Supongamos que desea mostrar la línea de trazado para la Experiencia R y que no desea ver la línea para la Experiencia P. Puede hacer clic en el nombre de Experience P para anular la selección y, a continuación, hacer clic en el nombre de Experience R para seleccionarlo, como se muestra a continuación:
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-report-settings.md}}

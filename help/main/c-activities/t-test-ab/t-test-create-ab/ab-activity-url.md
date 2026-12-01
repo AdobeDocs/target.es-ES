@@ -3,6 +3,8 @@ keywords: url de actividad;url;url diferente
 description: Descubra cómo establecer la [!UICONTROL URL de actividad] en una actividad A/B, de segmentación de experiencias o de prueba multivariable para definir páginas de prueba y garantizar un diseño de prueba preciso.
 title: ¿Qué es la URL de actividad en una actividad A/B, de segmentación de experiencias o de prueba multivariable?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aad553690f1f399177214c94a2276d038f46d9cb
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -39,9 +41,9 @@ Cuando se le pida durante la creación de la actividad, indique la dirección UR
 
 >[!NOTE]
 >
->[!DNL Target] no diferencia entre los protocolos de URL ([!DNL https] y [!DNL http]). Como resultado, [!DNL `http://www.adobe.com/es`] y [!DNL `https://www.adobe.com/es`] coinciden.
+>[!DNL Target] no diferencia entre los protocolos de URL ([!DNL https] y [!DNL http]). Como resultado, [!DNL `http://www.adobe.com`] y [!DNL `https://www.adobe.com`] coinciden.
 
-Si especifica una dirección URL para un sitio que no incluye la biblioteca JavaScript [!DNL Target] [at.js o  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=es){target=_blank}, no podrá seleccionar elementos de página.
+Si especifica una dirección URL para un sitio que no incluye la biblioteca JavaScript [!DNL Target] [at.js o  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}, no podrá seleccionar elementos de página.
 
 ## Mostrar una página diferente {#different-page}
 
@@ -76,3 +78,5 @@ Las reglas adicionales pueden basarse en cualquiera de los siguientes aspectos:
 * Personalizado
 
 Se pueden unir reglas adicionales a la dirección URL de la actividad con AND u OR. Todas las reglas que agregue se evalúan entre sí con Y.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

@@ -3,6 +3,8 @@ keywords: control de calidad;modo de control de calidad; control de calidad de l
 description: Aprenda a utilizar las URL de control de calidad de Adobe [!DNL Target] para realizar sencillos controles de calidad de las actividades integrales con vínculos de vista previa invariables, segmentar audiencias de forma opcional y crear informes de control de calidad que permanecen segmentados a partir de datos de actividades activas.
 title: ¿Cómo realizo actividades de control de calidad?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -48,7 +50,7 @@ El **[!UICONTROL control de calidad de la actividad]** le permite probar por com
 * **Segmentación de audiencia opcional:** Pruebe los criterios de segmentación o ignórelos para comprobar el aspecto de las experiencias sin tener que cumplir las condiciones de audiencia.
 * **Informes de control de calidad por separado:** Confirme que las métricas aumentan según lo esperado. Los datos del informe de control de calidad se mantienen separados de los informes de producción (para los informes que no son de A4T).
 * **Vista previa con otras actividades:** Vista previa de una experiencia de forma aislada o con otras actividades activas que cumplan los criterios de entrega (página/[!DNL Target] solicitud/audiencia).
-* **recorrido completo del usuario:** Acceda a su sitio una vez con el vínculo de control de calidad y, a continuación, explore todo el sitio en **[!UICONTROL control de calidad de la actividad]**. Permanece en el control de calidad de la actividad **hasta que finaliza la sesión o hasta que usa el bookmarklet [QA Target](/help/main/c-activities/c-activity-qa/activity-qa-bookmark.md) para forzar su salida.** Esta función es útil si tiene una actividad que abarca varias páginas web.
+* **recorrido completo del usuario:** Acceda a su sitio una vez con el vínculo de control de calidad y, a continuación, explore todo el sitio en **[!UICONTROL control de calidad de la actividad]**. Permanece en el control de calidad de la actividad **[!UICONTROL hasta que finaliza la sesión o hasta que usa el bookmarklet [QA Target](/help/main/c-activities/c-activity-qa/activity-qa-bookmark.md) para forzar su salida.]** Esta función es útil si tiene una actividad que abarca varias páginas web.
 
   >[!NOTE]
   >
@@ -154,7 +156,7 @@ Si ha especificado &quot;la dirección URL es&quot; al crear la actividad en [re
 
 +++ Exploradores que bloquean cookies de terceros (at.js 1.*x*)
 
-Si tiene at.js 1.*x*, el modo **[!UICONTROL Control de calidad de la actividad]** no persiste en todas las páginas si utiliza Safari u otro explorador que bloquee cookies de terceros. En estos casos, debe agregar los parámetros de vista previa a cada dirección URL a la que vaya. Lo mismo ocurre si ha implementado [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=es){target=_blank}.
+Si tiene at.js 1.*x*, el modo **[!UICONTROL Control de calidad de la actividad]** no persiste en todas las páginas si utiliza Safari u otro explorador que bloquee cookies de terceros. En estos casos, debe agregar los parámetros de vista previa a cada dirección URL a la que vaya. Lo mismo ocurre si ha implementado [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank}.
 
 +++
 
@@ -204,8 +206,8 @@ En la tabla siguiente se enumeran los parámetros que se pueden ver incluidos en
 
 [!DNL Target] admite las siguientes bibliotecas de JavaScript:
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=es)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=es)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
 * [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=es)
 
 En la tabla siguiente se enumeran los distintos tipos de actividades y se indica si se admite el modo **[!UICONTROL Control de calidad de la actividad]** para cada biblioteca:
@@ -219,3 +221,5 @@ En la tabla siguiente se enumeran los distintos tipos de actividades y se indica
 | [!UICONTROL Segmentación de experiencias] (XT) | Sí | Sí | Sí |
 | [!UICONTROL Prueba multivariada] (MVT) | Sí | Sí | Sí |
 | [!UICONTROL Recommendations] | Sí | Sí | Sí |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

@@ -3,6 +3,8 @@ keywords: Segmentación;compositor de experiencias visuales;vec;solución de pro
 description: Aprenda a solucionar problemas en el [!UICONTROL Compositor de experiencias visuales] (VEC).
 title: ¿Cómo puedo solucionar problemas relacionados con [!UICONTROL Compositor de experiencias visuales]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -64,7 +66,7 @@ El siguiente mensaje de error se puede mostrar en la consola:
 
 ![Mensaje de error de la consola del explorador que indica que se rechazó la página para mostrarla en un marco porque X-Frame-Options está establecido en SAMEORIGIN](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/console_error_message.jpg)
 
-Cuando ninguno de los dos compositores funciona, una extensión de explorador que sobrescribe el encabezado X-Frame-Options del sitio, como [!DNL Requestly] ([!DNL Chrome] o [!DNL Firefox]) o Modificar encabezados de respuesta ([!DNL Firefox]), permite que el sitio se cargue en iFrames y, por lo tanto, habilita el VEC. Cuando no se puedan usar las extensiones de explorador, use [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md). También se puede usar la extensión [[!DNL Adobe Target] **[!UICONTROL Ayuda de edición visual &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) para [!DNL Google Chrome], además de los procedimientos siguientes.
+Cuando ninguno de los dos compositores funciona, una extensión de explorador que sobrescribe el encabezado X-Frame-Options del sitio, como [!DNL Requestly] ([!DNL Chrome] o [!DNL Firefox]) o Modificar encabezados de respuesta ([!DNL Firefox]), permite que el sitio se cargue en iFrames y, por lo tanto, habilita el VEC. Cuando no se puedan usar las extensiones de explorador, use [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md). También se puede usar la extensión [[!DNL Adobe Target] **[!UICONTROL Ayuda de edición visual ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) para [!DNL Google Chrome], además de los procedimientos siguientes.
 
 >[!NOTE]
 >
@@ -130,7 +132,7 @@ La página debería cargarse rápidamente en **[!UICONTROL Compositor de experie
 
 Compruebe las siguientes causas:
 
-* **Versión de extensión:** la versión más reciente de la extensión [[!DNL Adobe Experience Cloud] **[!UICONTROL Ayuda de edición visual &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) proporciona la mejor compatibilidad con el VEC. Para comprobar la versión instalada, vaya a&#x200B;**[!UICONTROL &#x200B; Extensiones &#x200B;]**>**[!UICONTROL &#x200B; Administrar extensiones &#x200B;]**&#x200B;y, a continuación, haga clic en&#x200B;**[!UICONTROL &#x200B; Detalles &#x200B;]**.
+* **Versión de extensión:** la versión más reciente de la extensión [[!DNL Adobe Experience Cloud] **[!UICONTROL Ayuda de edición visual ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) proporciona la mejor compatibilidad con el VEC. Para comprobar la versión instalada, vaya a**[!UICONTROL  Extensiones ]**>**[!UICONTROL  Administrar extensiones ]**y, a continuación, haga clic en**[!UICONTROL  Detalles ]**.
 * **Bibliotecas de creación:** el VEC necesita bibliotecas de creación para modificar la página web. Están incrustados en la biblioteca at.js, que la extensión descarga de [!DNL Adobe] servidores cada vez que se utiliza el VEC, independientemente de si at.js o [!DNL Adobe Experience Platform Web SDK] ya se encuentran en la página. Compruebe que los encabezados at.js configurados en **[!UICONTROL Administración]** > **[!UICONTROL Implementación]** no contengan cambios no válidos.
 * **Solicitudes bloqueadas:** la página no debe bloquear las solicitudes que son obligatorias para la carga cuando está incrustada en un iFrame. Este bloqueo incluye `frame-ancestors` directivas CSP, código JavaScript personalizado en el sitio web, etiquetas meta HTML y el encabezado `x-frame-options`.
 * **Nombres de archivo reservados:** El JavaScript de la página no debe interferir con las bibliotecas de creación. No utilice ni incluya archivos con los siguientes nombres reservados:
@@ -165,3 +167,5 @@ Use la nueva extensión [Ayuda de edición visual](/help/main/c-experiences/c-vi
 Compruebe si algún archivo CSS afecta a la visibilidad mientras la página se carga en el editor. Por ejemplo, la propiedad `overflow: hidden` del cuerpo de la página puede causar problemas de desplazamiento o eventos de clic en el déclencheur que interfieran con el menú de creación.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

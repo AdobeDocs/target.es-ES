@@ -3,6 +3,8 @@ keywords: depurar mbox;problemas de mbox;solucionar problemas de mbox;parpadeo;m
 description: Busque sugerencias para solucionar problemas si la página no muestra el contenido esperado. Aprenda a depurar la entrega de contenido en Adobe Target.
 title: ¿Cómo se pueden solucionar los problemas en la entrega de contenido?
 feature: Activities
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 887b7956-1d61-439a-8339-c150deb9a378
 TQID: 'https://experienceleague.adobe.com/nkaoqcuoqMm67AnEjSg6dCnFDy-jvlwvD1a6YeXTkwk'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22dff18ca8369805557788d62c4eaf09f9764494
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1677'
 ht-degree: 55%
@@ -134,7 +136,7 @@ Tenga en cuenta que algunos parámetros de mboxDebug están disponibles con o si
 
 Adobe Experience Cloud Debugger le ayuda a comprender su implementación de [!DNL Target]. Puede ver la configuración de la biblioteca, comprobar que los parámetros personalizados se han pasado correctamente, activar el registro de consola y desactivar todas las [!DNL Target] solicitudes. Después de autenticarse en Experience Cloud, puede usar mboxTrace para inspeccionar su actividad, las cualificaciones de audiencia y el perfil del visitante.
 
-Para obtener más información, consulte los [vídeos de formación](#training-videos) al final de esta página y [Depurar at.js con Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html?lang=es){target=_blank}.
+Para obtener más información, consulte los [vídeos de formación](#training-videos) al final de esta página y [Depurar at.js con Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}.
 
 ## Problemas comunes {#common-problems}
 
@@ -258,12 +260,14 @@ Los siguientes vídeos contienen más información sobre los conceptos mencionad
 
 ### Agregar la extensión ![distintivo de tutorial](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33688?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/23114t2/)
 
 ### ![Insignia](/help/main/assets/tutorial.png) del tutorial de depuración básica de Adobe Target
 
->[!VIDEO](https://video.tv.adobe.com/v/33706?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/23115t2/)
 
 ### Mbox Trace ![Distintivo del tutorial](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33707?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/23113t2/)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

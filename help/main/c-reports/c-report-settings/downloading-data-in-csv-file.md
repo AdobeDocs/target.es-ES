@@ -3,6 +3,8 @@ keywords: informes;informes de descargas;csv;métricas de éxito;detalles de ped
 description: Aprenda a descargar datos de actividades de Adobe [!DNL Target] en formato CVS para importarlos rápidamente a Excel, Access o cualquier otro programa de análisis de datos.
 title: ¿Cómo se descargan datos de informes en un archivo CSV?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: b4387184-8730-4367-8bc3-52d8fbe2583e
 TQID: 'https://experienceleague.adobe.com/-1FEosKnw-h8hRoK-VTO9VZsi5vIghnMnZp-fUUXo2U'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '738'
 ht-degree: 35%
@@ -99,3 +101,5 @@ La siguiente información se aplica a la opción [!UICONTROL Descargar]:
 * Las experiencias que no tienen datos asociados no se registran en el informe descargado.
 * Las audiencias aplicadas en la interfaz de usuario de informes [!DNL Target] no se transfieren al informe de descarga.
 * Los informes generados para su descarga como archivos .csv son incoherentes si la actividad utiliza más de una métrica. El informe descargable se genera solo en función de la configuración del informe y considera el mismo valor para cualquier otra métrica utilizada. La fuente de verdad es siempre el informe mostrado en la IU de [!DNL Target].
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

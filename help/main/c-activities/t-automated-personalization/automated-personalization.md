@@ -2,8 +2,10 @@
 keywords: personalización automatizada;ap;audiencias;ensamblado;bosque aleatorio;multi-armed bandit;muestreo thompson;ml;aprendizaje automático
 description: Aprenda a utilizar las actividades de [!UICONTROL Automated Personalization] (AP) en [!DNL Adobe Target] que usan aprendizaje automático avanzado para asignar diferentes variaciones de ofertas a cada visitante.
 title: ¿Qué es una actividad de [!UICONTROL Automated Personalization] (AP)?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
+role: User
+level: Beginner, Intermediate
 exl-id: 3654dce4-0d6c-42a3-8be7-e081ec478075
 TQID: 'https://experienceleague.adobe.com/BBtKgNRTlqNFFoAjr1LQkhHyZeAlXG2h8D7bsndh4kQ'
 product_v2:
@@ -38,7 +40,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '908'
 ht-degree: 15%
@@ -59,7 +61,7 @@ Las actividades de **[!UICONTROL Automated Personalization]** (AP) en [!DNL Adob
 
 Los especialistas en marketing implementan un archivo en su sitio, que les permite apuntar y hacer clic en cualquier contenido y, a continuación, crear opciones de contenido adicionales para esa área utilizando el **[!UICONTROL Compositor de experiencias visuales]** (VEC). A continuación, el algoritmo determina automáticamente qué parte del contenido se ofrece a cada visitante en función de todos los datos de comportamiento que tiene el sistema del visitante.
 
-**[!UICONTROL Automated Personalization]** se adapta a los cambios en el comportamiento de los visitantes, por lo que puede ejecutarse sin una fecha de fin establecida para proporcionar un alza y una personalización continuas. Este modo a veces se denomina &quot;siempre-activo&quot;. El experto en marketing no necesita ejecutar una prueba, analizar los resultados y proporcionar un ganador antes de conocer el alza. **[!UICONTROL Automated Personalization]** también es útil en la fase de detección de las pruebas y cuando se dirigen a visitantes diversos. Para obtener más información sobre las diferencias con la segmentación automática **1, consulte [Segmentación automática](/help/main/c-activities/auto-target/auto-target-to-optimize.md#section_BA4D83BE40F14A96BE7CBC7C7CF2A8FB).**
+**[!UICONTROL Automated Personalization]** se adapta a los cambios en el comportamiento de los visitantes, por lo que puede ejecutarse sin una fecha de fin establecida para proporcionar un alza y una personalización continuas. Este modo a veces se denomina &quot;siempre-activo&quot;. El experto en marketing no necesita ejecutar una prueba, analizar los resultados y proporcionar un ganador antes de conocer el alza. **[!UICONTROL Automated Personalization]** también es útil en la fase de detección de las pruebas y cuando se dirigen a visitantes diversos. Para obtener más información sobre las diferencias con la segmentación automática **[!UICONTROL 1, consulte [Segmentación automática](/help/main/c-activities/auto-target/auto-target-to-optimize.md#section_BA4D83BE40F14A96BE7CBC7C7CF2A8FB).]**
 
 Los siguientes términos pueden resultar útiles al tratar el tema de **[!UICONTROL Automated Personalization]**:
 
@@ -93,4 +95,6 @@ En este vídeo se describen los tipos de actividades disponibles en [!DNL Target
 * Seleccionar el tipo de actividad adecuado para lograr los objetivos
 * Describir el flujo de trabajo guiado de tres pasos que sirve para todos los tipos de actividad
 
->[!VIDEO](https://video.tv.adobe.com/v/30103?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization.md}}

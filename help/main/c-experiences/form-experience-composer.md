@@ -3,6 +3,8 @@ keywords: compositor de experiencias basadas en formularios;compositor basado en
 description: Aprenda a utilizar el Compositor de experiencias basadas en formularios de Adobe [!DNL Target] para la creación de experiencias no visuales. Utilice este compositor cuando el VEC no esté disponible o su uso no sea práctico.
 title: ¿Cómo utilizo el Compositor de experiencias basadas en formularios?
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 TQID: 'https://experienceleague.adobe.com/X67IwQIWaOUNZECFjyXCAFsxEr3-FunVIhlRugKsWm8'
 product_v2:
@@ -21,141 +23,134 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
-source-wordcount: '990'
-ht-degree: 35%
+source-wordcount: '891'
+ht-degree: 4%
 ---
-# Compositor de experiencias basadas en formularios
+# Compositor de experiencias basadas en formularios {#form-experience-composer}
 
-[!DNL Adobe Target] [!UICONTROL Compositor de experiencias basadas en formularios] es una interfaz no visual y de creación de ofertas que resulta útil para crear experiencias para usarlas en [!UICONTROL pruebas A/B], [!UICONTROL Segmentación de experiencias], [!UICONTROL Automated Personalization] y actividades [!UICONTROL Recommendations] cuando el [!UICONTROL Compositor de experiencias visuales] (VEC) no está disponible o su uso no es práctico. Por ejemplo, puede utilizar el Compositor de experiencias basadas en formularios para crear experiencias y ofertas para su envío en correos electrónicos, kioscos y asistentes de voz.
+>[!BEGINSHADEBOX]
 
-Si está creando una actividad [!UICONTROL Recommendations], no hay experiencias. Elija sus criterios y su diseño. Si elige varios criterios o diseños, [!UICONTROL Target] genera automáticamente las experiencias.
+**En esta página:** Aprenda a crear experiencias y ofertas para una actividad con [!DNL Adobe Target] **[!UICONTROL Compositor de experiencias basadas en formularios]**.
 
-1. Haga clic en **[!UICONTROL Crear actividad]** y, a continuación, seleccione el tipo de actividad que desee crear.
+>[!ENDSHADEBOX]
 
-   El [!UICONTROL Compositor de experiencias basadas en formularios] está disponible para las actividades de [!UICONTROL Prueba A/B], [!UICONTROL Segmentación de experiencias], [!UICONTROL Automated Personalization] y [!UICONTROL Recommendations].
+**[!UICONTROL Compositor de experiencias basadas en formularios]** es una interfaz no visual para crear experiencias y ofertas en una actividad. Utilícelo para las actividades **[!UICONTROL Prueba A/B]**, **[!UICONTROL Segmentación de experiencias]**, **[!UICONTROL Automated Personalization]** y **[!UICONTROL Recommendations]** cuando el **[!UICONTROL Compositor de experiencias visuales]** (VEC) no esté disponible o no sea práctico; por ejemplo, para entregar experiencias y ofertas en correos electrónicos, kioscos y asistentes de voz.
 
-1. Seleccione **[!UICONTROL Formulario]** del cuadro de diálogo [!UICONTROL Crear actividad].
+Una actividad **[!UICONTROL Recommendations]** no contiene experiencias. En su lugar, seleccione los criterios y el diseño. Cuando se seleccionan varios criterios o diseños, [!DNL Target] genera las experiencias automáticamente.
 
-1. (Condicional) Si eres [cliente de Target Premium](/help/main/c-intro/intro.md#premium), en la lista desplegable **[!UICONTROL Elegir Workspace]**, elige [espacio de trabajo](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
+## Abra el compositor
 
-   La opción [[!UICONTROL Elegir lugar de trabajo]](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) es una característica de [Target Premium](/help/main/c-intro/intro.md) y podría no mostrarse si su organización tiene una licencia de [!UICONTROL Target Standard].
+Empiece por el cuadro de diálogo de creación de actividades para abrir el **[!UICONTROL Compositor de experiencias basadas en formularios]**.
 
-1. Elija una propiedad.
+1. Haga clic en **[!UICONTROL Crear actividad]** y seleccione el tipo de actividad: **[!UICONTROL Prueba A/B]**, **[!UICONTROL Segmentación de experiencias]**, **[!UICONTROL Automated Personalization]** o **[!UICONTROL Recommendations]**.
+
+1. En el cuadro de diálogo **[!UICONTROL Crear actividad]**, seleccione **[!UICONTROL Formulario]**.
+
+   ![](assets/form_1.png)
+
+1. (Condicional) Para [!DNL Target Premium] clientes, selecciona un [espacio de trabajo](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) de la lista desplegable **[!UICONTROL Elegir Workspace]**.
+
+   La opción **[!UICONTROL Elegir Workspace]** es una característica de [[!DNL Target Premium]](/help/main/c-intro/intro.md#premium) y podría no mostrarse con una licencia de [!DNL Target Standard].
+
+1. Seleccione una propiedad.
 
 1. Haga clic en **[!UICONTROL Crear]**.
 
-   Se abre [!UICONTROL Compositor de experiencias basadas en formularios].
+   Se abre el compositor. La pantalla difiere para una actividad de **[!UICONTROL Recommendations]**, porque ese tipo de actividad no tiene experiencias.
 
-   Esta pantalla es diferente si está creando una actividad de [!UICONTROL Recommendations]. Las actividades de [!UICONTROL Recommendations] no incluyen experiencias.
+## Configurar la actividad
 
-1. &#x200B;
-   1. Haga clic en el icono **[!UICONTROL Rename]** ( ![Rename icon](/help/main/assets/icons/MoreSmallListVert.svg) ), haga clic en **[!UICONTROL Rename]**, especifique un nombre para la actividad y, a continuación, haga clic en **[!UICONTROL Guardar]**.
+Cada actividad necesita un nombre, al menos una ubicación y las audiencias que cumplen los requisitos para ella.
 
-   El nombre de la actividad no puede comenzar con ninguno de los siguientes caracteres:
+1. Haga clic en el icono **[!UICONTROL Rename]** ( ![Rename icon](/help/main/assets/icons/MoreSmallListVert.svg) ), haga clic en **[!UICONTROL Rename]**, escriba un nombre para la actividad y haga clic en **[!UICONTROL Guardar]**.
 
-   | Carácter | Descripción |
-   |--- |--- |
-   | `=` | Igual a |
-   | `+` | Más |
-   | `-` | Menos |
-   | `@` | Arroba |
+   {{activity-name-rules}}
 
-   El nombre de la actividad no puede contener ninguna de estas secuencias de caracteres:
+1. En el menú desplegable **[!UICONTROL Seleccionar ubicación]**, seleccione una ubicación de la lista de ubicaciones disponibles.
 
-   | Secuencia de caracteres | Descripción |
-   |--- |--- |
-   | ;= | Punto y coma, igual a |
-   | ;+ | Punto y coma, más |
-   | ;- | Punto y coma, menos |
-   | ;@ | Punto y coma, signo de arroba |
-   | ,= | Coma, igual a |
-   | ,+ | Coma, más |
-   | ,- | Coma, menos |
-   | ,@ | Coma, Signo de arroba |
-   | `[`&quot; | Corchete de apertura, comillas dobles |
-   | &quot;`]` | Comillas tipográficas dobles, cerrar corchete |
-
-1. Seleccione una ubicación.
-
-   Al hacer clic en el cuadro [!UICONTROL Seleccionar ubicación], aparece una lista de ubicaciones disponibles. Seleccione una de esas ubicaciones.
-
-   También puede especificar una ubicación que no aparece en esta lista. Esto puede ser útil si el mbox todavía no se ha creado ni visto en una página. Escriba el nombre de la ubicación. Tenga cuidado al especificar una ubicación que no existe aún. Si la ortografía o las mayúsculas no coinciden con las que se usaron cuando se creó el mbox, la actividad no se publicará. Las ubicaciones introducidas manualmente se guardan en la lista de ubicaciones disponibles. La próxima vez que intente seleccionar una ubicación ingresada manualmente, estará disponible en la lista desplegable [!UICONTROL Seleccionar ubicación] para esa actividad.
+   También se puede introducir una ubicación que no aparezca en la lista, por ejemplo, cuando el mbox aún no se ha creado ni visualizado en una página. Introduzca el nombre de la ubicación con cuidado: si la ortografía o el uso de mayúsculas difieren de la llamada de mbox, la actividad no se entregará. Se guardará una ubicación introducida manualmente en la lista de ubicaciones de esa actividad, de modo que se pueda seleccionar de nuevo en la lista desplegable **[!UICONTROL Seleccionar ubicación]**.
 
    >[!NOTE]
    >
-   >La creación de una ubicación introducida manualmente durante la creación de la actividad no crea automáticamente una nueva ubicación. El nombre de la ubicación solo se guarda en el contexto de la actividad. La ubicación se crea cuando hay una llamada de envío de contenido. Una vez creada la ubicación, estará disponible para su uso en otras actividades, para crear audiencias, etc., en la lista desplegable de ubicaciones disponibles.
+   >Las ubicaciones introducidas manualmente solo se guardan en el contexto de la actividad. Se crea cuando se realiza una llamada de entrega de contenido. Después, está disponible en otras actividades, en audiencias y en otras listas desplegables de ubicaciones.
 
-1. Haga clic en **[!UICONTROL Agregar refinamientos de audiencia]**, elija una o más [audiencias](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522) para esta actividad y luego haga clic en **[!UICONTROL Listo]**.
+   ![](assets/form_2.png)
 
-   En el [!UICONTROL Compositor de experiencias basadas en formularios], los refinamientos se han reemplazado con funcionalidad de audiencia completa. Los refinamientos para las actividades existentes se han migrado a [audiencias solo de actividad](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
+1. Haga clic en **[!UICONTROL Agregar refinamientos de audiencia]**, seleccione una o más [audiencias](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522) y luego haga clic en **[!UICONTROL Listo]**.
 
-1. Seleccione el tipo de contenido que desea que aparezca en esa ubicación.
+   En **[!UICONTROL Compositor de experiencias basadas en formularios]**, se han reemplazado los refinamientos por la funcionalidad completa de la audiencia. Los refinamientos de las actividades existentes se migraron a [audiencias solo de actividad](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
 
-1. Para el tipo de contenido seleccionado, especifique el contenido.
+## Añadir contenido a una ubicación {#add-content}
 
-   **Cambiar oferta HTML:** Elija una oferta HTML.
+En el menú avanzado ( ![icono de menú avanzado](/help/main/assets/icons/MoreSmallList.svg) ) de la sección **[!UICONTROL Contenido]**, seleccione el tipo de contenido que desea enviar en la ubicación y, a continuación, especifique ese contenido. Las opciones disponibles dependen del tipo de actividad.
 
-   **Cambiar oferta de imagen:** elija una imagen guardada en la biblioteca de contenido en Target.
+![](assets/form_3.png)
 
-   También puede agregar un vínculo a una imagen (clic, destino, aterrizaje, etc.).
+### Seleccionar contenido existente
 
-   1. Haga clic en [!UICONTROL Cambiar oferta de imagen].
-   1. Seleccione la imagen que quiera y luego haga clic en [!UICONTROL Editar vínculos].
-   1. Indique la dirección URL o la página de su sitio y haga clic en [!UICONTROL Actualizar].
+Utilice estas opciones para entregar contenido que ya existe en [!DNL Target].
 
-   **Cambiar oferta JSON:** Elija una oferta json.
+* **[!UICONTROL Cambiar oferta de HTML]**: seleccione una oferta de HTML existente.
+* **[!UICONTROL Cambiar oferta JSON]**: seleccione una oferta JSON existente.
+* **[!UICONTROL Cambiar oferta de imagen]**: seleccione una imagen que esté guardada en la biblioteca de contenido [!DNL Target]. Para añadir un vínculo a la imagen (pulsación, destino, página de aterrizaje, etc.):
 
-   **Cambiar fragmento de experiencia:** Elija un fragmento de experiencia. Para obtener más información, consulte [Fragmento de experiencia](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+  1. Haga clic en **[!UICONTROL Cambiar oferta de imagen]**.
+  1. Seleccione la imagen y haga clic en **[!UICONTROL Editar vínculos]**.
+  1. Escriba la dirección URL o seleccione la página del sitio y haga clic en **[!UICONTROL Actualizar]**.
 
-   **Cambiar oferta de redireccionamiento:** Elija una oferta de redireccionamiento. Para obtener más información, consulte [Crear ofertas de redireccionamiento](/help/main/c-experiences/c-manage-content/offer-redirect.md).
+* **[!UICONTROL Cambiar fragmento de experiencia]**: seleccione un fragmento de experiencia. Ver [Fragmentos de experiencias](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+* **[!UICONTROL Cambiar fragmento de contenido]**: seleccione un fragmento de contenido. Ver [Fragmentos de contenido](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md).
+* **[!UICONTROL Cambiar oferta de redireccionamiento]**: seleccione una oferta de redireccionamiento existente. Ver [Crear ofertas de redireccionamiento](/help/main/c-experiences/c-manage-content/offer-redirect.md).
+* **[!UICONTROL Cambiar oferta remota]**: seleccione una oferta remota existente. Ver [Crear ofertas remotas](/help/main/c-experiences/c-manage-content/about-remote-offers.md).
 
-   **Cambiar oferta remota:** Elija una oferta remota. Para obtener más información, consulte [Crear ofertas remotas](/help/main/c-experiences/c-manage-content/about-remote-offers.md).
+### Crear contenido nuevo
 
-   **Crear oferta HTML:**
+Utilice estas opciones para crear una nueva oferta de código para la ubicación.
 
-   1. Haga clic en [!UICONTROL Ofertas] y seleccione la pestaña [!UICONTROL Ofertas de código].
-   1. Haga clic en [!UICONTROL Crear] > [!UICONTROL Oferta de HTML].
-   1. Escriba el nombre de una oferta.
-   1. Escriba o pegue su código HTML en el recuadro Código.
-   1. Haga clic en [!UICONTROL Guardar].
+**Crear una oferta de HTML:**
 
-   **Crear ofertas JSON:**
+1. En el menú avanzado (![icono de menú avanzado](/help/main/assets/icons/MoreSmallList.svg) ) de la sección **[!UICONTROL Contenido]**, haga clic en **[!UICONTROL Crear oferta de HTML]**.
+1. Introduzca un nombre de oferta.
+1. Escriba o pegue el código HTML en el cuadro **[!UICONTROL Código]**.
+1. Haga clic en **[!UICONTROL Guardar]**.
 
-   1. Haga clic en [!UICONTROL Ofertas] y seleccione la pestaña [!UICONTROL Ofertas de código].
-   1. Haga clic en [!UICONTROL Crear] > [!UICONTROL Oferta JSON].
-   1. Escriba el nombre de una oferta.
-   1. Escriba o pegue su código JSON en el recuadro Código.
-   1. Haga clic en [!UICONTROL Guardar].
+**Crear una oferta JSON:**
 
-   **Agregar recomendación:**
+1. En el menú avanzado (![icono de menú avanzado](/help/main/assets/icons/MoreSmallList.svg) ) de la sección **[!UICONTROL Contenido]**, haga clic en **[!UICONTROL Crear oferta JSON]**.
 
-   Para una actividad de Recommendations, la lista desplegable Contenido le ofrece la opción [!UICONTROL Agregar recomendación]. Haga clic en **[!UICONTROL Agregar recomendación]** y, a continuación, seleccione el tipo de página. Después siga los pasos habituales que se definen en la interfaz para [crear una actividad de Recomendaciones](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md).
+1. Introduzca un nombre de oferta.
 
-   Cuando se seleccionan los criterios de Recommendations en el Compositor de experiencias basadas en formularios, ahora existe un vínculo directo a la tarjeta de criterios seleccionada de modo que pueda editarlos de forma rápida y sencilla.
+1. Escriba o pegue el código JSON en el cuadro **[!UICONTROL Código]**.
 
-   Desde la página [!UICONTROL Segmentación] del flujo de trabajo guiado de tres pasos [!DNL Target]:
+1. Haga clic en **[!UICONTROL Guardar]**.
 
-   **Agregar decisión de oferta:**
+### Añadir una recomendación o una decisión de oferta
 
-   Agregue una oferta creada en [!DNL Adobe Journey Optimizer] (AJO) a una actividad [!DNL Adobe Target] para presentar la mejor oferta dinámica y experiencia a los visitantes de su sitio web o sitio móvil mediante Offer Decisioning. Esta opción solo está disponible para las actividades manuales de [!UICONTROL Prueba A/B] y [!UICONTROL Segmentación de experiencias] (XT).
+* **[!UICONTROL Agregar recomendación]**: disponible para las actividades de **[!UICONTROL Recommendations]**. Seleccione el tipo de página y, a continuación, siga los pasos de la interfaz. La tarjeta de criterios seleccionada también incluye un vínculo directo para editar dichos criterios. Consulte [Crear una actividad de Recommendations](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity).
+* **[!UICONTROL Agregar decisión de oferta]**: disponible en la página **[!UICONTROL Segmentación]** del flujo de trabajo guiado de tres pasos, solo para actividades manuales de **[!UICONTROL Prueba A/B]** y **[!UICONTROL Segmentación de experiencias]** (XT). Agrega una oferta creada en [!DNL Adobe Journey Optimizer] a la actividad para ofrecer la mejor oferta dinámica y experiencia con Offer Decisioning. Ver [Usar decisiones de oferta](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md).
 
-   Para obtener más información, consulte [Usar decisiones de oferta](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md).
+## Completar la actividad
 
-1. (Opcional, para [!UICONTROL Prueba A/B], [!UICONTROL Automated Personalization] y [!UICONTROL Segmentación de experiencias] actividades) Para repetir este proceso para ubicaciones adicionales, haga clic en **[!UICONTROL Agregar ubicación]** y configure la ubicación y el contenido.
-1. Haga clic en **[!UICONTROL Siguiente]** y complete los pasos de creación de actividad como de costumbre para su tipo de actividad.
+Una vez definido el contenido, añada más ubicaciones si es necesario y continúe con el flujo de trabajo de la actividad.
 
-* [Crear una prueba A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
-* [Crear una actividad de segmentación de experiencias](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
-* [Crear una actividad de Recomendaciones](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
+1. (Opcional, para las actividades de **[!UICONTROL Prueba A/B]**, **[!UICONTROL Automated Personalization]** y **[!UICONTROL Segmentación de experiencias]**) Para entregar contenido en ubicaciones adicionales, haga clic en **[!UICONTROL Agregar ubicación]**, y después configure la ubicación y el contenido.
+
+1. Haga clic en **[!UICONTROL Siguiente]** y complete los pasos restantes para el tipo de actividad:
+
+   * [Crear una prueba A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
+   * [Crear una actividad de segmentación de experiencias](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
+   * [Crear una actividad de Recommendations](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
 
 ## Vídeo de formación: Compositor basado en formularios ![Distintivo de tutorial](/help/main/assets/tutorial.png)
 
-Este vídeo proporciona una demostración del compositor basado en formularios.
+Este vídeo muestra los siguientes temas:
 
-* Crear una actividad con el Compositor de experiencias basadas en formularios
-* Entender cuándo usar el Compositor de experiencias basadas en formularios o el Compositor de experiencias visuales
-* Usar refinamientos para segmentar una ubicación
+* Cree una actividad con **[!UICONTROL Compositor de experiencias basadas en formularios]**.
+* Sepa cuándo usar **[!UICONTROL Compositor de experiencias basadas en formularios]** en lugar de **[!UICONTROL Compositor de experiencias visuales]**.
+* Use refinamientos para segmentar una ubicación.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507883?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

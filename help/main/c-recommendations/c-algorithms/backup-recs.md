@@ -2,8 +2,10 @@
 keywords: recomendación;copia de seguridad;copia;seguridad
 description: Aprenda a utilizar las recomendaciones de copia de seguridad en Adobe [!DNL Target Recommendations].
 title: Usar una recomendación de copia de seguridad
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 070aa8ef-5691-4106-b5cf-45eb9f6f334c
 TQID: 'https://experienceleague.adobe.com/TziWJoAuEdCqa7uMTpX0O0InnlnjtbPXP-0wzQ-FCM0'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 18%
@@ -62,3 +64,5 @@ Las recomendaciones de copia de seguridad están habilitadas de forma predetermi
 El uso de recomendaciones de copia de seguridad suele formar parte de la conversación con el equipo de implementación durante la configuración inicial. Para cambiar la configuración de la recomendación de copia de seguridad después de la implementación, póngase en contacto con el administrador de cuentas.
 
 Cuando **[!UICONTROL Procesamiento parcial del diseño]** (consulte [Contenido de copia de seguridad](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)) no está habilitado y no se puede llenar el diseño, se muestran las recomendaciones de copia de seguridad (cuando están habilitadas) o el contenido predeterminado en su lugar.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

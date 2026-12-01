@@ -2,8 +2,10 @@
 keywords: Automated Personalization;ap;solucionar problemas;resolución de problemas;modelo;alza
 description: Explore los desafíos potenciales que podría enfrentar al usar las actividades de [!UICONTROL Automated Personalization] (AP) en Adobe Target, junto con las soluciones sugeridas.
 title: ¿Cómo puedo solucionar problemas de actividades de [!UICONTROL Automated Personalization]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: bc23e5db-5b65-44be-be45-c972287a64e7
 TQID: 'https://experienceleague.adobe.com/1Qevyq-TiutN1dEZnfC1DDmUgXoHIxtBl-3RMPq-m-0'
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%
@@ -95,3 +97,5 @@ Por ejemplo, una actividad tiene una métrica de conversión (C1) y una métrica
 * Si ha cambiado algún contenido, vuelva a generar los vínculos de la URL de la experiencia y comparta los nuevos vínculos con sus compañeros.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-trouble.md}}

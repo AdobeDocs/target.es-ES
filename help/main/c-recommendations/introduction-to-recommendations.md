@@ -2,8 +2,10 @@
 keywords: Recommendations;introducción;seminario web;demostración
 description: Obtenga información acerca de las actividades de Recommendations en Adobe [!DNL Target] que muestran automáticamente contenido que podría interesar a sus clientes en función de la actividad previa del usuario u otros algoritmos.
 title: ¿Qué son las actividades de Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: bc4d9a46-ea21-4687-b8a0-7f2e1dc33ebf
 TQID: 'https://experienceleague.adobe.com/6jmXI9CsdCnyyQrQXKzq5WF8OQPQSCbE2Zb8AnpUvks'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1633'
 ht-degree: 9%
@@ -147,3 +149,5 @@ El siguiente paso es elegir una lógica y clave de recomendación, que son la ba
 El último paso es la aplicación de reglas empresariales en línea, que mejoran los algoritmos con conocimiento del dominio y contexto actual, en función de lo que el visitante esté haciendo en su propiedad digital.
 
 ![Ilustración de reglas comerciales en línea. Contenido: excluir las películas vistas anteriormente, mostrar películas del mismo director y aumentar las películas con el mismo género. Productos: excluir productos sin existencias, mostrar artículos con un precio de 5 a 500 dólares y aumentar el número de artículos de la misma marca.](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

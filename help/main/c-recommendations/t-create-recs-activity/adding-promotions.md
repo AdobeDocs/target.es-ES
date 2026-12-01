@@ -2,8 +2,10 @@
 keywords: promociones;promociones principales;promociones secundarias;tipo de promociones;lista de elementos;promocionar por atributo;promocionar una colección
 description: Aprenda a agregar elementos promocionados y controlar su ubicación en sus diseños de Recommendations de Adobe [!DNL Target]. Puede añadir promociones estáticas y dinámicas.
 title: ¿Cómo puedo añadir promociones en diseños de Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: bd5e5e12-a712-4c4c-9cf8-6b0f4834067b
 TQID: 'https://experienceleague.adobe.com/tAfKOzwjnUJgypDh-4LdVukNlTVwMS4UkvcNmCaCV0E'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '695'
 ht-degree: 3%
@@ -87,3 +89,5 @@ El orden de los elementos promocionados depende del tipo de promoción, como se 
 * **[!UICONTROL Promocionar por atributo]** y **[!UICONTROL Promocionar una colección]**: El orden predeterminado se basa en el atributo `entity.value`, en orden numérico descendente. No es aplicable el orden aleatorio.
 
 Si las entidades no tienen un atributo `entity.value` (por ejemplo, la empresa no vende productos), se puede pasar un valor numérico como la fecha de publicación al atributo `entity.value`. A continuación, los elementos promocionados se ordenan por la fecha de publicación más reciente, en orden descendente. El atributo `entity.value` es del tipo double y no acepta cadenas.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-adding-promotions.md}}

@@ -3,6 +3,8 @@ keywords: preguntas más frecuentes;faq;analytics para target;a4T;métrica;defin
 description: Encuentre respuestas a preguntas sobre definiciones de métricas y uso de Analytics para [!DNL Target] (A4T). A4T le permite utilizar los informes de Analytics con actividades de Adobe [!DNL Target].
 title: ¿Dónde puedo encontrar información sobre definiciones de métricas con A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 97442622-ba6d-46f8-bfac-72638875d889
 TQID: 'https://experienceleague.adobe.com/CLUm25T-5PCOzdXVL94kCgvqM-OL3dZzWXkG1qmN8IE'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '369'
 ht-degree: 34%
@@ -58,3 +60,5 @@ Las métricas calculadas le permiten crear métricas personalizadas que se deriv
 Sí, con la configuración Asignación completa.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-metric-definition.md}}

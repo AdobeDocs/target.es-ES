@@ -3,6 +3,8 @@ keywords: asignación de tráfico automatizado;segmentación;ganador;garantía e
 description: Descubra cómo interpretar los resultados de la actividad A/B [!UICONTROL Asignación automática], centrándose en indicadores clave como el alza y la confianza.
 title: ¿Cómo Interpreto Los Informes [!UICONTROL Asignación Automática]?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 4ed00eee-8939-4958-9be6-b45a8c08afbc
 TQID: 'https://experienceleague.adobe.com/o4mFGMk-M5QUvJ57kYnfjMPvVZL8l6YegJQSJyHjAxc'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1357'
 ht-degree: 3%
@@ -72,7 +74,7 @@ Las pruebas A/B normales calculan la confianza en función de los valores p, que
 
 La ficha **[!UICONTROL Informes]** de una actividad **[!UICONTROL Asignación automática]** muestra las siguientes cifras:
 
-| Figura | Descripción |
+| Cifra | Descripción |
 |---|---|
 | **Experiencia de control** | La primera experiencia (denominada Experiencia A de forma predeterminada) siempre se define como la experiencia &quot;Control&quot; en la ficha **[!UICONTROL Informes]**. Esta experiencia no se trata como un verdadero control estadístico en el modelado utilizado para determinar el rendimiento de las experiencias, pero se trata como una referencia o línea de base para algunas cifras en el informe. |
 | **Alza** | El valor &quot;Alza&quot; y los límites del 95 % de cada experiencia se calculan siempre con referencia a la experiencia de &quot;Control&quot; definida. La experiencia de &quot;Control&quot; no puede tener un alza en relación consigo misma, por lo que el informe muestra un valor &quot;—&quot; en blanco para esta experiencia.<br>A diferencia de las pruebas A/B, en las pruebas de **[!UICONTROL Asignación automática]**, si una experiencia tiene un rendimiento peor que el del control definido, no se informa de un valor de alza negativo. En su lugar, se muestra &quot;—&quot;. |
@@ -107,3 +109,5 @@ Los distintivos &quot;Ningún ganador aún&quot; y &quot;Ganador&quot; aparecen 
 Para obtener más información sobre esta y otras limitaciones y notas, consulte [Asignación automática](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) en *Compatibilidad de A4T con [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática] actividades*.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-determine-winner.md}}

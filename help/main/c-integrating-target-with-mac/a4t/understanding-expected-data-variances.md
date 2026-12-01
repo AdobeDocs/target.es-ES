@@ -3,6 +3,8 @@ keywords: variaciones de datos;analytics;variación;a4t;analytics para target;an
 description: Obtenga información acerca de las variaciones de datos previstas entre Adobe [!DNL Target] y Analytics al no usar Analytics para [!DNL Target] (A4T), lo que elimina totalmente la variación de datos.
 title: ¿Cuál es la variación de datos esperada entre Analytics y A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '732'
 ht-degree: 42%
@@ -73,3 +75,5 @@ A continuación se indican las situaciones que pueden desembocar en variaciones 
 * Las prioridades de actividad pueden incluir algunos visitantes y excluir otros en una página
 * Los visitantes que se hayan convertido una vez podrán volver a contarse cuando vuelvan a entrar en la actividad
 * [!DNL Analytics] cuenta todas las conversiones de todas las visitas y visitantes, mientras que [!DNL Target] cuenta las conversiones de las visitas y visitantes que se incluyen en la actividad.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

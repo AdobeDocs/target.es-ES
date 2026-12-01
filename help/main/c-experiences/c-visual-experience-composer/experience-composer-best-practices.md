@@ -3,6 +3,8 @@ keywords: compositor de experiencias visuales;prácticas recomendadas del compos
 description: Conozca las prácticas recomendadas para que sus experiencias funcionen según lo esperado al usar el [!UICONTROL Compositor de experiencias visuales] (VEC).
 title: ¿Cuáles son las prácticas recomendadas y limitaciones de [!UICONTROL Compositor de experiencias visuales]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: cf51bfec-d7fa-4ec1-a5dc-35edefefd3e4
 TQID: 'https://experienceleague.adobe.com/upZDSyuS9VqUmYskNXrlYazhwRHmZGBpSR-cR-qliRs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '2420'
 ht-degree: 7%
@@ -447,3 +449,5 @@ Aunque el modo **[!UICONTROL Examinar]** está disponible para el rastreo de cli
 Por ejemplo: vídeo, etiquetas de audio, incrustar, iFrames y fotogramas.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-experience-composer-best-practices.md}}

@@ -3,6 +3,8 @@ keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;intr
 description: Aprenda de los errores de otros para no cometerlos al utilizar Adobe [!DNL Target] como parte de su estrategia de pruebas y personalización.
 title: ¿Cuáles son los errores más comunes que se cometen al usar [!DNL Target] y cómo puedo evitarlos?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 17f379bd-81d7-4f4e-b08d-aee42fe5e81f
 TQID: 'https://experienceleague.adobe.com/AKPsKnKLbro9zbfYTwUXvSq9MJ0ObQoWWHkPH6PYGos'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%
@@ -50,3 +52,5 @@ Lo bueno de comenzar su programa de optimización y personalización ahora es qu
 | Recibir resultados negativos o nulos de una actividad de [!DNL Target]. | Confirme que vale la pena probar la actividad. |
 | No codificar la experiencia ganadora. | Utilice los datos de actividad para mostrar el valor y obtener la aprobación para su codificación. |
 | No compartir resultados con otros que no sean del equipo de prueba. | Amplíe la comunicación e incluya almuerzos y formación, elabore un panel de control de programas, y programe reuniones con las partes interesadas. |
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

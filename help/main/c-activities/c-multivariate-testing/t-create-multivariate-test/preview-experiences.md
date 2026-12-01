@@ -3,6 +3,8 @@ keywords: multivariable;mvt;vista previa;experiencias
 description: Obtenga información sobre cómo obtener una vista previa de cada experiencia en una actividad de [!UICONTROL Prueba multivariable] (MVT) en [!DNL Adobe Target] mediante el [!UICONTROL Compositor de experiencias visuales] (VEC).
 title: ¿Cómo puedo obtener una vista previa de las experiencias para una [!UICONTROL prueba multivariable] (MVT)?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 33c3ef24-eb58-437b-bae5-fdca25317c25
 TQID: 'https://experienceleague.adobe.com/IswPThtgoGod4lcCbHWbsSp6-cTzhI6hi0CvTZ1al9A'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '280'
 ht-degree: 6%
@@ -48,3 +50,5 @@ Una **[!UICONTROL prueba multivariada]** (MVT) en [!DNL Adobe Target] compara va
 >[!NOTE]
 >
 >Al crear pruebas multivariable, puede excluir más del 10 % de las experiencias de la prueba, siempre y cuando tenga en cuenta la advertencia de utilizar la creación de informes sin conexión para el análisis.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-preview-experiences.md}}

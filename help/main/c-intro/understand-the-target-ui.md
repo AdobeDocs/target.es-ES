@@ -3,6 +3,8 @@ keywords: interfaz de usuario de target;interfaz de usuario;iu;anuncios;eventos;
 description: Familiarícese con la interfaz de usuario y encuentre vínculos a información más detallada para ayudarle a sacar el máximo partido a [!DNL Target].
 title: ¿Cómo utilizo la interfaz de usuario de [!DNL Target]?
 feature: Overview
+role: User
+level: Beginner
 exl-id: ce4c72b2-b635-406b-9830-650816445a64
 TQID: 'https://experienceleague.adobe.com/oO4N94r8-ZP3Et-P0b-31zl3apkEhqlJLJUUOQmFGAg'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
@@ -82,7 +84,7 @@ Haga clic en el icono [!UICONTROL Notificaciones] ( ![icono Notificaciones](/hel
 
 El panel contiene fichas para [!UICONTROL Solicitudes], [!UICONTROL Notificaciones] y [!UICONTROL Anuncios].
 
-![&#x200B; Notificaciones &#x200B;](assets/notifications.png)
+![ Notificaciones ](assets/notifications.png)
 
 Las secciones siguientes contienen información sobre cada pestaña y cómo configurar las notificaciones y los anuncios:
 
@@ -186,7 +188,7 @@ La lista **[!UICONTROL Actividades]** es la vista predeterminada al abrir [!DNL 
 
 Consulte [Actividades](/help/main/c-activities/activities.md) para obtener información detallada acerca de los tipos de actividades disponibles en [!DNL Target] y para obtener más información acerca de la interfaz de usuario de la lista [!UICONTROL Actividad].
 
-## Públicos
+## Audiencias
 
 Haga clic en la ficha **[!UICONTROL Audiencias]** para mostrar la lista [!UICONTROL Audiencias], donde podrá crear audiencias y administrar las existentes.
 
@@ -225,3 +227,5 @@ Consulte [Información general sobre la administración de Target](/help/main/ad
 ## Compositor de experiencias visuales (VEC)
 
 Además de la interfaz de usuario de [!DNL Target], debe familiarizarse con la interfaz de usuario de VEC. Para obtener más información, consulte [[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}
