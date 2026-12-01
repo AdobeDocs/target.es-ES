@@ -1,7 +1,7 @@
 ---
 keywords: Real-time Customer Data Platform;rtcdp;personalización;aep audiences;adobe experience platform audiences;atributos de perfil
 description: Aprenda a utilizar la integración de [!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP) para proporcionar datos de clientes más completos y una personalización más impactante.
-title: ¿Cómo puedo integrar [!DNL Target] con [!DNL Real-Time Customer Data Platform]?
+title: Integración con Real-Time Customer Data Platform
 feature: Integrations
 role: User, Admin, Developer
 level: Intermediate
@@ -33,54 +33,50 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
 workflow-type: tm+mt
-source-wordcount: '1240'
-ht-degree: 65%
+source-wordcount: '1141'
+ht-degree: 40%
 ---
-# Integrar con [!DNL Real-Time Customer Data Platform]
+# Integrar con [!DNL Real-Time Customer Data Platform] {#rtcdp-integration}
 
-Integrado en [!DNL Adobe Experience Platform], [!DNL Real-Time Customer Data Platform] (RTCDP) ayuda a las empresas a reunir datos conocidos y anónimos de múltiples fuentes empresariales. RTCDP le permite crear perfiles de cliente que pueden utilizarse para ofrecer experiencias de cliente personalizadas en todos los canales y dispositivos en tiempo real.
+>[!BEGINSHADEBOX]
+
+**En esta página:** Descubra cómo la integración de [!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP) proporciona datos de clientes más completos y una personalización más impactante, incluidos los escenarios de implementación, el tiempo de evaluación de segmentos, los atributos de perfil y los vídeos.
+
+>[!ENDSHADEBOX]
+
+## Información general {#overview}
+
+Integrado en [!DNL Adobe Experience Platform], [!DNL Real-Time Customer Data Platform] (RTCDP) ayuda a las empresas a reunir datos conocidos y anónimos de múltiples fuentes empresariales. RTCDP permite crear perfiles de clientes que se pueden utilizar para ofrecer experiencias de cliente personalizadas en todos los canales y dispositivos en tiempo real.
 
 Para obtener más información sobre RTCDP, consulte [Información general de Real-Time Customer Data Platform](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=es){target=_blank}.
 
 >[!NOTE]
 >
->Este artículo se centra en la integración de [!DNL Target]/RTCDP. En agosto de 2026, el destino **[!UICONTROL Adobe Target]** subyacente en el catálogo de destinos de Experience Platform también está disponible para las organizaciones con [!DNL Adobe Journey Optimizer] que no tienen Real-Time CDP. Consulte [Derecho](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=es#entitlement){target=_blank} en la guía de *conexión de Adobe Target* para obtener detalles sobre las capacidades disponibles para cada tipo de derecho.
-
-## Características principales
+>Esta página se centra en la integración de [!DNL Target]/RTCDP. En agosto de 2026, el destino **[!UICONTROL Adobe Target]** subyacente en el catálogo de destinos de Experience Platform también está disponible para las organizaciones con [!DNL Adobe Journey Optimizer] que no tienen Real-Time CDP. Para obtener detalles sobre qué capacidades están disponibles para cada tipo de derecho, consulte [Derecho](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}.
 
 Las funciones clave incluyen las siguientes:
 
 * Integración directa de [!DNL Target] con Real-Time CDP/[!DNL Adobe Experience Platform] en Edge (se elimina la dependencia de [!DNL Audience Core services], AAM)
-* [!UICONTROL Tarjeta de destino de Edge de Target] con control y aplicación de políticas
+* **[!UICONTROL Tarjeta de destino de Edge de Target]** con control y aplicación de políticas
 * Segmentos y atributos de perfil compartidos de Real-Time CDP
 
-## Situaciones de implementación
+## Situaciones de implementación {#implementation-scenarios}
 
-Las secciones siguientes muestran qué tipo de caso de uso de personalización (sesión siguiente o misma página) está disponible cuando se utilizan distintos métodos de implementación:
+La siguiente tabla muestra qué tipo de caso de uso de personalización (próxima sesión o misma página) está disponible para cada combinación de soluciones y métodos de implementación.
 
-### Implementación de at.js
+| Implementación | Soluciones | Caso de uso habilitado |
+| --- | --- | --- |
+| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) y [!DNL Target] | Personalización de próxima sesión |
+| [!UICONTROL at.js] | [!DNL RTCDP] (Premium o Ultimate) y [!DNL Target] | Personalización de próxima sesión |
+| [!UICONTROL at.js] | [!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target] | Personalización de próxima sesión |
+| [!DNL Adobe Experience Platform Web SDK] ni [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (cualquier SKU) y [!DNL Target] | <ul><li>Personalización de próxima sesión</li><li>Personalización de la misma página mediante Edge</li><li>Gobernanza aplicada al compartir segmentos</li></ul> |
+| [!DNL Adobe Experience Platform Web SDK] ni [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target] | <ul><li>Personalización de próxima sesión<ul><li>[!DNL AAM] segmentos</li><li>Segmentos de terceros a través de [!DNL AAM]</li></ul></li><li>Personalización de la misma página mediante Edge<ul><li>[!DNL RTCDP] segmentos</li><li>Gobernanza aplicada al compartir segmentos</li></ul></li></ul> |
+| Mezcla de [!UICONTROL at.js] y [!DNL Platform Web SDK] | [!DNL RTCDP] (cualquier SKU) y [!DNL Target] | <ul><li>Personalización de próxima sesión<ul><li>Para todas las páginas con [!UICONTROL at.js]</li></ul></li><li>Personalización de la misma página<ul><li>Para todas las páginas con [!DNL Platform Web SDK]</li></ul></li></ul> |
+| Mezcla de [!UICONTROL at.js] y [!DNL Platform Web SDK] | [!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target] | <ul><li>Personalización de próxima sesión<ul><li>Para todas las páginas con [!UICONTROL at.js]</li><li>[!DNL AAM] segmentos</li><li>Segmentos de terceros a través de [!DNL AAM]</li></ul></li></ul> |
 
-| Soluciones | Caso de uso habilitado |
-| --- | --- |
-| <ul><li>[!DNL Adobe Audience Manager] (AAM) y [!DNL Target]</li><li>[!DNL RTCDP] (Premium o Ultimate) y [!DNL Target]</li><li>[!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target]</li></ul> | Personalización de próxima sesión |
-
-### Implementación de [!DNL Adobe Experience Platform Web SDK] o [!DNL Experience Platform Server-Side API]
-
-| Soluciones | Caso de uso habilitado |
-| --- | --- |
-| <ul><li>[!DNL RTCDP] (cualquier SKU) y [!DNL Target]</li></ul> | <ul><li>Personalización de próxima sesión</li><li>Personalización de la misma página mediante Edge</li><li>Gobernanza aplicada al compartir segmentos</li></ul> |
-| <ul><li>[!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target]</li></ul> | <ul><li>Personalización de próxima sesión</li><ul><li>[!DNL AAM] segmentos</li><li>Segmentos de terceros a través de [!DNL AAM]</li></ul><li>Personalización de la misma página mediante Edge</li><ul><li>[!DNL RTCDP] segmentos</li><li>Gobernanza aplicada al compartir segmentos</li></ul> |
-
-### Combinación de [!UICONTROL at.js] e implementación de [!DNL Platform Web SDK]
-
-| Soluciones | Caso de uso habilitado |
-| --- | --- |
-| <ul><li>[!DNL RTCDP] (cualquier SKU) y [!DNL Target]</li></ul> | <ul><li>Personalización de próxima sesión<ul><li>Para todas las páginas con [!UICONTROL at.js]</li></ul></li><li>Personalización de la misma página<ul><li>Para todas las páginas con [!DNL Platform Web SDK]</li></ul></li></ul> |
-| <ul><li>[!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target]</li></ul> | <ul><li>Personalización de próxima sesión</li><ul><li>Para todas las páginas con [!UICONTROL at.js]</li><li>[!DNL AAM] segmentos</li><li>Segmentos de terceros a través de [!DNL AAM]</li></ul> |
-
-## Tiempo de evaluación de segmentos
+## Tiempo de evaluación de segmentos {#segment-evaluation-time}
 
 La tabla siguiente muestra el tiempo de evaluación de segmentos para eventos que provienen de diferentes escenarios de implementación:
 
@@ -94,9 +90,9 @@ La tabla siguiente muestra el tiempo de evaluación de segmentos para eventos qu
 
 ## Uso de públicos de [!DNL Adobe Experience Platform] {#aep}
 
-Usar [públicos](/help/main/c-target/c-audiences/audiences.md) creados en [!DNL Adobe Experience Platform] proporciona datos de clientes más completos que conducen a una personalización más impactante. [Real-Time Customer Data Platform](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=es){target=_blank} (RTCDP), creado en [!DNL Adobe Experience Platform], ayuda a las empresas a reunir datos conocidos y anónimos de varios orígenes empresariales. Este proceso le permite crear perfiles de cliente que se pueden utilizar para ofrecer experiencias de cliente personalizadas en todos los canales y dispositivos en tiempo real.
+El uso de [audiencias](/help/main/c-target/c-audiences/audiences.md) creadas en [!DNL Adobe Experience Platform] proporciona datos de clientes más completos que conducen a una personalización más impactante.
 
-Conectando [!DNL Target] a [!DNL Real-Time Customer Data Platform], los clientes pueden enriquecer su personalización web. Esta integración le permite desbloquear nuevos segmentos que podrían haber sido previamente inaccesibles para [!DNL Target], con el fin de permitir la personalización en milisegundos en tiempo real en la primera página de la visita web de un cliente. Usar públicos y atributos de perfil creados en [!DNL Adobe Experience Platform] permite ampliar los puntos de datos disponibles para conseguir una mejor personalización.
+Conectando [!DNL Target] a [!DNL Real-Time Customer Data Platform], los clientes pueden enriquecer su personalización web. Esta integración desbloquea nuevos segmentos que anteriormente podrían haber sido inaccesibles para [!DNL Target], para habilitar la personalización en tiempo real en la primera página de la visita web de un cliente. El uso de audiencias y atributos de perfil creados en [!DNL Adobe Experience Platform] amplía los puntos de datos disponibles para una mejor personalización.
 
 Esta integración desbloquea los casos de uso clave con Real-Time CDP:
 
@@ -107,80 +103,90 @@ Esta integración desbloquea los casos de uso clave con Real-Time CDP:
 
 Los atributos de perfil de Real-Time CDP se pueden compartir con [!DNL Target] para su uso en ofertas de HTML y [JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md).
 
-### Limitaciones y consideraciones de la característica atributos de perfil de Real-Time CDP {#limitations}
+### Limitaciones y consideraciones de las funciones {#limitations}
 
 Tenga en cuenta lo siguiente:
 
-* Los atributos de una oferta determinada deben pertenecer a la misma zona protegida de [!UICONTROL Experience Platform]. (En otras palabras, una oferta no puede contener atributos de diferentes zonas protegidas de [!UICONTROL Experience Platform]).
-* Los atributos de una oferta determinada pueden provenir de diferentes fuentes, a saber, el perfil [!DNL Target] y el perfil [!UICONTROL Experience Platform]. (En otras palabras, puede combinar atributos ya provengan de [!DNL Target] o del perfil [!UICONTROL Experience Platform]).
-* Al definir una oferta, puede asignar valores predeterminados para [!UICONTROL Atributos de perfil de Real-Time CDP], en caso de que el atributo no tenga un valor explícito. Por ejemplo, si un consentimiento o una política de gobernanza bloquean el atributo que se está utilizando en el servicio de personalización, se puede utilizar el valor predeterminado en su lugar.
+* Los atributos de una oferta determinada deben pertenecer a la misma zona protegida de **[!UICONTROL Experience Platform]**. En otras palabras, una oferta no puede contener atributos de diferentes zonas protegidas de **[!UICONTROL Experience Platform]**.
+* Los atributos de una oferta determinada pueden provenir de diferentes fuentes, a saber, el perfil [!DNL Target] y el perfil **[!UICONTROL Experience Platform]**. En otras palabras, los atributos se pueden combinar tanto si proceden de [!DNL Target] como del perfil **[!UICONTROL Experience Platform]**.
+* Cuando se define una oferta, se pueden asignar valores predeterminados para **[!UICONTROL Atributos de perfil de Real-Time CDP]**, en caso de que el atributo no tenga un valor explícito. Por ejemplo, si un consentimiento o una política de gobernanza bloquean el atributo que se está utilizando en el servicio de personalización, se puede utilizar el valor predeterminado en su lugar.
 * [!DNL Target] solo admite el tipo de datos &quot;string&quot; para los atributos de perfil [!DNL Adobe Experience Platform] que se van a usar en las ofertas. Los atributos de tipo &quot;Mapa&quot; y &quot;Matriz&quot; aún no son compatibles.
 
-### Caso de uso de muestra de JSON
+### Caso de uso de muestra de JSON {#json-sample}
 
-Como experto en marketing en línea, desea que AEP o el perfil unificado compartan valores de atributos con [!DNL Target] para proporcionar personalización en tiempo real. Si usa [!UICONTROL Atributos de perfil de Real-Time CDP], puede mostrar el valor del atributo [!UICONTROL Experience Platform] en una oferta [!DNL Target] mediante el reemplazo de token. Por ejemplo, puede personalizar según el color favorito de un cliente utilizando `${aep.profile.favoriteColor}`, o su nivel de lealtad y valor de punto de lealtad mediante los tokens `${aep.loyalty.tier}` y `${aep.loyalty.points}`.
+Un experto en marketing en línea desea que el perfil unificado de AEP comparta valores de atributo con [!DNL Target] para proporcionar personalización en tiempo real. Mediante **[!UICONTROL Atributos de perfil de Real-Time CDP]**, el valor del atributo **[!UICONTROL Experience Platform]** se puede mostrar en una oferta [!DNL Target] mediante la sustitución de tokens. Por ejemplo, la personalización según el color favorito de un cliente utiliza `${aep.profile.favoriteColor}`, y el nivel de lealtad y el valor del punto de lealtad utilizan los tokens `${aep.loyalty.tier}` y `${aep.loyalty.points}`.
 
-Para crear una oferta JSON para compartir atributos de perfil unificado/AEP con [!DNL Target]:
+Se crea una oferta JSON que comparte atributos de AEP/Unified Profile con [!DNL Target] de la siguiente manera:
 
-1. Mientras [crea una oferta JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md), en la lista **[!UICONTROL Seleccionar un origen]**, seleccione **[!UICONTROL Adobe Experience Platform]**.
-1. En la lista **[!UICONTROL Seleccionar un nombre de zona protegida de perfil]**, seleccione la zona protegida que desee.
+1. Al [crear una oferta JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md), en la lista **[!UICONTROL Seleccionar un nombre de zona protegida de perfil]**, seleccione la zona protegida que desee.
+
 1. En la lista **[!UICONTROL Seleccionar un atributo de perfil]**, seleccione los atributos que desee.
+
 1. (Opcional) En la lista **[!UICONTROL Insertar un valor predeterminado]**, seleccione los valores que desee.
+
 1. Haga clic en **[!UICONTROL Agregar]**.
 
-La siguiente ilustración muestra dos atributos de perfil: `loyalty.tier` y `loyalty.points` se han añadido a la oferta JSON.
-
-![imagen offer-json-aep-shared-attribute](/help/main/c-experiences/c-manage-content/assets/offer-json-aep-shared-attribute.png)
-
-## Vínculos a más información
+## Más información {#more-information}
 
 Para obtener más información, consulte los temas siguientes:
 
-* [Notas de la versión de destinos](https://experienceleague.adobe.com/docs/experience-platform/release-notes/latest.html?lang=es#destinations){target=_blank} en las *Notas de la versión de Adobe Experience Platform*
-* [Configure destinos de personalización para la personalización de la misma página y de la página siguiente](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html?lang=es){target=_blank} en la guía de *Información general sobre destinos*.
-* [Conexión de Adobe Target](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=es){target=_blank} en la guía de *Información general sobre destinos*
-* [Asignar atributos](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=es#map-attributes){target=_blank} en la guía de *Información general sobre destinos*.
-* [Activar audiencias para destinos de personalización Edge](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=es){target=_blank} en la guía de *Información general sobre destinos*.
-* [Personalización de la misma página y de la página siguiente a través de [!DNL Adobe Target] y destinos personalizados de Personalization](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=es#same-next-page-personalization){target=_blank} en &quot;Preguntas frecuentes&quot; en la guía de *Información general sobre destinos*.
+* [Notas de versión de destinos](https://experienceleague.adobe.com/docs/experience-platform/release-notes/latest.html?lang=es#destinations){target=_blank}
+* [Configurar destinos de personalización para la personalización de la misma página y de la página siguiente](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html?lang=es){target=_blank}
+* [Conexión de Adobe Target](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=es){target=_blank}
+* [Asignar atributos](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=es#map-attributes){target=_blank}
+* [Activación de audiencias en destinos de personalización de Edge](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=es){target=_blank}
+* [Personalización de la misma página y de la página siguiente mediante los destinos  [!DNL Adobe Target]  y Personalization personalizados](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=es#same-next-page-personalization){target=_blank}
 
 ## Vídeos y publicaciones en blogs {#videos-blogs}
 
-Los siguientes vídeos y publicaciones de blog proporcionan más información acerca de la personalización mejorada con Target y RTCDP:
+Los siguientes vídeos y entradas de blog proporcionan más información sobre la personalización mejorada con [!DNL Target] y RTCDP.
 
-### Vídeo: Personalización de próximo hit con Real-Time CDP y [!DNL Adobe Target]{#RTCDP}
++++ Vídeo: Personalización de próximo hit con Real-Time CDP y [!DNL Adobe Target]
 
-Obtenga información sobre cómo personalizar en el siguiente hit con [!DNL Real-Time Customer Data Platform] y [!DNL Adobe Target]. El destino [!DNL Adobe Target] en [!DNL Real-Time CDP] le permite usar segmentos de [!DNL Experience Platform] en [!DNL Adobe Target] para la personalización de la misma página y de página siguiente con compatibilidad con gobernanza y privacidad.
+Este vídeo muestra cómo personalizar la siguiente visita con [!DNL Real-Time Customer Data Platform] y [!DNL Adobe Target]. El destino [!DNL Adobe Target] en [!DNL Real-Time CDP] permite usar [!DNL Experience Platform] segmentos en [!DNL Adobe Target] para la personalización de la misma página y de la página siguiente con soporte de gobernanza y privacidad.
 
-Para obtener más información, consulte [Personalización de próxima visita con Real-Time CDP y Adobe Target](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=es){target=_blank} en la guía de *Tutoriales de Platform*.
+Para obtener más información, consulte [Personalización de próxima visita con Real-Time CDP y Adobe Target](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=es){target=_blank}.
 
->[!VIDEO](https://video.tv.adobe.com/v/342976?captions=spa&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
 
-### Vídeo: Configuración de destino de [!DNL Adobe Target] en [!DNL Real-Time Customer Data Platform]
++++
 
-Obtenga información sobre cómo configurar el destino de [!DNL Adobe Target] en [!DNL Real-Time Customer Data Platform] para empezar a enviar segmentos y atributos de perfil desde [!DNL Real-Time CDP] hasta [!DNL Target].
++++ Vídeo: Configuración de destino de [!DNL Adobe Target] en [!DNL Real-Time Customer Data Platform]
 
->[!VIDEO](https://video.tv.adobe.com/v/3449796/?captions=spa&learn=on)
+Este vídeo muestra cómo configurar el destino [!DNL Adobe Target] en [!DNL Real-Time Customer Data Platform] para que comience a enviar segmentos y atributos de perfil de [!DNL Real-Time CDP] a [!DNL Target].
 
-### Vídeo: Activar segmentos y atributos de perfil
+>[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
 
-Obtenga información sobre cómo activar segmentos y atributos de perfil de [!DNL Adobe Real-Time Customer Data Platform] hasta [!DNL Adobe Target] para mostrar contenido personalizado en tiempo real en sus sitios web, aplicaciones móviles y otras propiedades digitales.
++++
 
->[!VIDEO](https://video.tv.adobe.com/v/3447358/?captions=spa&learn=on)
++++ Vídeo: Activar segmentos y atributos de perfil
 
-### Vídeo: Usar segmentos de [!DNL Real-Time CDP] en [!DNL Target]
+Este vídeo muestra cómo activar segmentos y atributos de perfil de [!DNL Adobe Real-Time Customer Data Platform] a [!DNL Adobe Target] para mostrar contenido personalizado en tiempo real en sitios web, aplicaciones móviles y otras propiedades digitales.
 
-Aprenda a utilizar segmentos de [!DNL Real-Time Customer Data Platform] en [!DNL Adobe Target] para ofrecer experiencias personalizadas en su sitio web y aplicaciones móviles.
+>[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
 
->[!VIDEO](https://video.tv.adobe.com/v/3446830/?captions=spa&learn=on)
++++
 
-### Vídeo: Uso de atributos de perfil de [!DNL Real-Time CDP] en [!DNL Adobe Target]
++++ Vídeo: Usar segmentos de [!DNL Real-Time CDP] en [!DNL Target]
 
-Aprenda a utilizar los atributos de perfil de [!DNL Adobe Real-Time Customer Data Platform] en [!DNL Adobe Target] para ofrecer experiencias personalizadas en su sitio web y aplicaciones móviles.
+Este vídeo muestra cómo usar [!DNL Real-Time Customer Data Platform] segmentos en [!DNL Adobe Target] para ofrecer experiencias personalizadas en sitios web y aplicaciones móviles.
 
->[!VIDEO](https://video.tv.adobe.com/v/3451896/?captions=spa&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
 
-### Blog y vídeo de [!DNL Adobe Target]: personalización mejorada de la misma página
++++
+
++++ Vídeo: Uso de atributos de perfil de [!DNL Real-Time CDP] en [!DNL Adobe Target]
+
+Este vídeo muestra cómo usar atributos de perfil [!DNL Adobe Real-Time Customer Data Platform] en [!DNL Adobe Target] para ofrecer experiencias personalizadas en sitios web y aplicaciones móviles.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
+
++++
+
++++ Blog y vídeo de [!DNL Adobe Target]: personalización mejorada de la misma página
 
 [[!DNL Adobe] anuncia Personalization mejorado en la misma página con [!DNL Adobe Target] y [!DNL Real-time Customer Data Platform]](https://blog.adobe.com/en/publish/2021/10/05/adobe-announces-same-page-enhanced-personalization-with-adobe-target-real-time-customer-data-platform){target=_blank}
+
++++
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-integrating-with-rtcdp.md}}

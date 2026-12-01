@@ -73,9 +73,9 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: 46a5c382710b9fadd00751abad3947f8f157940d
 workflow-type: tm+mt
-source-wordcount: '6530'
+source-wordcount: '6522'
 ht-degree: 4%
 ---
 # Notas de la versión para versiones anteriores
@@ -84,7 +84,7 @@ Notas de la versión para versiones anteriores de [!DNL Adobe Target], incluidas
 
 Las notas de la versión se enumeran en orden descendente por mes y año de publicación.
 
-[!BADGE Nuevo]{type=Positive} marca una nueva funcionalidad o una mejora. Los números de problema, como TGT-12345, son para uso interno de [!DNL Adobe].
+Los números de problema, como TGT-12345, son para uso interno de [!DNL Adobe].
 
 >[!NOTE]
 >
@@ -232,7 +232,7 @@ Las notas de la versión se enumeran en orden descendente por mes y año de publ
 
 | Área | Cambio | Problema |
 |---|---|---|
-| Públicos | **No se pudo copiar y guardar una modificación de código personalizado en una actividad mediante una audiencia solo de actividad**<br> Se ha corregido un problema por el cual al copiar una actividad que usaba una audiencia solo de actividad no se podía guardar con el error &quot;ID de audiencia no válidos&quot; después de agregar una modificación de código personalizado. | TGT-55785 |
+| Audiencias | **No se pudo copiar y guardar una modificación de código personalizado en una actividad mediante una audiencia solo de actividad**<br> Se ha corregido un problema por el cual al copiar una actividad que usaba una audiencia solo de actividad no se podía guardar con el error &quot;ID de audiencia no válidos&quot; después de agregar una modificación de código personalizado. | TGT-55785 |
 | Localización | **La dirección URL de la actividad contiene caracteres multibyte dañados**<br> Se ha corregido un problema por el que los caracteres multibyte de la dirección URL de la actividad aparecían dañados en el [!UICONTROL Compositor de experiencias visuales] y en la ficha **[!UICONTROL Conflictos]**. | TGT-55708 |
 | Localización | **Mensaje de error no localizado al abrir un diseño eliminado**<br> Se ha corregido un problema por el que no se encontró el recurso **[!UICONTROL solicitado]**. El mensaje de error no se localizó al intentar abrir un diseño que había eliminado otro usuario. | TGT-50902 |
 
@@ -256,7 +256,7 @@ Las notas de la versión se enumeran en orden descendente por mes y año de publ
 |---|---|---|
 | Creación de informes | **El gráfico de tasa de conversión no está disponible para una audiencia móvil específica**<br> Se ha corregido un problema por el que el gráfico de [!UICONTROL tasa de conversión] no se mostraba para ciertas audiencias móviles. | TGT-55611 |
 | Creación de informes | **El objetivo de conversión &quot;Visualizó un mbox&quot; no funcionaba cuando se seleccionaba en el menú desplegable**<br> Se ha corregido un problema que causaba que, al seleccionar un mbox del menú desplegable en [!UICONTROL Objetivos y configuración] para un objetivo de conversión &quot;Visualizó un mbox&quot;, se guardara el nombre del mbox de forma incorrecta, lo que impedía que se registraran las conversiones. | TGT-55588 |
-| Públicos | **Problema de diseño en la página Biblioteca de audiencias**<br> Se ha corregido un problema de diseño que se producía cuando los filtros estaban habilitados en la página [!UICONTROL Biblioteca de audiencias] mientras la navegación lateral estaba contraída. | TGT-55502 |
+| Audiencias | **Problema de diseño en la página Biblioteca de audiencias**<br> Se ha corregido un problema de diseño que se producía cuando los filtros estaban habilitados en la página [!UICONTROL Biblioteca de audiencias] mientras la navegación lateral estaba contraída. | TGT-55502 |
 | [!UICONTROL Compositor de experiencias visuales] (VEC) | **La versión móvil no se carga correctamente**<br> Se ha corregido un problema por el que el [!UICONTROL Compositor de experiencias visuales] no ofrecía una forma de actualizar, lo que impedía que la vista móvil se cargara correctamente. | TGT-54408 |
 | [!UICONTROL Compositor de experiencias visuales] (VEC) | **No funcionan las acciones de modificación de edición o eliminación**<br> Se ha corregido un problema por el cual no funcionaba la edición o eliminación de una modificación de la vista [!UICONTROL Editar experiencia]. | TGT-55250 |
 | [!UICONTROL Compositor de experiencias visuales] (VEC) | **El modo Examinar no responde después de que se cargue la actividad**<br> Se ha corregido un problema por el que el modo [!UICONTROL Examinar] dejaba de responder a las experiencias que contenían una modificación, lo que impedía continuar la navegación y la creación. | TGT-55306 |
@@ -273,7 +273,7 @@ Las notas de la versión se enumeran en orden descendente por mes y año de publ
 | Actividades | **Información de objetivo incorrecta en la página [!UICONTROL Información general de actividad]**<br> Se ha corregido un problema por el que la página [!UICONTROL Información general de actividad] para las actividades [!DNL Automated Personalization] mostraba objetivos adicionales en lugar del objetivo de optimización. | TGT-55553 |
 | Actividades | **La pantalla no responde al navegar por páginas en el modo [!UICONTROL Examinar]**<br> Se ha corregido un problema por el que la pantalla deja de responder al navegar entre páginas en el modo [!UICONTROL Examinar]. | TGT-55565 |
 | Página principal | **Cambio en la interfaz de usuario de [!UICONTROL Principales ejecutantes] y [!UICONTROL Guarda]**<br>Se ha actualizado la interfaz de usuario de los principales ejecutantes y se ha guardado la experiencia. | TGT-54975 |
-| Audiencias | **Cadenas no localizadas en el cuadro de diálogo [!UICONTROL Crear script de perfil]**<br> Se ha corregido un problema por el que las cadenas del cuadro de diálogo [!UICONTROL Crear script de perfil] no se localizaban. | TGT-51527 |
+| Públicos | **Cadenas no localizadas en el cuadro de diálogo [!UICONTROL Crear script de perfil]**<br> Se ha corregido un problema por el que las cadenas del cuadro de diálogo [!UICONTROL Crear script de perfil] no se localizaban. | TGT-51527 |
 
 ## [!DNL Target Standard/Premium] 26.7.1 (9 de julio de 2026)
 
@@ -335,10 +335,10 @@ Las notas de la versión se enumeran en orden descendente por mes y año de publ
 |---|---|---|
 | Actividades | **URL de actividad incompleta en [!UICONTROL Información general de actividad]**<br>Se ha corregido un problema por el que [!UICONTROL Información general de actividad] no mostraba la dirección URL completa de una actividad. | TGT-54029 |
 | Actividades | **Formato de fecha no localizado en los informes de actividad**<br> Se ha corregido un problema por el que el formato de fecha no estaba localizado en la ficha **[!UICONTROL Informes]** al elegir la opción **Últimos X días** de la lista desplegable **[!UICONTROL Intervalo de fecha preestablecido]**. | TGT-51637 |
-| Actividades | **No se puede guardar la actividad basada en formularios con ciertos caracteres GB18030 en [!UICONTROL Ubicación]**<br>Se ha corregido un problema que impedía guardar una actividad basada en formularios cuando el campo&#x200B;**[!UICONTROL &#x200B; Ubicación &#x200B;]**&#x200B;contenía caracteres GB18030 específicos. | TGT-46980 |
+| Actividades | **No se puede guardar la actividad basada en formularios con ciertos caracteres GB18030 en [!UICONTROL Ubicación]**<br>Se ha corregido un problema que impedía guardar una actividad basada en formularios cuando el campo**[!UICONTROL  Ubicación ]**contenía caracteres GB18030 específicos. | TGT-46980 |
 | [!UICONTROL Públicos] | **Calendario no localizado en el flujo Crear audiencia para chino simplificado y tradicional**<br> Se ha corregido un problema por el cual el calendario de los campos **[!UICONTROL Inicio]** y **[!UICONTROL Fin]** de los atributos **[!UICONTROL Periodo de tiempo]** no se localizaba en las configuraciones regionales de chino simplificado (CHS) y chino tradicional (CHT) durante el flujo Crear audiencia. | TGT-50619 |
 | [!UICONTROL Compositor de experiencias visuales] (VEC) | **Información sobre herramientas no localizada en el generador de actividades actualizado**<br> Se han corregido problemas de localización por los que la información sobre herramientas de **[!UICONTROL Refinamientos]** y **[!UICONTROL Contenido]** no se ha localizado en el generador de actividades actualizado de [!UICONTROL Compositor de experiencias visuales]. | TGT-53721 |
-| [!UICONTROL Compositor de experiencias visuales] (VEC) | **Todos los visitantes[!UICONTROL no localizados] en [!UICONTROL Audiencias de experiencia]**<br>Se ha corregido un problema por el que la cadena de&#x200B;**[!UICONTROL &#x200B; Todos los visitantes &#x200B;]**&#x200B;en&#x200B;**[!UICONTROL &#x200B; Audiencias de experiencia &#x200B;]**&#x200B;en el carril izquierdo no estaba localizada en [!UICONTROL Compositor de experiencias visuales]. | TGT-50086 |
+| [!UICONTROL Compositor de experiencias visuales] (VEC) | **Todos los visitantes[!UICONTROL no localizados] en [!UICONTROL Audiencias de experiencia]**<br>Se ha corregido un problema por el que la cadena de**[!UICONTROL  Todos los visitantes ]**en**[!UICONTROL  Audiencias de experiencia ]**en el carril izquierdo no estaba localizada en [!UICONTROL Compositor de experiencias visuales]. | TGT-50086 |
 | [!UICONTROL Informes] | **Formato de fecha no localizado en la ventana [!UICONTROL Crear ajuste preestablecido]**<br> Se ha corregido un problema por el que el formato de fecha del campo **[!UICONTROL Intervalo de fecha]** de la ventana **[!UICONTROL Crear ajuste preestablecido]** no estaba localizado. | TGT-49239 |
 | Localización | Visualización de caracteres de **GB18030 en varias áreas**<br> Se han corregido problemas por los que algunos caracteres del área de uso privado se mostraban incorrectamente como cartas en la interfaz de usuario de **[!UICONTROL Audiencia]**, **[!UICONTROL Administración]** > **[!UICONTROL Propiedades]**, la configuración de la ventanilla móvil y las notificaciones de mensajes emergentes. | TGT-49622, TGT-49623, TGT-49624 y TGT-49625 |
 
@@ -347,7 +347,7 @@ Las notas de la versión se enumeran en orden descendente por mes y año de publ
 | Área | Cambio | Problema |
 |---|---|---|
 | Administración | **Validación regex para direcciones URL permitidas**<br> Se ha corregido un problema por el cual se podían introducir expresiones regulares no válidas en el campo **[!UICONTROL Direcciones URL permitidas]** sin la validación adecuada. | TGT-55095 |
-| Audiencias | **Botones en el cuadro de diálogo [!UICONTROL Editar audiencia]**<br> Se ha corregido un problema por el que los botones del cuadro de diálogo **[!UICONTROL Editar audiencia]** ya no se mostraban correctamente. | TGT-54638 |
+| Públicos | **Botones en el cuadro de diálogo [!UICONTROL Editar audiencia]**<br> Se ha corregido un problema por el que los botones del cuadro de diálogo **[!UICONTROL Editar audiencia]** ya no se mostraban correctamente. | TGT-54638 |
 
 <table>
 <thead>
@@ -430,11 +430,11 @@ Las notas de la versión se enumeran en orden descendente por mes y año de publ
 | Actividades | **Exportar CSV en la página de lista de actividades**<br> Se ha agregado una acción **[!UICONTROL Exportar CSV]** para que pueda exportar listas de actividades desde la interfaz de usuario, incluso cuando se aplican filtros, sin depender únicamente de las API para las exportaciones de rutina. | TGT-51466 |
 | Actividades | **Modificaciones de experiencia marcadas cuando no se encuentran selectores**<br> Las modificaciones de experiencia ahora ejecutan una comprobación de existencia de selectores; cuando no se encuentra un selector en la página, la modificación se marca como no válida. | TGT-54815 |
 | Actividades | **[!UICONTROL Actividades de personalización automatizada]**<br> Se han corregido problemas de carga de actividades e interfaz que impedían a los usuarios crear, editar o administrar de forma fiable actividades de personalización automatizada, lo que bloqueaba la configuración de la campaña y retrasaba los casos de uso de personalización. | TGT-54421 |
-| Audiencias | **Nombre y descripción de audiencia visibles al crear audiencias a partir de una actividad**<br> Se ha corregido un problema por el que los campos **[!UICONTROL Nombre]** y **[!UICONTROL Descripción]** de la audiencia no se destacaban claramente al crear o editar una audiencia a partir del flujo de actividad, en comparación con la creación de la audiencia directamente debajo de **[!UICONTROL Audiencias]**. | TGT-54837 |
+| Públicos | **Nombre y descripción de audiencia visibles al crear audiencias a partir de una actividad**<br> Se ha corregido un problema por el que los campos **[!UICONTROL Nombre]** y **[!UICONTROL Descripción]** de la audiencia no se destacaban claramente al crear o editar una audiencia a partir del flujo de actividad, en comparación con la creación de la audiencia directamente debajo de **[!UICONTROL Audiencias]**. | TGT-54837 |
 | Datos | **[!UICONTROL Las actividades en directo] cuentan con Información**<br> Se ha corregido un problema por el que la métrica **[!UICONTROL Actividades en directo]** del panel Información podía notificar un total mayor que el número de actividades que aparecían como activas en **[!UICONTROL Todas las actividades]**. | TGT-54788 |
-| Recommendations | **Listas de ID largas en [!UICONTROL Exclusiones globales]**<br>Se ha corregido un problema por el cual pegar o escribir una larga lista de ID en&#x200B;**[!UICONTROL &#x200B; Exclusiones globales &#x200B;]**&#x200B;se podía truncar en la interfaz actualizada en comparación con la heredada, lo que provocaba una lista de exclusión incompleta. | TGT-54422 |
+| Recommendations | **Listas de ID largas en [!UICONTROL Exclusiones globales]**<br>Se ha corregido un problema por el cual pegar o escribir una larga lista de ID en**[!UICONTROL  Exclusiones globales ]**se podía truncar en la interfaz actualizada en comparación con la heredada, lo que provocaba una lista de exclusión incompleta. | TGT-54422 |
 | [!UICONTROL Compositor de experiencias visuales] (VEC) | **Indicador de estado del Compositor de experiencias mejorado (EEC) en [!UICONTROL Compositor de experiencias visuales]**<br>El indicador EEC indica si el Compositor de experiencias mejorado está habilitado. Su presentación se ha revisado para que ya no parezca una opción interactiva, ya que solo sirve como visualización de estado no interactiva. | TGT-54828 |
-| [!UICONTROL Compositor de experiencias visuales] (VEC) | **Carril izquierdo contraíble en el [!UICONTROL Compositor de experiencias visuales]**<br>Ahora el carril izquierdo se puede contraer mientras se abre una actividad para su edición. Esto mejora el acceso a&#x200B;**[!UICONTROL &#x200B; Componentes &#x200B;]**&#x200B;y&#x200B;**[!UICONTROL &#x200B; Propiedades &#x200B;]**&#x200B;para actividades que incluyen varias audiencias y páginas, incluso en pantallas más pequeñas. | TGT-54269 |
+| [!UICONTROL Compositor de experiencias visuales] (VEC) | **Carril izquierdo contraíble en el [!UICONTROL Compositor de experiencias visuales]**<br>Ahora el carril izquierdo se puede contraer mientras se abre una actividad para su edición. Esto mejora el acceso a**[!UICONTROL  Componentes ]**y**[!UICONTROL  Propiedades ]**para actividades que incluyen varias audiencias y páginas, incluso en pantallas más pequeñas. | TGT-54269 |
 
 ## [!DNL Target Standard/Premium] 26.3.7 (26 de marzo de 2026)
 
