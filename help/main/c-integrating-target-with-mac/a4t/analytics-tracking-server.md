@@ -1,7 +1,7 @@
 ---
 keywords: servidor de seguimiento de analytics;A4T;Adobe Experience Cloud Debugger;depurador de Adobe Experience Platform;fuente de informes;herramientas para desarrolladores
-description: Obtenga información sobre cómo especificar un servidor de seguimiento de Analytics para actividades que usan Analytics for [!DNL Target] (A4T) si usa una versión anterior de at.js.
-title: ¿Cómo se utiliza un servidor de seguimiento de Analytics?
+description: Obtenga información sobre cómo especificar un servidor de seguimiento de Analytics para actividades que usan Analytics for [!DNL Target] (A4T) con una versión anterior de at.js.
+title: Uso de un servidor de seguimiento de Analytics
 feature: Analytics for Target (A4T)
 role: User, Developer
 level: Intermediate
@@ -25,75 +25,73 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '710'
-ht-degree: 17%
+source-wordcount: '550'
+ht-degree: 8%
 ---
-# Usar un servidor de seguimiento [!DNL Analytics]
+# Usar un servidor de seguimiento [!DNL Analytics] {#analytics-tracking-server}
 
-Si utiliza una versión anterior de at.js, debe especificar un servidor de seguimiento [!DNL Analytics] para las actividades que usan [!DNL Adobe Analytics] para [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
+
+**En esta página:** Descubra cuándo se debe especificar un servidor de seguimiento [!DNL Analytics] para las actividades de A4T, cómo identificarlo y dónde introducirlo.
+
+>[!ENDSHADEBOX]
+
+Las actividades que usan [!DNL Adobe Analytics] para [!DNL Adobe Target] (A4T) con una versión anterior de at.js requieren un servidor de seguimiento [!DNL Analytics]. Para asegurarse de que los datos de [!DNL Target] vayan a la ubicación correcta en [!DNL Analytics], A4T requiere que se envíe un servidor de seguimiento [!DNL Analytics] en todas las llamadas a Modstats desde [!DNL Target]. En implementaciones que usan varios servidores de seguimiento, use [!DNL Adobe Experience Platform Debugger] o las herramientas para desarrolladores del explorador para determinar el servidor de seguimiento correcto para la actividad.
 
 >[!NOTE]
 >
->No es necesario que especifique un servidor de seguimiento durante la creación de la actividad si utiliza la versión 0.9.1 (o posterior) de at.js. La biblioteca at.js envía automáticamente los valores del servidor de seguimiento a [!DNL Target]. Durante la creación de la actividad, puede dejar vacío el campo [!UICONTROL Servidor de seguimiento] de la página [!UICONTROL Objetivos y configuración].
->
->El equipo [!DNL Target] admite at.js 1.*x* y at.js 2.*x*. Actualice a la actualización más reciente de cualquiera de las versiones principales de at.js para asegurarse de que dispone de una versión compatible. Para obtener más información, consulte [Detalles de la versión de at.js](https://experienceleague.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=es){target=_blank}.
+>No es necesario especificar un servidor de seguimiento durante la creación de la actividad con at.js versión 0.9.1 (o posterior). La biblioteca at.js envía automáticamente los valores del servidor de seguimiento a [!DNL Target], por lo que el campo **[!UICONTROL Servidor de seguimiento]** de la página **[!UICONTROL Objetivos y configuración]** se puede dejar vacío durante la creación de la actividad.
 
-Para asegurarse de que los datos de [!DNL Target] vayan a la ubicación correcta en [!DNL Analytics], A4T requiere que se envíe un servidor de seguimiento [!DNL Analytics] en todas las llamadas a Modstats desde [!DNL Target]. Para implementaciones que usan varios servidores de seguimiento, use [!DNL Adobe Experience Platform Debugger] o las herramientas para desarrolladores del explorador para determinar el servidor de seguimiento correcto para su actividad.
+El equipo [!DNL Target] admite at.js 1.*x* y at.js 2.*x*. Actualice a la actualización más reciente de cualquiera de las versiones principales de at.js para asegurarse de que se está ejecutando una versión compatible. Para obtener más información, consulte [Detalles de la versión de at.js](https://experienceleague.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=es){target=_blank}.
 
-## Obtener el servidor de seguimiento [!DNL Analytics] mediante [!DNL Adobe Experience Platform Debugger]
+## Seguimiento de tipos de servidor {#tracking-server-types}
 
-El depurador debe verse en una página en la que se publique la actividad para garantizar que se selecciona el servidor de seguimiento correcto. También se puede especificar un servidor de seguimiento predeterminado en cada cuenta. Póngase en contacto con el Servicio de atención al cliente para especificar o modificar el servidor predeterminado.
+El nombre de host de una solicitud identifica al servidor de seguimiento. En la tabla siguiente se describen los tipos de servidores de seguimiento.
 
-1. En la página en la que esté creando su actividad, abra [!DNL Adobe Experience Platform Debugger].
+| Tipo | Cómo reconocerlo. | Ejemplo |
+|---|---|---|
+| Servidor de seguimiento propio | El nombre de host de la solicitud coincide con el dominio de la página. | En `adobe.com`, `adobe.com` es el servidor de seguimiento propio. |
+| Servidor de seguimiento de terceros | El nombre de host suele ser `[company].sc.omtrdc.net`, donde empresa es el nombre de la empresa, y siempre termina en `sc.omtrdc.net`. | `[company].sc.omtrdc.net` |
+| Implementación de CNAME | Un servidor de seguimiento propio CNAME. | `sstats.adobe.com` para una solicitud https (segura). `stats.adobe.com` para una página http (no segura). |
 
-   Si no ha instalado el depurador, consulte [Información general de Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=es).
+## Búsqueda del servidor de seguimiento {#find-tracking-server}
 
-1. Haga clic en **[!UICONTROL Analytics]** en el menú de navegación de la izquierda.
+Visualice el servidor de seguimiento en una página donde se entregue la actividad para asegurarse de que se ha seleccionado el servidor de seguimiento correcto. También se puede especificar un servidor de seguimiento predeterminado para cada cuenta. Póngase en contacto con el Servicio de atención al cliente para especificar o modificar el servidor predeterminado.
+
+### Usar Debugger {#use-debugger}
+
+1. En la página en la que se creó la actividad, abra [!DNL Adobe Experience Platform Debugger].
+
+   Si el depurador no está instalado, consulte [Descripción general de Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=es).
+
+1. Haga clic en **[!UICONTROL Analytics]** en el menú de navegación de la izquierda. El servidor de seguimiento [!DNL Analytics] se encuentra en la sección **[!UICONTROL Nombre de host]** de Debugger.
 
    ![Imagen Screen_DebuggerTrackServ](assets/Screen_DebuggerTrackServ.png)
 
-   El servidor de seguimiento [!DNL Analytics] se encuentra en la sección [!UICONTROL Nombre de host] de Debugger.
+### Uso del explorador Herramientas para desarrolladores {#use-developer-tools}
 
-   * **Servidor de seguimiento propio**: Si el nombre de host de la solicitud coincide con el dominio en el que se encuentra, se trata de un servidor de seguimiento propio. Por ejemplo, si está en `adobe.com`, `adobe.com` es el servidor de seguimiento propio.
-   * **Servidor de seguimiento de terceros**: Un servidor de seguimiento de terceros suele ser `[company].sc.omtrdc.net`, donde la empresa es el nombre de la empresa, pero siempre termina en `sc.omtrdc.net`.
-   * **Implementaciones CNAME**: `sstats.adobe.com` es un ejemplo de un servidor de seguimiento propio CNAME para una solicitud https (segura). `stats.adobe.com` es un ejemplo de una solicitud de origen CNAME para una página http (no segura).
-
-1. Copie todo el contenido del campo.
-
-1. En la sección **[!UICONTROL Configuración de informes]** de la pantalla **[!UICONTROL Objetivo y configuración]** de su actividad, pegue la información del servidor de seguimiento en el campo **[!UICONTROL Servidor de seguimiento]**.
-
-   >[!NOTE]
-   >
-   >Seleccione [!UICONTROL Analytics como el Source de informes] de su actividad para que el campo [!UICONTROL Servidor de seguimiento] esté disponible.
-
-## Obtenga el servidor de seguimiento [!DNL Analytics] con las herramientas para desarrolladores del explorador
-
-Las herramientas para desarrolladores deben verse en una página a la que se envíe la actividad para garantizar que selecciona el servidor de seguimiento correcto. También se puede especificar un servidor de seguimiento predeterminado en cada cuenta. Póngase en contacto con el Servicio de atención al cliente para especificar o modificar el servidor predeterminado.
-
-1. En la página en la que esté creando la actividad, abra las herramientas para desarrolladores del explorador (en Google Chrome, haga clic en las tres elipses verticales en la esquina superior derecha > Más herramientas > Herramientas para desarrolladores).
+1. En la página en la que se crea la actividad, abra las herramientas para desarrolladores del explorador. En Google Chrome, haga clic en las tres elipses verticales de la esquina superior derecha > **Más herramientas** > **Herramientas para desarrolladores**.
 
    ![herramientas para desarrolladores de Chrome](/help/main/c-integrating-target-with-mac/a4t/assets/chrome-dev-tools.png)
 
 1. Haga clic en la ficha **[!UICONTROL Red]**.
 
-1. Filtre para `/ss,` con el fin de mostrar las [!DNL Analytics] solicitudes.
+1. Filtre para `/ss,` con el fin de mostrar las [!DNL Analytics] solicitudes. El servidor de seguimiento es el nombre de host de la solicitud.
 
    ![Herramientas para desarrolladores de Chrome con /ss search](/help/main/c-integrating-target-with-mac/a4t/assets/chrome-search.png)
 
-   El servidor de seguimiento es el nombre de host de la solicitud.
+## Introduzca el servidor de seguimiento {#enter-tracking-server}
 
-   * **Servidor de seguimiento propio**: Si el nombre de host de la solicitud coincide con el dominio en el que se encuentra, se trata de un servidor de seguimiento propio. Por ejemplo, si está en `adobe.com`, `adobe.com` es el servidor de seguimiento propio.
-   * **Servidor de seguimiento de terceros**: Un servidor de seguimiento de terceros suele ser `[company].sc.omtrdc.net`, donde la empresa es el nombre de la empresa, pero siempre termina en `sc.omtrdc.net`.
-   * **Implementaciones CNAME**: `sstats.adobe.com` es un ejemplo de un servidor de seguimiento propio CNAME para una solicitud https (segura). `stats.adobe.com` es un ejemplo de una solicitud de origen CNAME para una página http (no segura).
+Una vez identificado el servidor de seguimiento, escríbalo en la configuración de la actividad.
 
 1. Copie todo el contenido del campo.
 
-1. En la sección **[!UICONTROL Configuración de informes]** de la pantalla **[!UICONTROL Objetivo y configuración]** de su actividad, pegue la información del servidor de seguimiento en el campo **[!UICONTROL Servidor de seguimiento]**.
+1. En la sección **[!UICONTROL Configuración de informes]** de la página **[!UICONTROL Objetivos y configuración]** de la actividad, pegue la información del servidor de seguimiento en el campo **[!UICONTROL Servidor de seguimiento]**.
 
    >[!NOTE]
    >
-   >Seleccione [!UICONTROL Analytics como el Source de informes] de su actividad para que el campo [!UICONTROL Servidor de seguimiento] esté disponible.
+   >Seleccione **[!UICONTROL Analytics]** como **[!UICONTROL Source de informes]** para la actividad, de modo que el campo **[!UICONTROL Servidor de seguimiento]** esté disponible.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

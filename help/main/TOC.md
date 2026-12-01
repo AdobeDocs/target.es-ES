@@ -3,10 +3,10 @@ user-guide-title: Guía para profesionales de Adobe Target Business
 breadcrumb-title: Guía de Target
 user-guide-description: Descubra cómo personalizar las experiencias de los clientes en sitios web, aplicaciones y canales sociales para aumentar los ingresos.
 feature-set: Target
-source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
+source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
 workflow-type: tm+mt
-source-wordcount: '1338'
-ht-degree: 70%
+source-wordcount: '1334'
+ht-degree: 71%
 ---
 
 # Guía para profesionales de Adobe Target Business {#using}
@@ -87,8 +87,7 @@ ht-degree: 70%
     + [Compatibilidad de A4T con actividades de asignación automática y segmentación automática](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)
     + [Uso de un servidor de seguimiento de Analytics](c-integrating-target-with-mac/a4t/analytics-tracking-server.md)
     + [Informes de A4T](c-integrating-target-with-mac/a4t/reporting.md)
-    + Resolución de problemas de integración de Analytics y Target (A4T) {#troubleshoot-a4t}
-      + [Resolución de problemas de A4T](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
+    + [Resolución de problemas de A4T](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
     + Preguntas más frecuentes sobre A4T {#a4t-faq}
       + [Aprovisionamiento inicial: preguntas más frecuentes sobre A4T](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-initial-provisioning.md)
       + [Configuración de actividades: preguntas más frecuentes sobre A4T](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-activity-setup.md)
@@ -111,11 +110,9 @@ ht-degree: 70%
       + {hide-from-toc}[Agregar u ocultar componentes a su página web](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Audiencias de Experience Cloud](/help/main/c-integrating-target-with-mac/mmp.md)
   + Integración de Target con Adobe Experience Manager (AEM) {#aem}
-    + [Introducción a la integración de Target con AEM](/help/main/c-integrating-target-with-mac/aem/aem-target-integration.md)
-    + Fragmentos de experiencias y fragmentos de contenido {#fragments}
-      + [Introducción a los fragmentos de experiencias y de contenido de AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
-      + [Fragmentos de experiencia de AEM](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
-      + [Fragmentos de contenido de AEM](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
+    + [Introducción a los fragmentos de experiencias y de contenido de AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
+    + [Fragmentos de experiencia de AEM](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
+    + [Fragmentos de contenido de AEM](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
   + [Integración de Target con Adobe Audience Manager (AAM)](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md)
   + [Integración con Real-time Customer Data Platform](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md)
   + [Integración de Target con Adobe Campaign](c-integrating-target-with-mac/campaign-and-target.md)
@@ -252,7 +249,10 @@ ht-degree: 70%
     + [Redireccionar a una dirección URL](c-experiences/c-visual-experience-composer/redirect-offer.md)
     + [Creación de carruseles que funcionen en el Compositor de experiencias visuales](c-experiences/c-visual-experience-composer/vec-carousels.md)
   + [Compositor de experiencias basadas en formularios](c-experiences/form-experience-composer.md)
-  + [Compositor de experiencias visuales para aplicaciones de una sola página (SPA)](c-experiences/spa-visual-experience-composer.md)
+  + Compositor de experiencias visuales para aplicaciones de una sola página (SPA) {#spa-vec-group}
+    + [Introducción al Compositor de experiencias visuales de SPA](c-experiences/spa-visual-experience-composer.md)
+    + [Implementar vistas para el VEC de SPA](c-experiences/spa-implement-views.md)
+    + [Temas avanzados del VEC de SPA](c-experiences/spa-advanced-topics.md)
   + Ofertas {#offers}
     + [Introducción a las ofertas](c-experiences/c-manage-content/manage-content.md)
     + [Crear una carpeta de ofertas](c-experiences/c-manage-content/create-content-folder.md)
@@ -263,7 +263,6 @@ ht-degree: 70%
     + [Trabajar con contenido en la biblioteca](c-experiences/c-manage-content/assets-working.md)
     + [Búsqueda y filtrado de contenido](c-experiences/c-manage-content/filter-and-search-content.md)
     + [Transmisión dinámica de datos en ofertas](c-experiences/c-manage-content/passing-profile-attributes-to-the-html-offer.md)
-    + [Fragmentos de contenido y experiencia de AEM](c-experiences/c-manage-content/aem-experience-fragments.md)
 + Informes {#reports}
   + [Introducción a los informes](c-reports/reports.md)
   + Configuración de informes {#settings}

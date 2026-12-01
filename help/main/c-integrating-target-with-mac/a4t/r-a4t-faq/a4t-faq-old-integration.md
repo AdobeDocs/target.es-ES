@@ -1,7 +1,7 @@
 ---
 keywords: faq;preguntas más frecuentes;analytics para target;a4T;SiteCatalyst;campaña>fórmula;test&target;integración
 description: Encuentre respuestas a preguntas que se plantean a menudo sobre la integración heredada de SiteCatalyst con Test&Target y el uso de Analytics para [!DNL Target] (A4T).
-title: ¿Dónde puedo encontrar preguntas frecuentes sobre la integración de SiteCatalyst con Test&Target?
+title: 'Integración heredada de SiteCatalyst con Test&Target: preguntas más frecuentes sobre A4T'
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -20,22 +20,26 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 39%
+source-wordcount: '155'
+ht-degree: 12%
 ---
-# Integración heredada de SiteCatalyst con Test&amp;Target: preguntas más frecuentes sobre A4T
+# Integración heredada de SiteCatalyst con Test&amp;Target: preguntas más frecuentes sobre A4T {#a4t-faq-old-integration}
 
-En este tema encontrará respuestas a preguntas que se plantean a menudo sobre la integración heredada de SiteCatalyst con Test&amp;Target y el uso de [!DNL Adobe Analytics] como fuente de informes para [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
 
-## ¿Por qué veo en Analytics un informe Actividades y otro Campaña>Fórmula? {#section_ECF18A7E759A4E7F93553DB187A677E9}
+**En esta página:** Descubra por qué pueden aparecer en [!DNL Analytics] tanto un informe de actividades como un informe de campañas>recetas, y cómo desactivar el informe heredado.
 
-+++Respuesta
-La integración de SiteCatalyst con Test&amp;Target (la integración anterior) y Analytics for Target (A4T) son diferentes.
+>[!ENDSHADEBOX]
 
-El informe Actividades se emplea para la nueva integración con A4T.
+La integración de SiteCatalyst con Test&amp;Target (la integración antigua) y [!DNL Analytics for Target] (A4T) son integraciones diferentes. Cada uno tiene su propio informe en [!DNL Adobe Analytics].
 
-El informe Campaign>Fórmulas es para la integración heredada de SiteCatalyst con Test&amp;Target. Póngase en contacto con ClientCare si desea desactivar este informe. Es una acción que pueden implementar de inmediato. El informe está oculto, pero los datos subyacentes siguen estando disponibles si es necesario volver a habilitarlo.
+| Informe | Integración |
+|---|---|
+| Actividades | La integración más reciente de A4T. |
+| Campaign>Fórmulas | La integración heredada de SiteCatalyst con Test&amp;Target. |
 
-+++
+## Desactive el informe Campaign>Fórmulas
+
+Póngase en contacto con Atención al cliente para desactivar el informe Campaña > Fórmulas. Atención al cliente puede desactivar el informe inmediatamente. El informe está oculto, pero los datos subyacentes siguen estando disponibles si es necesario volver a habilitar el informe.

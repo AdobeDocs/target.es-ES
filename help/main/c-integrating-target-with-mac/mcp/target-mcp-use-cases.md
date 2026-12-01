@@ -1,7 +1,7 @@
 ---
 solution: Target
 product: target
-title: 'Servidor MCP de Adobe Target: Casos de uso y tutoriales'
+title: Casos de uso y tutoriales del servidor MCP de Adobe Target
 description: Explore casos de uso comunes y tutoriales de mensajes paso a paso para el servidor MCP de Adobe Target.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
@@ -23,18 +23,24 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 0%
+source-wordcount: '925'
+ht-degree: 1%
 ---
-# Servidor MCP [!DNL Adobe Target]: casos de uso y tutoriales {#target-mcp-use-cases}
+# Casos de uso y tutoriales del servidor MCP [!DNL Adobe Target] {#target-mcp-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Descubra qué tareas realiza el servidor MCP de [!DNL Adobe Target] a partir de mensajes en lenguaje natural, con mensajes de ejemplo y las herramientas que utiliza el asistente de IA.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >El servidor MCP [!DNL Adobe Target] está disponible para todos los clientes en **Public Beta**. Actualmente es compatible con **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** y **ChatGPT**.
 
-Esta página muestra lo que puede lograr con el servidor MCP [!DNL Adobe Target] mediante peticiones de datos en lenguaje natural, desde búsquedas rápidas hasta tareas de análisis e informes de varios pasos.
+El servidor MCP [!DNL Adobe Target] administra tareas expresadas como peticiones de datos en lenguaje natural, desde búsquedas rápidas hasta análisis e informes de varios pasos.
 
 >[!IMPORTANT]
 >
@@ -46,7 +52,7 @@ Esta página muestra lo que puede lograr con el servidor MCP [!DNL Adobe Target]
 
 ## Casos de uso {#mcp-use-cases}
 
-Los siguientes ejemplos muestran cómo interactuar con el servidor MCP [!DNL Adobe Target] mediante lenguaje natural:
+En el siguiente ejemplo se muestran las tareas principales del servidor MCP [!DNL Adobe Target]:
 
 | Objetivo | Mensaje de ejemplo |
 |---|---|
@@ -57,37 +63,38 @@ Los siguientes ejemplos muestran cómo interactuar con el servidor MCP [!DNL Ado
 | **Información de la actividad** | &quot;Obtenga información para mi prueba de &#39;Banner de venta de verano&#39;. ¿Qué aspecto tiene el rendimiento y si hay alguna anomalía?&quot; |
 | **Gestión de público** | &quot;Enumere todas las audiencias segmentadas por usuarios móviles y muéstreme con qué actividades están asociadas&quot;. |
 | **Control de calidad y vista previa** | &quot;Generar URL de vista previa de control de calidad para los 12345 de actividad para poder revisar todas las variantes antes antes de activarlas&quot;. |
-<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 | **Auditoría de implementación** | &quot;¿Qué versión de at.js está configurada y qué tokens de respuesta están activos actualmente?&quot; |
-| **Auditoría de cambios** | &quot;Mostrar todos los cambios realizados en los 98765 de actividad en los últimos 30 días y quién los ha realizado&quot;. |
+| **Auditoría de cambios** | &quot;Mostrarme todos los cambios realizados en los 98765 de actividad en los últimos 30 días y quién los ha realizado&quot;. |
 | **Crear una prueba A/B** | &quot;Cree una prueba A/B llamada &#39;Prueba de imagen a pantalla completa de página principal&#39; con dos experiencias: &#39;Control&#39; y &#39;Variante&#39; dirigidos al mbox homepage-hero&quot;. |
 | **Crear una oferta** | &quot;Cree una oferta de HTML llamada &#39;Banner de venta de verano&#39; con un banner promocional de &#39;20% de descuento en todos los artículos de verano&#39;&quot;. |
 | **Crear una audiencia** | &quot;Cree una audiencia denominada &#39;Visitantes móviles de California&#39; dirigida a usuarios móviles en CJA&quot;. |
 | **Crear una actividad XT** | &quot;Cree una actividad de segmentación de experiencias llamada &#39;Geo Personalization&#39; que muestre diferentes banners a los visitantes de diferentes regiones.&quot; |
-| **Programar una actividad** | &quot;Actualice la programación de la actividad 12345 para que comience el 1 de junio y finalice el 30 de junio&quot;. |
+| **Programar una actividad** | &quot;Actualice la programación del 12345 de actividades para que comiencen el 1 de junio y terminen el 30 de junio&quot;. |
 | **Activar o pausar** | &quot;Activar 12345 de actividad&quot; o &quot;Pausar la prueba Hero de la página principal&quot;. |
 | **Actualizar división de tráfico** | &quot;Cambie la división de tráfico para la actividad 12345 a 70 % Control y 30 % Variante A&quot;. |
-| **Agregar una variante** | &quot;Añada una nueva variante denominada &#39;Tema de vacaciones&#39; a la actividad A/B 12345 utilizar 67890 de oferta.&quot; |
+| **Agregar una variante** | &quot;Agregue una nueva variante denominada &#39;Tema de vacaciones&#39; a las 12345 de actividad A/B mediante el 67890 de ofertas.&quot; |
+
+<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 
 ## Tutoriales de casos de uso {#mcp-use-case-walkthroughs}
 
-Los siguientes tutoriales muestran cómo completar tareas comunes utilizando las peticiones de datos en lenguaje natural con el servidor MCP [!DNL Adobe Target].
+En cada tutorial se le pide una tarea común y la herramienta que utiliza el asistente de IA para completarla.
 
-+++Creación de una prueba A/B
++++Crear una prueba A/B
 
 **Mensaje:**
 &quot;Cree una prueba A/B llamada &#39;Prueba de imagen a pantalla completa de página principal&#39; con dos experiencias: &#39;Control&#39; que muestre la imagen a pantalla completa actual y &#39;Variante&#39; que muestre una nueva imagen a pantalla completa con tema de verano. Oriente el mbox de la página principal&quot;.
 
-El asistente de IA utiliza la herramienta `create_ab_activity` para crear la actividad con la configuración descrita. La herramienta devuelve el nuevo ID de actividad y una confirmación de las experiencias creadas.
+El asistente de IA utiliza la herramienta `create_ab_activity` para crear la actividad con la configuración descrita. La herramienta devuelve el ID de la nueva actividad y una confirmación de las experiencias creadas.
 
 +++
 
-+++Comprobación del rendimiento de la actividad
++++Comprobar el rendimiento de una actividad
 
 **Mensaje:**
 &quot;Mostrarme las métricas de rendimiento de mi actividad &#39;Optimización de flujo de cierre de compra&#39; durante los últimos 30 días&quot;.
 
-El asistente de IA usa `get_ab_performance_report` o `get_xt_performance_report` (según el tipo de actividad) para recuperar las tasas de conversión, los recuentos de visitantes y otras métricas de la ventana de tiempo especificada.
+El asistente de IA usa `get_ab_performance_report` o `get_xt_performance_report`, según el tipo de actividad, para recuperar las tasas de conversión, los recuentos de visitantes y otras métricas de la ventana de tiempo especificada.
 
 +++
 
@@ -96,38 +103,38 @@ El asistente de IA usa `get_ab_performance_report` o `get_xt_performance_report`
 **Mensaje:**
 &quot;Cree una oferta de HTML llamada &#39;Banner de venta de verano&#39; con un banner promocional que diga &#39;20% de descuento en todos los artículos de verano&#39;&quot;.
 
-El asistente de IA utiliza la herramienta `create_target_offer` para crear la oferta con el contenido de HTML especificado y devuelve una confirmación con el nuevo ID de oferta.
+El asistente de IA utiliza la herramienta `create_target_offer` para crear la oferta con el contenido de HTML especificado y devuelve una confirmación con el ID de la nueva oferta.
 
 +++
 
-+++Creación de una audiencia
++++Crear una audiencia
 
 **Mensaje:**
 &quot;Cree una audiencia denominada &#39;Visitantes móviles de California&#39; que esté dirigida a usuarios de dispositivos móviles ubicados en California&quot;.
 
-El asistente de IA utiliza la herramienta `create_target_audience` con las reglas de segmentación adecuadas derivadas de la descripción.
+El asistente de IA utiliza la herramienta `create_target_audience` con reglas de segmentación derivadas de la descripción.
 
 +++
 
-+++Generación de vínculos de vista previa de control de calidad
++++Generar vínculos de vista previa de control de calidad
 
 **Mensaje:**
 &quot;Genere URL de vista previa para los 12345 de la actividad para poder probar cada experiencia&quot;.
 
-El asistente de IA utiliza la herramienta `preview_activity` para generar direcciones URL en las que se puede hacer clic y que omiten la segmentación de audiencia, lo que le permite ver cada experiencia directamente en el explorador.
+El asistente de IA utiliza la herramienta `preview_activity` para generar direcciones URL en las que se puede hacer clic y que omiten la segmentación de audiencia, de modo que cada experiencia se pueda ver directamente en el explorador.
 
 +++
 
-+++Creación de una actividad de segmentación de experiencias
++++Crear una actividad de segmentación de experiencias
 
 **Mensaje:**
 &quot;Cree una actividad de segmentación de experiencias llamada &#39;Geo Personalization&#39; que muestre diferentes banners a los visitantes de diferentes regiones.&quot;
 
-El asistente de IA usa `create_xt_activity` para generar la actividad con asignación de experiencias basada en audiencias según las regiones que describa.
+El asistente de IA usa `create_xt_activity` para generar la actividad, con una asignación de experiencia basada en audiencias que sigue las regiones descritas.
 
 +++
 
-+++Programación de una actividad
++++Programar una actividad
 
 **Mensaje:**
 &quot;Actualice la programación de la actividad 12345 para que comience el 1 de mayo y finalice el 31 de mayo&quot;.

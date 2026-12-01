@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 24%
@@ -98,6 +98,6 @@ Además de la información general sobre informes de este tema y sus apartados, 
 
 Puede bloquear a visitantes de direcciones IP específicas para que no se cuenten en los informes. Esta opción resulta útil, por ejemplo, para bloquear los datos de informes de los visitantes internos.
 
-[Póngase en contacto con Atención al cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para configurar filtros IP. Este filtrado no se aplica cuando se usa [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T) como fuente de informes.
+[Póngase en contacto con Atención al cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para configurar filtros IP. Este filtrado no se aplica cuando se usa [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) (A4T) como fuente de informes.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

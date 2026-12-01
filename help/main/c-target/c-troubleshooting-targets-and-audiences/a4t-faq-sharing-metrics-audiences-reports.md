@@ -1,7 +1,7 @@
 ---
 keywords: Preguntas Más Frecuentes, Preguntas Más Frecuentes, Analytics Para Target, Segmentos, A4T, Compartir Informes
-description: Encuentre preguntas más frecuentes sobre cómo compartir métricas, audiencias e informes al usar Analytics para [!DNL Target] (A4T). A4T le permite utilizar los informes de Analytics para las actividades de Adobe [!DNL Target].
-title: ¿Dónde puede encontrar preguntas frecuentes sobre uso compartido de métricas, audiencias e informes en A4T?
+description: Encuentre preguntas más frecuentes sobre cómo compartir métricas, audiencias e informes al usar Analytics para [!DNL Target] (A4T). A4T habilita los informes de Analytics para [!DNL Target] actividades.
+title: 'Uso compartido de métricas, audiencias e informes: preguntas más frecuentes sobre A4T'
 feature: Analytics for Target (A4T)
 role: User, Admin
 level: Intermediate
@@ -24,29 +24,33 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 65%
+source-wordcount: '249'
+ht-degree: 8%
 ---
-# Uso compartido de métricas, públicos e informes: preguntas más frecuentes sobre A4T
+# Uso compartido de métricas, audiencias e informes: preguntas más frecuentes sobre A4T {#a4t-faq-sharing-metrics-audiences-reports}
 
-En este tema encontrará respuestas a preguntas que se plantean a menudo sobre cómo compartir métricas, públicos e informes al usar Analytics como fuente de informes para Target (A4T).
+>[!BEGINSHADEBOX]
 
-## ¿Cómo puedo seleccionar el contenido de un informe para mis usuarios? {#section_24176388591A488C86F972213CD6A123}
+**En esta página:** Conozca las respuestas a las preguntas más frecuentes acerca del uso compartido de métricas, audiencias e informes cuando [!DNL Analytics] se usa como fuente de informes para [!DNL Target] (A4T).
 
-+++Respuesta
-A menudo, es buena idea crear una vista de una prueba para diferentes grupos de usuarios para que les resulte más fácil consultar los resultados de la prueba. En Analytics, se puede crear un marcador que guarde la vista actual de un informe, incluyendo las métricas, los intervalos de fechas, los segmentos, etc.
+>[!ENDSHADEBOX]
+
+Esta página responde a las preguntas más frecuentes sobre el uso compartido de métricas, audiencias e informes cuando [!DNL Adobe Analytics] se usa como fuente de informes para [!DNL Adobe Target] (A4T).
+
++++ Depuración de informes para diferentes grupos de usuarios
+
+A menudo, se crea una vista de una prueba para diferentes grupos de usuarios para que les resulte más fácil consultar los resultados de la prueba. En [!DNL Analytics], se puede crear un marcador para guardar la vista actual de un informe, incluidas las métricas, los intervalos de fechas, los segmentos y otros datos.
 
 Para obtener más información, consulte [Administrador de marcadores](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=es).
 
 +++
 
-## ¿Cómo me puedo asegurar de que las métricas y los segmentos se compartan con mi equipo de optimización? {#section_38BCA134A2F64C21B670CBD4491B7099}
++++ Uso compartido de métricas y segmentos con el equipo de optimización
 
-+++Respuesta
-Si usa segmentos y métricas especiales con una prueba, quizá le convenga crear un grupo de usuarios para el equipo de optimización. Comparta esos segmentos y métricas con el grupo en lugar de con miembros concretos, así se asegura de que todos tengan acceso a los segmentos y a las métricas. Solo los administradores pueden compartir contenido con los grupos.
+Cuando se utilicen métricas y segmentos especiales con una prueba, considere la posibilidad de crear un grupo de usuarios para el equipo de optimización. Comparta esas métricas y segmentos con el grupo en lugar de con los miembros individuales, para asegurarse de que todos los miembros tengan acceso a los segmentos y las métricas. Solo los administradores pueden compartir contenido con los grupos.
 
-Ver [Compartir segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=es) y [Compartir métricas calculadas](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=es).
+Para obtener más información, vea [Compartir segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=es) y [Compartir métricas calculadas](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=es).
 
 +++
