@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 2a60094d269e48a76b0e19613e743038d9316d87
 workflow-type: tm+mt
-source-wordcount: '799'
+source-wordcount: '807'
 ht-degree: 2%
 ---
 
@@ -27,7 +27,7 @@ Las habilidades de los compañeros ayudan a los profesionales de Adobe Target a 
 [!DNL Adobe Target] herramientas MCP y Coworker están documentadas por separado y proporcionan diferentes capacidades:
 
 * [Target MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) documenta las herramientas individuales expuestas por el servidor MCP directo, incluidos los tipos de actividades, parámetros, permisos y ámbito de lectura y escritura admitidos.
-* [Coworker](https://experienceleague.adobe.com/es/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) proporciona una capa de orquestación en lenguaje natural independiente que puede combinar capacidades y aplicar flujos de trabajo adicionales.
+* [Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) proporciona una capa de orquestación en lenguaje natural independiente que puede combinar capacidades y aplicar flujos de trabajo adicionales.
 
 La siguiente tabla es una comparación de alto nivel de las capacidades relacionadas.
 
@@ -47,7 +47,7 @@ La siguiente tabla es una comparación de alto nivel de las capacidades relacion
 
 Las siguientes habilidades están disponibles en el complemento **Target**:
 
-* **Examen de destino**
+* **Examinar entidades de destino**
 
   Proporciona detección, inspección y recuento de solo lectura de entidades de Target, incluidas actividades, audiencias, ofertas y configuración relacionada.
 
@@ -75,7 +75,7 @@ Las siguientes habilidades están disponibles en el complemento **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Diseño de destino**
+* **Administrar entidades de destino**
 
   Crea y configura actividades y ofertas, genera direcciones URL de control de calidad y crea u optimiza el contenido de las ofertas.
 
@@ -89,7 +89,7 @@ Las siguientes habilidades están disponibles en el complemento **Target**:
 
 >[!ENDSHADEBOX]
 
-* **VEC de Target**
+* **Compositor de experiencias visuales de Target**
 
   Crea y edita actividades del Compositor de experiencias visuales y sus audiencias de envío de páginas.
 
@@ -103,7 +103,7 @@ Las siguientes habilidades están disponibles en el complemento **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Configuración de destino**
+* **Configurar actividad de Target**
 
   Las guías completan la creación de actividades A/B, de segmentación de experiencias o del Compositor de experiencias visuales, incluidos los requisitos previos, la programación, el control de calidad y la activación.
 
@@ -131,7 +131,7 @@ Las siguientes habilidades están disponibles en el complemento **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Estratega de Target**
+* **Estrategia de Target**
 
   Analiza los datos históricos de Target para detectar patrones ganadores y recomienda pruebas futuras.
 
@@ -145,7 +145,7 @@ Las siguientes habilidades están disponibles en el complemento **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Calculadora de prueba de destino**
+* **Calcular tamaño de prueba de destino**
 
   Planea el tamaño de muestra A/B/n, la duración y el alza detectable para las métricas de conversión e ingresos, con corrección de Bonferroni para comparaciones múltiples.
 
@@ -173,7 +173,7 @@ Las siguientes habilidades están disponibles en el complemento **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Compositor de audiencias de destino**
+* **Componer audiencia de destino**
 
   Crea o edita audiencias nativas de Target a partir de descripciones en lenguaje natural o reglas explícitas.
 
@@ -187,7 +187,7 @@ Las siguientes habilidades están disponibles en el complemento **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Recomendaciones de Target**
+* **Administrar recomendaciones de Target**
 
   Administra y trabaja con actividades y configuraciones de Recommendations de Target.
 
@@ -201,7 +201,7 @@ Las siguientes habilidades están disponibles en el complemento **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Diagnóstico de recomendaciones de Target**
+* **Diagnosticar recomendaciones de Target**
 
   Diagnostica problemas de entrega, configuración, catálogo y fuente de Recommendations.
 
