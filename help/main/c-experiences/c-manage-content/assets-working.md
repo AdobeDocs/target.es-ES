@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '756'
-ht-degree: 3%
+source-wordcount: '1028'
+ht-degree: 2%
 ---
 
 # Trabajar con contenido en la biblioteca {#work-with-offers}
@@ -59,6 +59,23 @@ En la página **[!UICONTROL Ofertas de código]**, las acciones de una oferta o 
 * **[!UICONTROL Eliminar]**: Haga clic en el icono **[!UICONTROL Más acciones]** > **[!UICONTROL Eliminar]** para eliminar la oferta o la carpeta. Ver [Consideraciones al eliminar elementos](#delete).
 * **[!UICONTROL Mover]**: Haga clic en el icono de **[!UICONTROL Más acciones]** > **[!UICONTROL Mover]**, navegue hasta el destino de la oferta o carpeta y, a continuación, haga clic en **[!UICONTROL Mover]**. Por ejemplo, al mover una o más carpetas a otra carpeta, se crean subcarpetas.
 
+## Use Colaborador de la biblioteca de ofertas de código {#coworker}
+
+Si tiene acceso a [!DNL Coworker] con su organización, la página **[!UICONTROL Ofertas de código]** proporciona un menú **[!UICONTROL Preguntar al compañero]** junto a cada oferta. El menú no está disponible en el selector de ofertas de una actividad, en la página **[!UICONTROL Ofertas de imágenes]** o para las ofertas [!DNL Visual] y [!DNL Offer Decisions].
+
+![Menú de compañeros para la lista de ofertas](assets/offers_coworker.png){zoomable="yes"}
+
+Elija uno de los siguientes elementos para abrir [!DNL Coworker] con una pregunta sobre esa oferta:
+
+* **[!UICONTROL Compruebe si hay errores en esta oferta]**: Pida a [!DNL Coworker] que explique qué muestra la oferta a los visitantes y que compruebe si hay HTML dañado o JSON no válido, vínculos que faltan y tokens de personalización que no se resuelven. Este elemento está disponible para ofertas HTML y JSON, incluidas las ofertas AEM.
+* **[!UICONTROL Escribir variantes de prueba A/B]**: Pida a [!DNL Coworker] que escriba tres variantes de la oferta para una prueba A/B, cada una con una hipótesis. Este elemento está disponible para ofertas HTML y JSON, excepto para ofertas AEM.
+* **[!UICONTROL Personalizar para mis audiencias]**: Pida a [!DNL Coworker] que sugiera las tres audiencias que se ajusten mejor a la oferta y que escriba una versión de la oferta para cada una. Este elemento está disponible para ofertas HTML y JSON, excepto para ofertas AEM.
+* **[!UICONTROL Copiar a otro espacio de trabajo]**: Pida a [!DNL Coworker] que copie la oferta en otro espacio de trabajo donde pueda editar. Este elemento solo está disponible si puede editar la oferta y otro espacio de trabajo, y no para ofertas de AEM.
+* **[!UICONTROL Comprobar dónde se utiliza esta oferta]**: Pida a [!DNL Coworker] que enumere las actividades y experiencias que utilizan la oferta y que marque las actividades activas que afectaría un cambio en la oferta.
+* **[!UICONTROL Preguntar a su compañero sobre esta oferta]**: Abra [!DNL Coworker] con la oferta como contexto y haga su propia pregunta.
+
+Para obtener más información sobre las aptitudes disponibles, consulte [Aptitudes de colaborador para Adobe Target](/help/main/c-intro/coworker-skills.md).
+
 ## [!UICONTROL Ofertas de imágenes] opciones {#image-offers-options}
 
 En la página **[!UICONTROL Ofertas de imágenes]**, se selecciona una oferta o una carpeta haciendo clic en su miniatura en la parte izquierda de la columna **[!UICONTROL Título]**. A continuación, se selecciona la acción para ese elemento.
@@ -67,7 +84,7 @@ En la página **[!UICONTROL Ofertas de imágenes]**, se selecciona una oferta o 
 
   * **[!UICONTROL Descargar]**: descarga la carpeta y su contenido.
   * **[!UICONTROL Copiar]**: copia la carpeta y su contenido.
-  * **[!UICONTROL Mover]**: haga clic en el icono **[!UICONTROL Mover]**, conserve el nombre de la carpeta o renómbrela, haga clic en **[!UICONTROL Seleccionar destino]** para seleccionar el destino de la carpeta y, a continuación, haga clic en **[!UICONTROL Mover]**.
+  * **[!UICONTROL Mover]**: haga clic en el icono **[!UICONTROL Mover]**, conserve el nombre de la carpeta o renómbrela, haga clic en **[!UICONTROL Destino de Select]** para seleccionar el destino de la carpeta y, a continuación, haga clic en **[!UICONTROL Mover]**.
   * **[!UICONTROL Eliminar]**: elimina la carpeta. Ver [Consideraciones al eliminar elementos](#delete).
 
 * **Ofertas**: las siguientes acciones se aplican a una o más ofertas de imagen seleccionadas:
