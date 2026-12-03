@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # [!DNL Target] Notas de la versión (actuales)
 
 Explore las últimas funciones, mejoras y correcciones de [!DNL Adobe Target]. Estas notas de la versión también tratan sobre las actualizaciones de las API de [!DNL Target], los SDK, [!DNL Adobe Experience Platform Web SDK], at.js y otros componentes de la plataforma, cuando corresponda.
 
 Los números de problema, como TGT-12345, son para uso interno de [!DNL Adobe].
+
+## [!DNL Target Standard/Premium] 26.12.1 (10 de diciembre de 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Menú Compañero añadido a las bibliotecas Audiencias y Ofertas</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>Si su organización tiene acceso a [!DNL Coworker], cada audiencia de la biblioteca <strong>Audiencias</strong> y cada oferta de código de la biblioteca <strong>Ofertas</strong> tiene ahora un menú <strong>Preguntar al compañero</strong>. Elija una pregunta para abrir [!DNL Coworker] con un mensaje sobre la audiencia u oferta seleccionada, o elija el último elemento para iniciar una conversación con la audiencia u oferta como contexto.</p>
+<ul>
+<li>Para las audiencias creadas en [!DNL Target], el menú le ayuda a explicar las reglas de una audiencia, crear una copia mejorada, buscar audiencias duplicadas o superpuestas y comprobar dónde se utiliza una audiencia. Para obtener más información, consulte <a href="../c-target/c-audiences/audiences.md#coworker">Usar compañero de trabajo de la lista Audiencias</a>.</li>
+<li>En el caso de las ofertas de código, el menú le ayuda a comprobar la existencia de errores en una oferta, escribir variantes de prueba A/B, personalizar una oferta para sus audiencias, copiar una oferta en otro espacio de trabajo y comprobar dónde se utiliza una oferta. Para obtener más información, consulte <a href="../c-experiences/c-manage-content/assets-working.md#coworker">Usar compañero de trabajo de la biblioteca de ofertas de código</a>.</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>Referencia de problema: TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1 (12 de noviembre de 2026)
 

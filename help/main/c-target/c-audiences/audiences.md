@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 27%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # Introducción a la creación de audiencias
 
@@ -33,7 +33,7 @@ Las audiencias de [!DNL Adobe Target] determinan quién ve el contenido y las ex
 
 Las audiencias se utilizan siempre que está disponible la determinación de objetivos. Al segmentar una actividad, tiene las siguientes opciones:
 
-* Seleccione una audiencia reutilizable de la lista [!UICONTROL Audiencias]
+* Select proporciona una audiencia reutilizable de la lista [!UICONTROL Audiencias]
 * [Cree una audiencia específica de actividad](/help/main/c-target/creating-activity-only-audience.md) y asígnele un objetivo
 * [Combinar varias audiencias](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) para crear una audiencia ad hoc
 
@@ -84,7 +84,24 @@ Opción ![Filtros en la lista [!UICONTROL Audiencias]](assets/filters.png)
 
 Use el cuadro [!UICONTROL Buscar audiencias] para buscar en la lista [!UICONTROL Audiencias]. Puede buscar cualquier parte del nombre de una audiencia, o bien encerrar entre comillas una cadena específica.
 
-Puede ordenar la lista [!UICONTROL Audiencias] por nombre o por la fecha de la última modificación. Para ordenar por nombre o fecha, haga clic en el encabezado de columna y, a continuación, seleccione si quiere mostrar los públicos en orden ascendente o descendente.
+Puede ordenar la lista [!UICONTROL Audiencias] por nombre o por la fecha de la última modificación. Para ordenar por nombre o fecha, haga clic en el encabezado de columna y, a continuación, seleccione si quiere mostrar las audiencias en orden ascendente o descendente.
+
+## Usar Compañero de trabajo de la lista Audiencias {#coworker}
+
+Si tiene acceso a [!DNL Coworker] con su organización, la lista [!UICONTROL Audiencias] proporciona un menú **[!UICONTROL Preguntar al compañero]** junto a cada audiencia creada en [!DNL Target]. El menú no está disponible para audiencias importadas, audiencias solo de actividad o el selector de audiencias de una actividad.
+
+![Menú de compañeros para la lista de audiencias](assets/audience_coworker.png){zoomable="yes"}
+
+Elija uno de los siguientes elementos para abrir [!DNL Coworker] con una pregunta acerca de esa audiencia:
+
+* **[!UICONTROL Explicar las reglas de esta audiencia]**: Pida a [!DNL Coworker] que explique las reglas de la audiencia en lenguaje sencillo.
+* **[!UICONTROL Crear una copia mejorada]**: Pida a [!DNL Coworker] que cree una audiencia nueva basada en la seleccionada, con mejoras sugeridas. Este elemento solo está disponible si puede editar y duplicar audiencias.
+* **[!UICONTROL Buscar audiencias duplicadas o superpuestas]**: Pida a [!DNL Coworker] que compare las reglas de la audiencia con las demás audiencias de la biblioteca y que recomiende si desea combinarlas, conservarlas o eliminarlas.
+* **[!UICONTROL Comprobar dónde se usa esta audiencia]**: Pida a [!DNL Coworker] que enumere las actividades que usan la audiencia y que marque las actividades activas que afectaría un cambio en la audiencia.
+* **[!UICONTROL Pregunta a tu compañero sobre esta audiencia]**: abre [!DNL Coworker] con la audiencia como contexto y haz tu propia pregunta.
+
+
+Para obtener más información sobre las aptitudes disponibles, consulte [Aptitudes de colaborador para Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ## Ver definiciones de audiencia {#section_11B9C4A777E14D36BA1E925021945780}
 
