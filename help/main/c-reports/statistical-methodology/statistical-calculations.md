@@ -140,7 +140,7 @@ El cálculo tiene cuatro pasos:
 
    <p style="text-align:center;"><img width="150px" src="img/standard_error_diff.png"></p>
 
-   Aquí, *<sup>2</sup><sub>v</sub>* y *<sup>2</sup><sub>v<sub>0</sub></sub>* son las variaciones de las dos experiencias ** y *12}0</sub>* respectivamente, y *N<sub>v</sub>* y *N<sub>v<sub>0</sub></sub>* son los tamaños de muestra de ** y *<sub>0</sub>* respectivamente.<sub>
+   Aquí, *<sup>2</sup><sub>v</sub>* y *<sup>2</sup><sub>v<sub>0</sub></sub>* son las variaciones de las dos experiencias **&#x200B; y *12&rbrace;0</sub>* respectivamente, y *N<sub>v</sub>* y *N<sub>v<sub>0</sub></sub>* son los tamaños de muestra de &#x200B;** y *<sub>0</sub>* respectivamente.<sub>
 
 1. Calcule los grados de libertad. Para la prueba T de Welch, los grados de libertad se calculan de la siguiente manera:
 

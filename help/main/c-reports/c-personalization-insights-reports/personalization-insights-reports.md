@@ -46,7 +46,7 @@ ht-degree: 19%
 
 >[!ENDSHADEBOX]
 
-Hay disponibles dos informes especializados para los usuarios de las actividades **[!UICONTROL Automated Personalization]** (AP) y **[!UICONTROL Segmentación automática]** (AT): el informe [**[!UICONTROL Segmentos automatizados ]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) y el informe [**[!UICONTROL Atributos importantes]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). Juntos, proporcionan más información sobre cómo los modelos de personalización de [!DNL Target] detrás de las actividades AP y AT personalizan el tráfico de visitantes. El [algoritmo de bosque aleatorio](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) es la base de estos modelos.
+Hay disponibles dos informes especializados para los usuarios de las actividades **[!UICONTROL Automated Personalization]** (AP) y **[!UICONTROL Segmentación automática]** (AT): el informe [**[!UICONTROL Segmentos automatizados &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) y el informe [**[!UICONTROL Atributos importantes]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). Juntos, proporcionan más información sobre cómo los modelos de personalización de [!DNL Target] detrás de las actividades AP y AT personalizan el tráfico de visitantes. El [algoritmo de bosque aleatorio](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) es la base de estos modelos.
 
 Hay disponibles dos informes de **[!UICONTROL Personalization Insights]**:
 

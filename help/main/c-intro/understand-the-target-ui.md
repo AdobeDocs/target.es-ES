@@ -118,7 +118,7 @@ Los paneles **[!UICONTROL Solicitudes]**, **[!UICONTROL Notificaciones]** y **[!
 
 Haga clic en el icono **[!UICONTROL Notificaciones]** ( ![icono Notificaciones](/help/main/assets/icons/Bell.svg) ) en el encabezado para abrir el panel, que contiene fichas para **[!UICONTROL Solicitudes]**, **[!UICONTROL Notificaciones]** y **[!UICONTROL Anuncios]**.
 
-![ Notificaciones ](assets/notifications.png)
+![&#x200B; Notificaciones &#x200B;](assets/notifications.png)
 
 ### [!UICONTROL Solicitudes]
 

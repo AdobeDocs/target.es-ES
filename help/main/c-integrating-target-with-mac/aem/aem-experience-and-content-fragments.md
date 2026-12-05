@@ -67,9 +67,9 @@ La disponibilidad de **[!UICONTROL Fragmentos de experiencias]** y **[!UICONTROL
 | [**[!UICONTROL Prueba A/B]**](/help/main/c-activities/t-test-ab/test-ab.md) | Sí |
 | [**[!UICONTROL Asignación automática]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Sí |
 | [**[!UICONTROL Segmentación automática]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Sí |
-| [**[!UICONTROL Automated Personalization ]**(AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Sí |
-| [**[!UICONTROL Segmentación de experiencias ]**(XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Sí |
-| [**[!UICONTROL Prueba multivariable ]**(MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | No |
+| [**[!UICONTROL Automated Personalization &#x200B;]**(AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Sí |
+| [**[!UICONTROL Segmentación de experiencias &#x200B;]**(XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Sí |
+| [**[!UICONTROL Prueba multivariable &#x200B;]**(MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | No |
 | [**[!UICONTROL Recommendations]**](/help/main/c-recommendations/recommendations.md) | No |
 
 ## Diferencia entre fragmentos de experiencias y fragmentos de contenido {#difference}

@@ -53,8 +53,8 @@ El informe está disponible en la ficha **[!UICONTROL Informes]** de la activida
    |--- |--- |
    | **[!UICONTROL Vista de tabla]** ( ![icono de Vista de tabla](/help/main/assets/icons/Table.svg) ) | El informe como una tabla. Ver [Vista de tabla](#table-view). |
    | **[!UICONTROL Visualización de gráfico]** ( ![Icono de Visualización de gráfico](/help/main/assets/icons/GraphTrend.svg) ) | El informe en forma de gráfico. Ver [Visualización de gráfico](#graph-view). |
-   | **[!UICONTROL Segmentos automatizados]** ( ![Informe de segmentos automatizados](/help/main/assets/icons/AutomatedSegment.svg) ) | El informe [**[!UICONTROL Segmentos automatizados ]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
-   | **[!UICONTROL Atributos importantes]** ( ![icono de Atributos importantes](/help/main/assets/icons/ViewList.svg) ) | El informe [**[!UICONTROL Atributos importantes ]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
+   | **[!UICONTROL Segmentos automatizados]** ( ![Informe de segmentos automatizados](/help/main/assets/icons/AutomatedSegment.svg) ) | El informe [**[!UICONTROL Segmentos automatizados &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
+   | **[!UICONTROL Atributos importantes]** ( ![icono de Atributos importantes](/help/main/assets/icons/ViewList.svg) ) | El informe [**[!UICONTROL Atributos importantes &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
 
 ## Visualización de tabla. {#table-view}
 

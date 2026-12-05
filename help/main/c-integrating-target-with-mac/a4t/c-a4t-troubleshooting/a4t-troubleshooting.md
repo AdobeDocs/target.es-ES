@@ -71,7 +71,7 @@ Se puede mostrar una fila de eventos **[!UICONTROL Sin especificar]** en un info
 
 Normalmente, esta fila se muestra cuando se elige en el informe una métrica común que no es específica de [!DNL Target] (por ejemplo, **[!UICONTROL Vistas de página]**, **[!UICONTROL Visitas]** o **[!UICONTROL Visitantes únicos]**). En este caso, la fila **[!UICONTROL Sin especificar]** incluye todas las vistas de página, visitas y visitantes únicos que no están asociados con las actividades de [!DNL Target].
 
-Esa fila no tiene información asociada con [!DNL Target] (por ejemplo, no tiene visitantes, visitas ni impresiones). Para obtener más información, vea [ &quot;No especificado&quot;, &quot;Ninguno&quot;, &quot;Otro&quot; y &quot;Desconocido&quot; en los informes](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=es).
+Esa fila no tiene información asociada con [!DNL Target] (por ejemplo, no tiene visitantes, visitas ni impresiones). Para obtener más información, vea [&#x200B; &quot;No especificado&quot;, &quot;Ninguno&quot;, &quot;Otro&quot; y &quot;Desconocido&quot; en los informes](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=es).
 
 Cuando se elige una métrica específica de [!DNL Target] en el informe, no se muestra la fila **[!UICONTROL Sin especificar]**. La única manera de evitar por completo la fila en el informe es establecer una llamada de [!DNL Target] en cada solicitud enviada desde esa página, lo cual no es común ni necesario.
 

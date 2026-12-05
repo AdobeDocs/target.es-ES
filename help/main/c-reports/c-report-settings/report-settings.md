@@ -139,7 +139,7 @@ Las opciones disponibles varían según el tipo de actividad seleccionado. Para 
 
    Tenga en cuenta las siguientes advertencias:
 
-   * Para las [**[!UICONTROL actividades de segmentación automática ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), no hay opción para seleccionar**[!UICONTROL  Visitantes ]**como metodología de conteo.**[!UICONTROL  Segmentación automática ]**es el único tipo de actividad que los visitantes no pueden trazar.
+   * Para las [**[!UICONTROL actividades de segmentación automática &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), no hay opción para seleccionar&#x200B;**[!UICONTROL &#x200B; Visitantes &#x200B;]**&#x200B;como metodología de conteo.**[!UICONTROL &#x200B; Segmentación automática &#x200B;]**&#x200B;es el único tipo de actividad que los visitantes no pueden trazar.
    * Para las actividades que usan [Analytics como fuente de informes (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), no se pueden representar los visitantes, las visitas ni las impresiones de manera acumulativa.
 
    +++
