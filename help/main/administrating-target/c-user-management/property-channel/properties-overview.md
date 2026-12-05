@@ -2,7 +2,7 @@
 keywords: añadir usuario;proyecto;grupo de usuarios;espacio de trabajo;propiedades;propiedad;administrar propiedad;at_property;funciones;permisos
 description: Obtenga información sobre cómo agregar usuarios a Adobe Target, crear espacios de trabajo, grupos de usuarios y propiedades, actualizar la implementación, y especificar funciones y permisos.
 title: Configuración de permisos de Enterprise
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -103,7 +103,7 @@ Las organizaciones pueden empezar a aprovechar la funcionalidad de permisos de E
 
    * **Nuevos espacios de trabajo (perfiles de producto):** Para empezar a aprovechar la nueva funcionalidad de permisos, cree nuevos espacios de trabajo en [!DNL Admin Console for Enterprise] y asigne las propiedades [!DNL Target] a los espacios de trabajo.
 
-1. Siga las instrucciones de [Crear y administrar configuraciones de producto](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html).
+1. Siga las instrucciones de [Crear y administrar configuraciones de producto](https://helpx.adobe.com/es/enterprise/help/manage-products-and-configurations.html).
 
 >[!NOTE]
 >
@@ -123,7 +123,7 @@ Se debe pasar el identificador de área de trabajo para aprovechar los permisos 
 Se pueden crear grupos de usuarios, como desarrolladores, analistas, especialistas en marketing, ejecutivos, etc., y luego se pueden asignar privilegios en varios productos y espacios de trabajo de Adobe. Asignar a un nuevo miembro del equipo todos los privilegios adecuados en diferentes productos de Adobe puede ser tan fácil como agregar al miembro del equipo a un grupo de usuarios específico.
 
 1. En Admin Console, haga clic en la ficha **[!UICONTROL Usuarios]** en la parte superior de la página > **[!UICONTROL Grupos de usuarios]** para crear grupos de usuarios nuevos o para editar los existentes.
-1. Siga las instrucciones de [Administrar usuarios y grupos de una configuración de producto](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html).
+1. Siga las instrucciones de [Administrar usuarios y grupos de una configuración de producto](https://helpx.adobe.com/es/enterprise/help/manage-products-and-configurations.html).
 
 ## Paso 4: Crear propiedades {#create-properties}
 
@@ -160,7 +160,7 @@ Para obtener el código de parámetro `at_property`:
 
 1. Actualice la implementación [!DNL Target] con el código de implementación obtenido en el paso anterior. Existen varias formas de actualizar la implementación de [!DNL Target]. Por ejemplo, puede usar los siguientes métodos para páginas web:
 
-   * **Mediante un &quot;Parámetro personalizado&quot; en etiquetas en [!DNL Adobe Experience Platform]:** Para obtener más información, consulte [Agregar parámetros de mbox](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params).
+   * **Mediante un &quot;Parámetro personalizado&quot; en etiquetas en [!DNL Adobe Experience Platform]:** Para obtener más información, consulte [Agregar parámetros de mbox](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=es#add-mbox-params).
    * **Mediante la función targetPageParamsAll():** Coloque el siguiente código en las etiquetas `<head>`, encima de la referencia at.js.
 
      ```javascript
@@ -173,7 +173,7 @@ Para obtener el código de parámetro `at_property`:
      </script>
      ```
 
-     Para obtener más información sobre cómo hacerlo con at.js, consulte [targetPageParamsAll](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparamsall.html?lang=en){target=_blank}.
+     Para obtener más información sobre cómo hacerlo con at.js, consulte [targetPageParamsAll](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparamsall.html?lang=es){target=_blank}.
 
 ## Paso 6: Especificar funciones y permisos {#specify-roles}
 

@@ -56,7 +56,7 @@ La preocultación de contenido está desactivada para la instancia hasta que est
 
 1. Si es necesario, actualice el **[!UICONTROL tiempo de espera de ocultamiento previo]** en segundos.
 1. Haga clic en **[!UICONTROL Guardar]** para aplicar la configuración de administración de parpadeo a la instancia.
-1. Haga clic en **[!UICONTROL Descargar]** y, a continuación, agregue el archivo a la página `<head>` para que se cargue antes de [!DNL at.js] o de [!DNL Web SDK]. Para obtener instrucciones de implementación completas, consulte [Contenido preocultado de SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk).
+1. Haga clic en **[!UICONTROL Descargar]** y, a continuación, agregue el archivo a la página `<head>` para que se cargue antes de [!DNL at.js] o de [!DNL Web SDK]. Para obtener instrucciones de implementación completas, consulte [Contenido preocultado de SDK](https://experienceleague.adobe.com/es/docs/target-dev/developer/client-side/prehide-sdk).
 
    ![](assets/content-pre-hiding-2.png)
 

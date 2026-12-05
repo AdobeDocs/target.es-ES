@@ -154,7 +154,7 @@ Las opciones disponibles varían según el tipo de actividad seleccionado. Para 
 
    Select el entorno (grupo de hosts) que se utilizará para el informe. Para obtener más información, consulte [Hosts](/help/main/administrating-target/hosts.md#hosts).
 
-   Si su organización usa [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP) para enviar datos de métricas a [!DNL Target], el entorno de la secuencia de datos de AEP debe coincidir con el entorno en la configuración del informe [!DNL Target].
+   Si su organización usa [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=es){target=_blank} (AEP) para enviar datos de métricas a [!DNL Target], el entorno de la secuencia de datos de AEP debe coincidir con el entorno en la configuración del informe [!DNL Target].
 
    +++
 

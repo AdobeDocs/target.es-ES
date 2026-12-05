@@ -105,7 +105,7 @@ De manera predeterminada, cualquier host que contenga una solicitud [!DNL Target
 
 >[!IMPORTANT]
 >
->**Prácticas recomendadas de seguridad:** Cuando se usa la funcionalidad ubox de [!DNL Target], esta lista de permitidos también controla la lista de dominios a los que pueden navegar los [redirectores](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank}. Agregue los dominios a los que desee redirigir cuando ubox forme parte de la implementación. Si no se especifica la lista de permitidos, [!DNL Adobe] no podrá comprobar las direcciones URL de redireccionamiento ni protegerse contra posibles redireccionamientos malintencionados.
+>**Prácticas recomendadas de seguridad:** Cuando se usa la funcionalidad ubox de [!DNL Target], esta lista de permitidos también controla la lista de dominios a los que pueden navegar los [redirectores](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=es){target=_blank}. Agregue los dominios a los que desee redirigir cuando ubox forme parte de la implementación. Si no se especifica la lista de permitidos, [!DNL Adobe] no podrá comprobar las direcciones URL de redireccionamiento ni protegerse contra posibles redireccionamientos malintencionados.
 >
 >La lista de permitidos tiene prioridad sobre los entornos. Borre todos los hosts antes de utilizar la función de lista de permitidos, de modo que solo los hosts permitidos por la lista de permitidos aparezcan en la lista de hosts. Los hosts se pueden mover al entorno deseado.
 

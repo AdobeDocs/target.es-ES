@@ -44,7 +44,7 @@ Cuando esté listo para configurar los valores predeterminados de la cuenta, con
 
 Un administrador del sistema de [!DNL Adobe Admin Console] debe agregar al administrador como usuario de [!DNL Target] invitándolo a unirse. El administrador del sistema también debe añadirlos a uno o más perfiles de producto específicos de funciones (grupos de usuarios). Ambas tareas se realizaron en [Adobe Admin Console](https://adminconsole.adobe.com).
 
-Para obtener instrucciones paso a paso, consulte [Obtenga información sobre cómo administrar usuarios y perfiles de producto](https://helpx.adobe.com/enterprise/using/users.html) en la documentación de Adobe Enterprise.
+Para obtener instrucciones paso a paso, consulte [Obtenga información sobre cómo administrar usuarios y perfiles de producto](https://helpx.adobe.com/es/enterprise/using/users.html) en la documentación de Adobe Enterprise.
 
 Una vez que el administrador del sistema completa estos pasos, se envía un correo electrónico de invitación.
 

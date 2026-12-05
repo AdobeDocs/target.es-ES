@@ -50,4 +50,4 @@ Las API [!DNL Adobe Target] se pueden agrupar según el tipo:
 * API de informes
 * API de Recommendations
 
-Para obtener más información, consulte [Información general de la API de Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}.
+Para obtener más información, consulte [Información general de la API de Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=es){target=_blank}.

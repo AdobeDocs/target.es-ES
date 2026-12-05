@@ -56,7 +56,7 @@ Al habilitar [!DNL Adobe Analytics] como origen de informes para [!DNL Adobe Tar
 
 >[!NOTE]
 >
->Esta página solo se aplica a las implementaciones de at.js. Para obtener información sobre la implementación de **[!UICONTROL Analytics for Target]** (A4T) con [!DNL Adobe Experience Platform Web SDK], consulte el registro de [Adobe Analytics for Target (A4T) en Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}.
+>Esta página solo se aplica a las implementaciones de at.js. Para obtener información sobre la implementación de **[!UICONTROL Analytics for Target]** (A4T) con [!DNL Adobe Experience Platform Web SDK], consulte el registro de [Adobe Analytics for Target (A4T) en Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=es){target=_blank}.
 
 ## Requisitos de implementación {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -123,7 +123,7 @@ El aumento de la latencia se inicia después de que se implemente el servicio de
 
 Para que A4T funcione correctamente, cada [!DNL Target] llamada que utilice una actividad de A4T para enviar contenido o registrar la métrica de objetivo debe tener una visita de [!DNL Analytics] correspondiente que comparta el ID suplementario.
 
-Las visitas que contienen datos de [!DNL Analytics] y [!DNL Target] llevan un ID de datos suplementario. Este identificador está visible en [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html) como parámetro `sdid`, por ejemplo `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. El ID se genera siempre que se cumplen los siguientes criterios:
+Las visitas que contienen datos de [!DNL Analytics] y [!DNL Target] llevan un ID de datos suplementario. Este identificador está visible en [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=es) como parámetro `sdid`, por ejemplo `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. El ID se genera siempre que se cumplen los siguientes criterios:
 
 * Se ha implementado el servicio de ID de visitante.
 

@@ -2,7 +2,7 @@
 keywords: Recommendations;algoritmos de Recommendations;actividad de Recommendations;Recommendations Classic
 description: Revise la información para comprender las diferencias entre las actividades heredadas de Recommendations Classic y las de Recommendations en [!DNL Target] Premium.
 title: ¿Cuál es la diferencia entre Recommendations Classic y Recommendations en [!DNL Target] Premium?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate

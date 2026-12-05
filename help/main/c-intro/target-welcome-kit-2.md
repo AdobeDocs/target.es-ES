@@ -108,7 +108,7 @@ Para obtener más información sobre cuándo y cómo utilizar cada capacidad, co
 
 ### Lado del cliente
 
-Con una implementación del lado del cliente, [!DNL Target] envía las experiencias asociadas con una actividad directamente al explorador del cliente. El explorador decide qué experiencia mostrar y lo hace. Las experiencias se pueden crear con un editor de WYSIWYG, **[!UICONTROL Compositor de experiencias visuales]** (VEC) o una interfaz no visual, **[!UICONTROL Compositor de experiencias basadas en formularios]**. [Más información](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}.
+Con una implementación del lado del cliente, [!DNL Target] envía las experiencias asociadas con una actividad directamente al explorador del cliente. El explorador decide qué experiencia mostrar y lo hace. Las experiencias se pueden crear con un editor de WYSIWYG, **[!UICONTROL Compositor de experiencias visuales]** (VEC) o una interfaz no visual, **[!UICONTROL Compositor de experiencias basadas en formularios]**. [Más información](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=es){target=_blank}.
 
 ### Lado del servidor
 
