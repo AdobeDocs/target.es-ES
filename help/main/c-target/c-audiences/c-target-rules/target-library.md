@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '206'
 ht-degree: 33%
@@ -27,7 +27,7 @@ ht-degree: 33%
 
 Use [!DNL Adobe Target] para segmentar usuarios según las reglas de segmentación prediseñadas.
 
-Las audiencias generadas previamente en la categoría [!UICONTROL Biblioteca de objetivos] son audiencias heredadas y existen en otras categorías. Para obtener más información y prácticas recomendadas, consulte [Preguntas más frecuentes sobre audiencias y objetivos](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D).
+Las audiencias generadas previamente en la categoría **[!UICONTROL Biblioteca de objetivos]** son audiencias heredadas y existen en otras categorías. Para obtener más información y prácticas recomendadas, consulte [Preguntas más frecuentes sobre audiencias y objetivos](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D).
 
 1. En la interfaz [!DNL Target], haga clic en **[!UICONTROL Audiencias]** > **[!UICONTROL Crear audiencia]**.
 1. Asigne un nombre a la audiencia y añada una descripción opcional.
@@ -37,9 +37,9 @@ Las audiencias generadas previamente en la categoría [!UICONTROL Biblioteca de 
 
 1. Haga clic en **[!UICONTROL Seleccionar]** y seleccione una regla de segmentación prediseñada.
 
-   Las reglas de segmentación prediseñadas incluyen [!UICONTROL Sistema operativo Windows], [!UICONTROL Dispositivo de tableta], [!UICONTROL Explorador Safari], [!UICONTROL Visitantes que repiten], [!UICONTROL Remitidos desde Google] y más.
+   Las reglas de segmentación prediseñadas incluyen **[!UICONTROL Sistema operativo Windows]**, **[!UICONTROL Dispositivo de tableta]**, **[!UICONTROL Explorador Safari]**, **[!UICONTROL Visitantes que repiten]**, **[!UICONTROL Remitidos desde Google]** y más.
 
-   La audiencia predefinida &quot;[!UICONTROL Dispositivo de tableta]&quot; ya cualifica cuando el agente de usuario contiene una de las siguientes cadenas (algunas de las cuales son números de modelos de dispositivos). No es necesario crear reglas de segmentación personalizadas para estos dispositivos.
+   La audiencia predefinida **[!UICONTROL Tablet]** ya cualifica cuando el agente de usuario contiene una de las siguientes cadenas (algunas de las cuales son números de modelos de dispositivos). No es necesario crear reglas de segmentación personalizadas para estos dispositivos.
 
    Kindle, Silk, iPad, Sony Tablet, TF101, GT-P1000, GT-P1000R, GT-P1000M, SGH-T849, SHW-M180S, GT-I9000T, BNTV250 y Tablet PC.
 
@@ -53,6 +53,6 @@ Este vídeo contiene información sobre el uso de las categorías de audiencias.
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-library.md}}

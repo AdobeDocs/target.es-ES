@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -50,7 +50,7 @@ El **[!UICONTROL control de calidad de la actividad]** le permite probar por com
 * **Segmentación de audiencia opcional:** Pruebe los criterios de segmentación o ignórelos para comprobar el aspecto de las experiencias sin tener que cumplir las condiciones de audiencia.
 * **Informes de control de calidad por separado:** Confirme que las métricas aumentan según lo esperado. Los datos del informe de control de calidad se mantienen separados de los informes de producción (para los informes que no son de A4T).
 * **Vista previa con otras actividades:** Vista previa de una experiencia de forma aislada o con otras actividades activas que cumplan los criterios de entrega (página/[!DNL Target] solicitud/audiencia).
-* **recorrido completo del usuario:** Acceda a su sitio una vez con el vínculo de control de calidad y, a continuación, explore todo el sitio en **[!UICONTROL control de calidad de la actividad]**. Permanece en el control de calidad de la actividad **hasta que finaliza la sesión o hasta que usa el bookmarklet [QA Target](/help/main/c-activities/c-activity-qa/activity-qa-bookmark.md) para forzar su salida.** Esta función es útil si tiene una actividad que abarca varias páginas web.
+* **recorrido completo del usuario:** Acceda a su sitio una vez con el vínculo de control de calidad y, a continuación, explore todo el sitio en **[!UICONTROL control de calidad de la actividad]**. Permanece en el control de calidad de la actividad **[!UICONTROL hasta que finaliza la sesión o hasta que usa el bookmarklet [QA Target](/help/main/c-activities/c-activity-qa/activity-qa-bookmark.md) para forzar su salida.]** Esta función es útil si tiene una actividad que abarca varias páginas web.
 
   >[!NOTE]
   >
@@ -156,7 +156,7 @@ Si ha especificado &quot;la dirección URL es&quot; al crear la actividad en [re
 
 +++ Exploradores que bloquean cookies de terceros (at.js 1.*x*)
 
-Si tiene at.js 1.*x*, el modo **[!UICONTROL Control de calidad de la actividad]** no persiste en todas las páginas si utiliza Safari u otro explorador que bloquee cookies de terceros. En estos casos, debe agregar los parámetros de vista previa a cada dirección URL a la que vaya. Lo mismo ocurre si ha implementado [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=es){target=_blank}.
+Si tiene at.js 1.*x*, el modo **[!UICONTROL Control de calidad de la actividad]** no persiste en todas las páginas si utiliza Safari u otro explorador que bloquee cookies de terceros. En estos casos, debe agregar los parámetros de vista previa a cada dirección URL a la que vaya. Lo mismo ocurre si ha implementado [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank}.
 
 +++
 
@@ -198,7 +198,7 @@ En la tabla siguiente se enumeran los parámetros que se pueden ver incluidos en
 | `at_preview_evaluate_as_true_audience_ids` | Cadena | Vacío | Lista de ID de segmento separados por guiones bajos (&quot;_&quot;) que siempre (en los niveles de segmentación e informes) deben evaluarse como &quot;true&quot; en el ámbito de la solicitud [!DNL Target]. |
 | `_AT_Debug` | Cadena | Ventana o consola | Registro de consola o nueva ventana. |
 | `adobe_mc_ref` |  |  | Pasa la URL de referencia de la página predeterminada a la nueva página. Cuando se utiliza con `AppMeasurement.js` versión 2.1 (o posterior), [!DNL Adobe Analytics] usa este valor de parámetro como URL de referencia en la nueva página. |
-| `adobe_mc_sdid` |  |  | Pasa [!DNL Supplemental Data Id] (SDID) y [!DNL Experience Cloud Org Id] de la página predeterminada a la nueva página. Al pasar estos identificadores, [!UICONTROL Analytics for Target] (A4T) puede &quot;unir&quot; la solicitud [!DNL Target] de la página predeterminada con la solicitud [!DNL Analytics] de la nueva página. |
+| `adobe_mc_sdid` |  |  | Pasa [!DNL Supplemental Data Id] (SDID) y [!DNL Experience Cloud Org Id] de la página predeterminada a la nueva página. Al pasar estos identificadores, **[!UICONTROL Analytics for Target]** (A4T) puede &quot;unir&quot; la solicitud [!DNL Target] de la página predeterminada con la solicitud [!DNL Analytics] de la nueva página. |
 
 +++
 
@@ -206,20 +206,20 @@ En la tabla siguiente se enumeran los parámetros que se pueden ver incluidos en
 
 [!DNL Target] admite las siguientes bibliotecas de JavaScript:
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=es)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=es)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
 * [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=es)
 
 En la tabla siguiente se enumeran los distintos tipos de actividades y se indica si se admite el modo **[!UICONTROL Control de calidad de la actividad]** para cada biblioteca:
 
 | Tipo de actividad | at.js 1.x | at.js 2.x | Platform Web SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL Prueba A/B] | Sí | Sí | Sí |
-| [!UICONTROL Asignación automática] | Sí | Sí | Sí |
-| [!UICONTROL Segmentación automática] | Sí | Sí | Sí |
-| [!UICONTROL Automated Personalization] (AP) | Sí | Sí | Sí |
-| [!UICONTROL Segmentación de experiencias] (XT) | Sí | Sí | Sí |
-| [!UICONTROL Prueba multivariada] (MVT) | Sí | Sí | Sí |
-| [!UICONTROL Recommendations] | Sí | Sí | Sí |
+| **[!UICONTROL Prueba A/B]** | Sí | Sí | Sí |
+| **[!UICONTROL Asignación automática]** | Sí | Sí | Sí |
+| **[!UICONTROL Segmentación automática]** | Sí | Sí | Sí |
+| **[!UICONTROL Automated Personalization]** (AP) | Sí | Sí | Sí |
+| **[!UICONTROL Segmentación de experiencias]** (XT) | Sí | Sí | Sí |
+| **[!UICONTROL Prueba multivariada]** (MVT) | Sí | Sí | Sí |
+| **[!UICONTROL Recommendations]** | Sí | Sí | Sí |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

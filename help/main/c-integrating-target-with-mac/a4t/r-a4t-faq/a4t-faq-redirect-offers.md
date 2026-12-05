@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -146,7 +146,7 @@ Se esperan algunas discrepancias en los datos. Para obtener más información, c
 
 +++ Minimización de las discrepancias en la distribución del tráfico con ofertas de redireccionamiento en actividades de A4T
 
-Un número limitado de clientes ha informado de grados de variación más altos en la distribución del tráfico al usar ofertas de redireccionamiento en actividades configuradas con [!UICONTROL Analytics for Target] (A4T).
+Un número limitado de clientes ha informado de grados de variación más altos en la distribución del tráfico al usar ofertas de redireccionamiento en actividades configuradas con **[!UICONTROL Analytics for Target]** (A4T).
 
 Tenga en cuenta lo siguiente:
 

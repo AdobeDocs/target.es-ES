@@ -31,10 +31,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1677'
-ht-degree: 55%
+source-wordcount: '1675'
+ht-degree: 54%
 ---
 # Resolución de problemas de la entrega de contenido {#content-trouble}
 
@@ -58,7 +58,7 @@ Debe tener uno de los siguientes permisos de usuario para generar un token de au
 
 * Al menos **[!UICONTROL Editor]** permiso (o **[!UICONTROL Aprobador]**)
 
-  Para obtener más información para los clientes de [!DNL Target Standard], consulte [Especificar funciones y permisos](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions) en *Usuarios*. Para obtener más información para los clientes de [!DNL Target Premium], consulte [Configuración de permisos de Enterprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
+  Para obtener más información para los clientes de [!DNL Target Standard], consulte [Especificar funciones y permisos](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Para obtener más información para los clientes de [!DNL Target Premium], consulte [Configuración de permisos de Enterprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
 
 * Función de administrador en el nivel de espacio de trabajo/perfil de producto
 
@@ -136,7 +136,7 @@ Tenga en cuenta que algunos parámetros de mboxDebug están disponibles con o si
 
 Adobe Experience Cloud Debugger le ayuda a comprender su implementación de [!DNL Target]. Puede ver la configuración de la biblioteca, comprobar que los parámetros personalizados se han pasado correctamente, activar el registro de consola y desactivar todas las [!DNL Target] solicitudes. Después de autenticarse en Experience Cloud, puede usar mboxTrace para inspeccionar su actividad, las cualificaciones de audiencia y el perfil del visitante.
 
-Para obtener más información, consulte los [vídeos de formación](#training-videos) al final de esta página y [Depurar at.js con Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html?lang=es){target=_blank}.
+Para obtener más información, consulte los [vídeos de formación](#training-videos) al final de esta página y [Depurar at.js con Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}.
 
 ## Problemas comunes {#common-problems}
 
@@ -197,7 +197,7 @@ at.js no activa [!DNL Target] solicitudes si utiliza un doctype no válido. at.j
 
 La **[!UICONTROL URL de actividad]** determina la página que califica a los visitantes para la actividad y presenta las experiencias de actividad a los usuarios. Cuando se le solicita durante la creación de la actividad escribir la dirección URL completa no siempre garantiza que el contenido se envíe en esa página del sitio, especialmente con las direcciones URL que contienen parámetros de cadena de consulta.
 
-De manera predeterminada, [!UICONTROL Compositor de experiencias visuales] (VEC) abre la página que se ha especificado en [Configuración del Compositor de experiencias visuales](/help/main/administrating-target/visual-experience-composer-set-up.md). También puede especificar una página diferente durante la creación de la actividad.
+De manera predeterminada, **[!UICONTROL Compositor de experiencias visuales]** (VEC) abre la página que se ha especificado en [Configuración del Compositor de experiencias visuales](/help/main/administrating-target/visual-experience-composer-set-up.md). También puede especificar una página diferente durante la creación de la actividad.
 
 Para mostrar una página diferente después de que se abra el VEC, haga clic en **[!UICONTROL Configurar icono de engranaje]** > seleccione **[!UICONTROL Entrega de página]** > y luego especifique la URL deseada en el campo **[!UICONTROL URL de actividad]**.
 
@@ -260,14 +260,14 @@ Los siguientes vídeos contienen más información sobre los conceptos mencionad
 
 ### Agregar la extensión ![distintivo de tutorial](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33688?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/23114t2/)
 
 ### ![Insignia](/help/main/assets/tutorial.png) del tutorial de depuración básica de Adobe Target
 
->[!VIDEO](https://video.tv.adobe.com/v/33706?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/23115t2/)
 
 ### Mbox Trace ![Distintivo del tutorial](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33707?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/23113t2/)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

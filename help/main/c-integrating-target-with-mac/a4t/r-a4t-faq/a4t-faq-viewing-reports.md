@@ -25,16 +25,16 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2641'
+source-wordcount: '2627'
 ht-degree: 14%
 ---
 # Visualización de informes: preguntas más frecuentes sobre A4T {#a4t-faq-viewing-reports}
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Conozca las respuestas a las preguntas más frecuentes acerca de la visualización de informes cuando [!DNL Analytics] se usa como el origen de informes para [!DNL Target] (A4T), incluyendo [!DNL Analysis Workspace], recuento y atribución, persistencia y actividades de [!UICONTROL Segmentación automática].
+**En esta página:** Conozca las respuestas a las preguntas más frecuentes acerca de la visualización de informes cuando [!DNL Analytics] se usa como el origen de informes para [!DNL Target] (A4T), incluyendo [!DNL Analysis Workspace], recuento y atribución, persistencia y actividades de **[!UICONTROL Segmentación automática]**.
 
 >[!ENDSHADEBOX]
 
@@ -46,7 +46,7 @@ Esta página responde a las preguntas más frecuentes sobre la visualización de
 
 [!DNL Analysis Workspace] se puede usar para analizar [!DNL Target] actividades y experiencias. El panel [Analytics for Target](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=es) muestra alza y confianza hasta para tres métricas de éxito. Las tablas y visualizaciones se pueden utilizar para analizar más a fondo los datos.
 
-Para obtener información detallada y ejemplos, abra el [tutorial de Analytics y Target: Prácticas recomendadas de análisis](https://express.adobe.com/page/Lo3Spm4oBOvwF/), proporcionado por [!UICONTROL Adobe Experience League].
+Para obtener información detallada y ejemplos, abra el [tutorial de Analytics y Target: Prácticas recomendadas de análisis](https://express.adobe.com/page/Lo3Spm4oBOvwF/), proporcionado por **[!UICONTROL Adobe Experience League]**.
 
 +++
 
@@ -78,13 +78,13 @@ Las impresiones de actividad se cuentan con precisión en [!DNL Analysis Workspa
 
 1. En la interfaz de usuario [!DNL Target], haga clic en **[!UICONTROL Ver en Analytics]**.
 
-1. Agregue la columna **[!UICONTROL Impresiones de actividad]** al informe [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=es){target=_blank}.
+1. Agregue la columna **[!UICONTROL Impresiones de actividad]** al informe [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank}.
 
 1. En la columna **[!UICONTROL Impresiones de actividad]**, haga clic en el icono **[!UICONTROL Engranaje]**.
 
 1. Haga clic en **[!UICONTROL Usar modelo de atribución no predeterminado]**.
 
-1. Seleccione **[!UICONTROL Mismo modelo táctil]** > **[!UICONTROL Aplicar]**.
+1. Select **[!UICONTROL Modelo con el mismo contacto]** > **[!UICONTROL Aplicar]**.
 
 +++
 
@@ -105,7 +105,7 @@ Tenga en cuenta lo siguiente:
 * Las métricas anteriores entran en déclencheur cuando un usuario cumple los requisitos para una actividad y el contenido se devuelve de [!DNL Target]. Esto no significa necesariamente que el usuario haya visto la oferta. Si una experiencia de actividad está por debajo del pliegue y el usuario no se desplaza hacia abajo en la página, la oferta la proporcionó [!DNL Target] pero el usuario no la vio.
 * **[!UICONTROL Impresiones de actividad]** (medidas por [!DNL Target]) y **[!UICONTROL Instancias]** (medidas por [!DNL Analytics]) son iguales, a menos que haya varias llamadas de mbox en la misma página de la misma actividad. Esto hace que se cuenten varias impresiones de actividad, pero solo una instancia.
 
-Para obtener más información, consulte [Cómo configurar informes de A4T en Analysis Workspace para actividades de segmentación automática](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=es) en *Tutoriales de Adobe Target*.
+Para obtener más información, consulte [Cómo configurar informes de A4T en Analysis Workspace para actividades de segmentación automática](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=es).
 
 +++
 
@@ -113,7 +113,7 @@ Para obtener más información, consulte [Cómo configurar informes de A4T en An
 
 [!DNL Reports & Analytics] aplica un modelo de atribución del mismo contacto a las &quot;impresiones de actividad&quot; y a las &quot;conversiones de actividad&quot;, mientras que [!DNL Analysis Workspace] muestra las métricas sin procesar, que pueden aparecer infladas debido a la persistencia de la dimensión [!DNL Target].
 
-Para evaluar las métricas precisas de **[!UICONTROL Impresiones de actividad]** y **[!UICONTROL Conversiones de actividad]** en [!DNL Analysis Workspace], asegúrese de que ambas métricas tengan aplicado el modelo de atribución **[!UICONTROL Mismo contacto]**. Los modelos se pueden aplicar haciendo clic en el engranaje de configuración de columna, habilitando **[!UICONTROL Modelos de atribución no predeterminados]** y, a continuación, seleccionando **[!UICONTROL Mismo contacto]**. Para obtener más información sobre la atribución, consulte [Información general de Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=es) en la *Guía de herramientas de Analytics*.
+Para evaluar las métricas precisas de **[!UICONTROL Impresiones de actividad]** y **[!UICONTROL Conversiones de actividad]** en [!DNL Analysis Workspace], asegúrese de que ambas métricas tengan aplicado el modelo de atribución **[!UICONTROL Mismo contacto]**. Los modelos se pueden aplicar haciendo clic en el engranaje de configuración de columna, habilitando **[!UICONTROL Modelos de atribución no predeterminados]** y, a continuación, seleccionando **[!UICONTROL Mismo contacto]**. Para obtener más información sobre la atribución, consulte [Información general de Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html).
 
 +++
 
@@ -200,7 +200,7 @@ El usuario regresa el 1 de abril, ve otras cinco páginas y realiza una compra. 
 
 Ambas experiencias se vieron antes de la conversión, por lo que ambas reciben &quot;crédito&quot; por el pedido. Sin embargo, solo se realizó un pedido en el sistema, y el total refleja eso. Para los informes de [!DNL Target], no se compara una actividad de [!DNL Target] con otra actividad para ver cuál tiene más éxito, por lo que no importa que todas las actividades que el usuario haya visto obtengan crédito. Se comparan los resultados de dos elementos dentro de la misma actividad. Un usuario no puede ver diferentes experiencias en la misma actividad, por lo que la contaminación cruzada del crédito de pedidos no es motivo de preocupación.
 
-Para obtener más información, consulte [Variables de conversión (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=es) en la *Guía de administración de Analytics*.
+Para obtener más información, consulte [Variables de conversión (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html).
 
 +++
 
@@ -244,7 +244,7 @@ Tenga en cuenta los siguientes puntos al ver los informes de [!DNL Analytics]:
 
 * En general, como práctica recomendada, la ventana de creación de informes debe comenzar desde la fecha de inicio de la actividad.
 * Si se produce una conversión fuera de la ventana del informe, la conversión no será visible en [!DNL Analytics].
-* En la porción de tráfico &quot;segmentada&quot; para las actividades de [!UICONTROL segmentación automática], los visitantes pueden ver diferentes experiencias de una sesión a la siguiente. Por ejemplo, el perfil o el contexto de un visitante pueden haber cambiado y los algoritmos de aprendizaje automático de [!DNL Target] determinan que es más probable que el visitante realice la conversión en una nueva experiencia. A medida que los visitantes pasan de una experiencia a otra, el recuento de visitas aumenta con cada experiencia vista. Esto es distinto a las actividades normales de las pruebas A/B, donde las experiencias se pegan a un visitante en todas las visitas.
+* En la porción de tráfico &quot;segmentada&quot; para las actividades de **[!UICONTROL segmentación automática]**, los visitantes pueden ver diferentes experiencias de una sesión a la siguiente. Por ejemplo, el perfil o el contexto de un visitante pueden haber cambiado y los algoritmos de aprendizaje automático de [!DNL Target] determinan que es más probable que el visitante realice la conversión en una nueva experiencia. A medida que los visitantes pasan de una experiencia a otra, el recuento de visitas aumenta con cada experiencia vista. Esto es distinto a las actividades normales de las pruebas A/B, donde las experiencias se pegan a un visitante en todas las visitas.
 * Si un visitante ve varias experiencias en todas las visitas, cualquier conversión siempre se atribuye a la última experiencia que vio el visitante. Como se ha mencionado, el recuento de visitas aumenta para cada experiencia que vio el visitante. Esto puede reducir artificialmente las tasas de conversión por experiencia al ver experiencias con la dimensión **[!UICONTROL Segmentado]** en [!DNL Adobe Analytics] informes.
 
 +++

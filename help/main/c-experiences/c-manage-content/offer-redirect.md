@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1076'
 ht-degree: 1%
@@ -44,13 +44,13 @@ ht-degree: 1%
 >
 >Consulte con el consultor de implementación antes de iniciar pruebas que utilicen ofertas de redireccionamiento.
 
-Una oferta de redireccionamiento envía a los visitantes a una página diferente, en lugar de cambiar fragmentos de contenido dentro de una página. Se adapta a la comparación de dos páginas completamente diferentes, donde una prueba A/B compara la página A con la página B. La actividad [!UICONTROL Prueba A/B] tiene dos experiencias: una apunta a la página A predeterminada y la otra usa una oferta de redireccionamiento para enviar al visitante a la página B.
+Una oferta de redireccionamiento envía a los visitantes a una página diferente, en lugar de cambiar fragmentos de contenido dentro de una página. Se adapta a la comparación de dos páginas completamente diferentes, donde una prueba A/B compara la página A con la página B. La actividad **[!UICONTROL Prueba A/B]** tiene dos experiencias: una apunta a la página A predeterminada y la otra usa una oferta de redireccionamiento para enviar al visitante a la página B.
 
 La oferta de redireccionamiento ejecuta código JavaScript que redirige el explorador. El código utiliza el método `window.location.replace();`, de modo que la página desde la que se redirige al visitante no se almacena en el historial del explorador. Por lo tanto, los visitantes pueden seguir utilizando el botón Atrás del explorador. Para pasar el valor de referente de la página de aterrizaje, utilice una oferta de HTML en lugar de una oferta de redireccionamiento.
 
 >[!NOTE]
 >
->* Las ofertas de redireccionamiento se pueden crear en la página **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]** o en el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md). No se pueden crear ni aplicar en el [!UICONTROL Compositor de experiencias visuales] (VEC) porque el contenido se inserta en las ubicaciones de solicitud [!DNL Target], que probablemente no sean apropiadas para una solicitud [!DNL Target] global.
+>* Las ofertas de redireccionamiento se pueden crear en la página **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]** o en el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md). No se pueden crear ni aplicar en el **[!UICONTROL Compositor de experiencias visuales]** (VEC) porque el contenido se inserta en las ubicaciones de solicitud [!DNL Target], que probablemente no sean apropiadas para una solicitud [!DNL Target] global.
 >
 >* Las ofertas de redireccionamiento no se pueden usar en mboxes de AJAX (`mboxUpdate`).
 >
@@ -81,7 +81,7 @@ Las siguientes opciones personalizan una oferta de redireccionamiento:
 
 ## Crear una oferta de redireccionamiento desde la página [!UICONTROL Ofertas de código] {#create-from-code-offers}
 
-Una oferta de redireccionamiento creada en la página [!UICONTROL Ofertas de código] envía a los visitantes a una página diferente, por ejemplo, para comparar dos páginas completamente diferentes en una prueba A/B.
+Una oferta de redireccionamiento creada en la página **[!UICONTROL Ofertas de código]** envía a los visitantes a una página diferente, por ejemplo, para comparar dos páginas completamente diferentes en una prueba A/B.
 
 1. Haga clic en **[!UICONTROL Ofertas]** y seleccione la pestaña **[!UICONTROL Ofertas de código]**.
 
@@ -91,13 +91,13 @@ Una oferta de redireccionamiento creada en la página [!UICONTROL Ofertas de có
 
 1. Introduzca un nombre descriptivo para la oferta.
 
-   Un nombre descriptivo ayuda a los usuarios a localizar rápidamente la oferta en la biblioteca [!UICONTROL Assets].
+   Un nombre descriptivo ayuda a los usuarios a localizar rápidamente la oferta en la biblioteca **[!UICONTROL Assets]**.
 
-1. (Condicional) Para una [[!DNL Target Premium] cuenta](/help/main/c-intro/intro.md#premium), seleccione el [espacio de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Condicional) Para una [[!DNL Target Premium] cuenta](/help/main/c-intro/intro.md#premium), seleccione el [espacio de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Introduzca la dirección URL absoluta del contenido o del destino al que redirigir.
 
-1. Seleccione las opciones para personalizar la oferta de redireccionamiento. Consulte [URL de redireccionamiento y opciones](#redirect-url-and-options).
+1. Select muestra las opciones para personalizar la oferta de redireccionamiento. Consulte [URL de redireccionamiento y opciones](#redirect-url-and-options).
 
    ![Cuadro de diálogo Crear oferta de redireccionamiento con los campos Nombre, Workspace y URL de redireccionamiento, y las opciones Incluir todos los parámetros de URL y Pasar ID de sesión de mbox resaltadas](assets/offer_redirect_2.png)
 
@@ -119,11 +119,11 @@ También se puede crear una oferta de redireccionamiento mientras se crea una ac
 
 1. Introduzca un nombre descriptivo para la oferta.
 
-   Un nombre descriptivo ayuda a los usuarios a localizar rápidamente la oferta en la biblioteca [!UICONTROL Assets].
+   Un nombre descriptivo ayuda a los usuarios a localizar rápidamente la oferta en la biblioteca **[!UICONTROL Assets]**.
 
 1. Introduzca la dirección URL absoluta del contenido o del destino al que redirigir.
 
-1. Seleccione las opciones para personalizar la oferta de redireccionamiento. Consulte [URL de redireccionamiento y opciones](#redirect-url-and-options).
+1. Select muestra las opciones para personalizar la oferta de redireccionamiento. Consulte [URL de redireccionamiento y opciones](#redirect-url-and-options).
 
    ![Cuadro de diálogo Crear oferta de redireccionamiento con los campos Nombre, Workspace y URL de redireccionamiento, y las opciones Incluir todos los parámetros de URL y Pasar ID de sesión de mbox resaltadas](assets/offer_redirect_2.png)
 
@@ -131,9 +131,9 @@ También se puede crear una oferta de redireccionamiento mientras se crea una ac
 
 ## Usar ofertas de redireccionamiento en actividades {#use-redirect-offers}
 
-Las ofertas de redireccionamiento se aplican con [[!UICONTROL Compositor de experiencias basadas en formularios]](/help/main/c-experiences/form-experience-composer.md), una interfaz no visual para crear experiencias y ofertas. El compositor resulta útil en las actividades [!UICONTROL Pruebas A/B], [!UICONTROL Segmentación de experiencias] (XT), [!UICONTROL Automated Personalization] (AP) y [!UICONTROL Recommendations] cuando [!UICONTROL Compositor de experiencias visuales] no está disponible o es práctico, por ejemplo para crear experiencias que usan ofertas de redireccionamiento. Actualmente, las ofertas de redireccionamiento no se pueden aplicar en el [!UICONTROL Compositor de experiencias visuales] (VEC).
+Las ofertas de redireccionamiento se aplican con [[!UICONTROL Compositor de experiencias basadas en formularios]](/help/main/c-experiences/form-experience-composer.md), una interfaz no visual para crear experiencias y ofertas. El compositor resulta útil en las actividades **[!UICONTROL Pruebas A/B]**, **[!UICONTROL Segmentación de experiencias]** (XT), **[!UICONTROL Automated Personalization]** (AP) y **[!UICONTROL Recommendations]** cuando **[!UICONTROL Compositor de experiencias visuales]** no está disponible o es práctico, por ejemplo para crear experiencias que usan ofertas de redireccionamiento. Actualmente, las ofertas de redireccionamiento no se pueden aplicar en el **[!UICONTROL Compositor de experiencias visuales]** (VEC).
 
-1. Cree o edite una actividad en [!UICONTROL Compositor de experiencias basadas en formularios].
+1. Cree o edite una actividad en **[!UICONTROL Compositor de experiencias basadas en formularios]**.
 
    Consulte [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md) para obtener instrucciones detalladas paso a paso.
 
@@ -143,7 +143,7 @@ Las ofertas de redireccionamiento se aplican con [[!UICONTROL Compositor de expe
 
    ![Menú de contenido de una ubicación en el Compositor de experiencias basadas en formularios con oferta de redirección de cambio resaltada](assets/offer_redirect_3.png)
 
-1. Seleccione la oferta de redireccionamiento en el cuadro de diálogo **[!UICONTROL Cambiar oferta de redireccionamiento]** y, a continuación, haga clic en **[!UICONTROL Agregar]**.
+1. Select cambió la oferta de redireccionamiento en el cuadro de diálogo **[!UICONTROL Cambiar oferta de redireccionamiento]** y luego hizo clic en **[!UICONTROL Agregar]**.
 
    ![Cambiar diálogo de oferta de redireccionamiento con una oferta de redireccionamiento seleccionada y el botón Agregar](assets/offer_redirect_5.png)
 

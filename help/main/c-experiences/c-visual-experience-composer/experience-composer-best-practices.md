@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2420'
-ht-degree: 7%
+source-wordcount: '2411'
+ht-degree: 8%
 ---
 # Prácticas recomendadas y limitaciones de [!UICONTROL Compositor de experiencias visuales] {#vec-best-practices}
 
@@ -65,7 +65,7 @@ Si también se usa el **[!UICONTROL servicio de API de visitante]**, coloque el 
 
 +++ Lista de permitidos direcciones IP si [!UICONTROL Enhanced Experience Composer] no se carga en páginas seguras del sitio.
 
-La inclusión en la lista de permitidos de las direcciones IP de los servidores [!DNL Adobe] utilizados para el proxy **[!UICONTROL Enhanced Experience Composer]** resuelve los problemas de carga. Estas direcciones IP solo son necesarias para la edición de actividades. Los visitantes del sitio no los necesitan incluidos en la lista de permitidos. Las direcciones IP se enumeran en [El EEC no cargará una dirección URL de control de calidad interna a la que no se puede obtener acceso en direcciones IP públicas](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses) en *Resolución de problemas relacionados con el Compositor de experiencias mejorado*.
+La inclusión en la lista de permitidos de las direcciones IP de los servidores [!DNL Adobe] utilizados para el proxy **[!UICONTROL Enhanced Experience Composer]** resuelve los problemas de carga. Estas direcciones IP solo son necesarias para la edición de actividades. Los visitantes del sitio no los necesitan incluidos en la lista de permitidos. Las direcciones IP se enumeran en [El EEC no cargará una dirección URL de control de calidad interna a la que no se puede obtener acceso desde una dirección IP pública](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses).
 
 +++
 
@@ -415,7 +415,7 @@ Agregue un elemento de anclaje dentro del div `customHeaderMessage` con un texto
 </a>
 ```
 
-Seleccione este div con la acción **[!UICONTROL Insertar elemento]** para insertar una imagen como secundaria del texto ficticio.
+Select este div usando la acción **[!UICONTROL Insertar elemento]** para insertar una imagen como secundaria del texto ficticio.
 
 Una vez insertada la imagen, el código tiene este aspecto:
 

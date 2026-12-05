@@ -2,7 +2,7 @@
 keywords: algoritmos de recomendaciones;formación sobre modelos;servicio de modelos;entrega de contenido;basado en elementos;basado en usuarios;basado en popularidad;basado en el carro de compras;criterios personalizados
 description: Obtenga información acerca de los algoritmos utilizados en [!DNL Target Recommendations], incluidos la formación y el servicio de modelos.
 title: La ciencia detrás de los algoritmos de recomendaciones de Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User
 level: Experienced
@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -94,7 +94,7 @@ El siguiente diagrama esquemático muestra el flujo lógico de la implementació
 
 Los pasos son los siguientes:
 
-* **Datos de entrada**: Datos de comportamiento en forma de compras y vistas de visitantes, recopilados al [implementar Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=es){target=_blank} o desde [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Datos de entrada**: Datos de comportamiento en forma de compras y vistas de visitantes, recopilados al [implementar Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} o desde [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Formación de modelo**:
 
@@ -102,7 +102,7 @@ Los pasos son los siguientes:
   * **Cálculo de similitud de elementos**: El paso de cálculo principal. [!DNL Target] calcula la similitud de la relación de probabilidad logarítmica entre todos los pares de elementos candidatos y clasifica los pares por esta puntuación.
   * **Filtro sin conexión**: se aplican todos los filtros dinámicos aplicables (por ejemplo, exclusiones de categoría dinámica). Las recomendaciones precalculadas se almacenan en la caché global, listas para usarse.
 
-* **Servicio de modelos**: Las recomendaciones se entregan desde la [red global &quot;Edge&quot;](/help/main/c-intro/how-target-works.md#concept_0AE2ED8E9DE64288A8B30FCBF1040934) de [!DNL Target]. Cuando se realiza una solicitud de mbox a [!DNL Target] y se determina que el contenido de las recomendaciones debe entregarse a la página, la [clave de elemento](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys) que necesita el algoritmo se analiza desde la solicitud o se busca desde el perfil del visitante. [!DNL Target] usa esta clave para recuperar las recomendaciones calculadas en los pasos anteriores, aplica más filtros dinámicos y, a continuación, procesa el [diseño](/help/main/c-recommendations/c-design-overview/create-design.md) apropiado.
+* **Servicio de modelos**: Las recomendaciones se entregan desde la [red global &quot;Edge&quot;](/help/main/c-intro/how-target-works.md#edge-network) de [!DNL Target]. Cuando se realiza una solicitud de mbox a [!DNL Target] y se determina que el contenido de las recomendaciones debe entregarse a la página, la [clave de elemento](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys) que necesita el algoritmo se analiza desde la solicitud o se busca desde el perfil del visitante. [!DNL Target] usa esta clave para recuperar las recomendaciones calculadas en los pasos anteriores, aplica más filtros dinámicos y, a continuación, procesa el [diseño](/help/main/c-recommendations/c-design-overview/create-design.md) apropiado.
 
 ## Similitud de contenido
 
@@ -118,7 +118,7 @@ Los algoritmos de servicio de modelos y de entrega de contenido para similitud d
 
 Los pasos son los siguientes:
 
-* **Datos de entrada**: este algoritmo solo usa datos de catálogo, ingeridos en [!DNL Target] a través de una fuente de catálogo [la API de entidades o actualizaciones en la página](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=es){target=_blank}.
+* **Datos de entrada**: este algoritmo solo usa datos de catálogo, ingeridos en [!DNL Target] a través de una fuente de catálogo [la API de entidades o actualizaciones en la página](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 * **Formación de modelo**:
 
@@ -156,7 +156,7 @@ El diagrama siguiente muestra la lógica de los pasos de formación y puntuació
 
 Los pasos son los siguientes:
 
-* **Datos de entrada**: idénticos a los métodos de filtrado colaborativo (CF) de elementos. Los algoritmos de **[!UICONTROL Recomendado para ti]** y basados en el carro de compras usan datos de comportamiento en forma de compras y vistas de usuarios, recopilados al [implementar Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=es){target=_blank} o desde [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Datos de entrada**: idénticos a los métodos de filtrado colaborativo (CF) de elementos. Los algoritmos de **[!UICONTROL Recomendado para ti]** y basados en el carro de compras usan datos de comportamiento en forma de compras y vistas de usuarios, recopilados al [implementar Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} o desde [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Formación de modelo**:
 

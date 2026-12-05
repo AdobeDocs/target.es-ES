@@ -21,7 +21,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1079'
 ht-degree: 40%
@@ -40,18 +40,18 @@ Los parámetros de ubicación geográfica permiten segmentar las actividades y e
 
 1. Haga clic en **[!UICONTROL Seleccionar]** y, a continuación, elija una de estas opciones:
 
-   * [!UICONTROL País/Región]
-   * [!UICONTROL Estado]
-   * [!UICONTROL Ciudad]
-   * [!UICONTROL Código postal]
-   * [!UICONTROL Longitud]
-   * [!UICONTROL Latitud]
-   * [!UICONTROL DMA]
-   * [!UICONTROL Operador de telefonía móvil]
+   * **[!UICONTROL País/Región]**
+   * **[!UICONTROL Estado]**
+   * **[!UICONTROL Ciudad]**
+   * **[!UICONTROL Código postal]**
+   * **[!UICONTROL Longitud]**
+   * **[!UICONTROL Latitud]**
+   * **[!UICONTROL DMA]**
+   * **[!UICONTROL Operador de telefonía móvil]**
 
    La información geográfica de un visitante se determina a partir de la dirección IP de origen de una solicitud de ubicación [!DNL Target] (solicitud mBox). La resolución de IP a ubicación geográfica está lista para la primera llamada de una nueva sesión. Esto significa que, si la dirección IP de un visitante cambia a mitad de la sesión de una visita, la información geográfica sigue basándose en la dirección IP de la primera llamada.
 
-   Para [!UICONTROL Operador de telefonía móvil], [!DNL Target] utiliza los datos de registro de la dirección IP (a quien pertenece el bloque de direcciones IP) para determinar el operador de telefonía móvil apropiado mediante [Códigos de país móviles (MCC) y Códigos de red móviles (MNC)](https://www.mcc-mnc.com).
+   Para **[!UICONTROL Operador de telefonía móvil]**, [!DNL Target] utiliza los datos de registro de la dirección IP (a quien pertenece el bloque de direcciones IP) para determinar el operador de telefonía móvil apropiado mediante [Códigos de país móviles (MCC) y Códigos de red móviles (MNC)](https://www.mcc-mnc.com).
 
 1. Especifique un operador y el valor adecuado.
 1. (Opcional) Configure reglas adicionales para la audiencia.
@@ -196,6 +196,6 @@ Este vídeo contiene información sobre el uso de las categorías de audiencias.
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

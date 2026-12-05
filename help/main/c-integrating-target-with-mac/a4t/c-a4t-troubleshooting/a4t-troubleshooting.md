@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1016'
-ht-degree: 24%
+source-wordcount: '1011'
+ht-degree: 23%
 ---
 # Solución de problemas de la integración de Analytics y [!DNL Target] (A4T) {#troubleshoot-a4t}
 
@@ -67,13 +67,13 @@ Si la fila &quot;sin especificar&quot; se desglosa por la dimensión **[!UICONTR
 
 **Esto se espera con métricas que no son específicas de [!DNL Target].**
 
-Se puede mostrar una fila de eventos &quot;[!UICONTROL Sin especificar]&quot; en un informe, según la métrica utilizada para mostrar los datos.
+Se puede mostrar una fila de eventos **[!UICONTROL Sin especificar]** en un informe, según la métrica utilizada para mostrar los datos.
 
-Normalmente, esta fila se muestra cuando se elige en el informe una métrica común que no es específica de [!DNL Target] (por ejemplo, **[!UICONTROL Vistas de página]**, **[!UICONTROL Visitas]** o **[!UICONTROL Visitantes únicos]**). En este caso, la fila &quot;[!UICONTROL Sin especificar]&quot; incluye todas las vistas de página, visitas y visitantes únicos que no están asociados con las actividades de [!DNL Target].
+Normalmente, esta fila se muestra cuando se elige en el informe una métrica común que no es específica de [!DNL Target] (por ejemplo, **[!UICONTROL Vistas de página]**, **[!UICONTROL Visitas]** o **[!UICONTROL Visitantes únicos]**). En este caso, la fila **[!UICONTROL Sin especificar]** incluye todas las vistas de página, visitas y visitantes únicos que no están asociados con las actividades de [!DNL Target].
 
-Esa fila no tiene información asociada con [!DNL Target] (por ejemplo, no tiene visitantes, visitas ni impresiones). Para obtener más información, consulte [“Sin especificar”, “Ninguno”, “Otro” y “Desconocido” en la creación de informes](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=es) en las *Notas técnicas de Analytics*.
+Esa fila no tiene información asociada con [!DNL Target] (por ejemplo, no tiene visitantes, visitas ni impresiones). Para obtener más información, vea [ &quot;No especificado&quot;, &quot;Ninguno&quot;, &quot;Otro&quot; y &quot;Desconocido&quot; en los informes](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=es).
 
-Cuando se elige una métrica específica de [!DNL Target] en el informe, no se muestra la fila [!UICONTROL Sin especificar]&quot;. La única manera de evitar por completo la fila en el informe es establecer una llamada de [!DNL Target] en cada solicitud enviada desde esa página, lo cual no es común ni necesario.
+Cuando se elige una métrica específica de [!DNL Target] en el informe, no se muestra la fila **[!UICONTROL Sin especificar]**. La única manera de evitar por completo la fila en el informe es establecer una llamada de [!DNL Target] en cada solicitud enviada desde esa página, lo cual no es común ni necesario.
 
 +++
 

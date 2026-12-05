@@ -1,7 +1,7 @@
 ---
 keywords: entorno;solución de problemas;prácticas recomendadas;ubox;redirecciones;redireccionamiento;lista blanca;lista negra;lista de bloqueados;lista de permitidos
-description: Aprenda a utilizar entornos en Adobe [!DNL Target] para organizar sus sitios y entornos de preproducción con el fin de facilitar la administración y la creación de informes separados.
-title: ¿Qué son los entornos y cómo se utilizan?
+description: Aprenda a utilizar los entornos de Adobe [!DNL Target] para organizar los sitios y los entornos de preproducción con el fin de facilitar la administración y la creación de informes separados.
+title: Entornos
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -30,92 +30,99 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '711'
-ht-degree: 43%
+source-wordcount: '712'
+ht-degree: 9%
 ---
-# Entornos
+# Entornos {#environments}
 
-Organice sus sitios y entornos de preproducción para facilitar la administración y la creación de informes individuales.
+>[!BEGINSHADEBOX]
 
-Los hosts se agrupan en entornos para facilitar la administración. Así, se pueden tener decenas de hosts agrupados en dos o tres entornos. Los entornos preestablecidos incluyen [!UICONTROL Production], [!UICONTROL Staging] y [!UICONTROL Development]. Puede añadir entornos nuevos y cambiarles el nombre, si lo desea.
+**En esta página:** Aprenda a agregar, cambiar el nombre y eliminar entornos, establecer el entorno predeterminado para los informes y filtrar las colecciones y exclusiones de Recommendations por entorno.
 
-Un entorno, el entorno predeterminado, se denomina previamente [!UICONTROL Producción]. El entorno predeterminado no se puede eliminar aunque se le cambie el nombre. [!DNL Target] da por hecho que es desde este entorno desde donde se van a suministrar las actividades y pruebas finales y aprobadas.
+>[!ENDSHADEBOX]
 
-Cuando se recibe una solicitud [!DNL Target] de nuevos sitios web o dominios, estos nuevos dominios siempre aparecen en el entorno [!UICONTROL Production]. No se puede cambiar la configuración del entorno [!UICONTROL Production], por lo que se garantiza que los sitios nuevos o desconocidos solo verán el contenido que esté activo y listo. La administración de hosts también permite garantizar la calidad de las nuevas actividades y el contenido en los entornos de prueba, ensayo y desarrollo antes de activar las actividades.
+Organice los sitios y entornos de preproducción para facilitar la administración y la creación de informes separados.
+
+Los hosts se agrupan en entornos para facilitar la administración. Por ejemplo, decenas de hosts se pueden agrupar en dos o tres entornos. Los entornos preestablecidos son **[!UICONTROL Production]**, **[!UICONTROL Staging]** y **[!UICONTROL Development]**. Se pueden añadir nuevos entornos y cambiar el nombre de los existentes.
+
+Un entorno, el entorno predeterminado, se denomina previamente **[!UICONTROL Producción]**. Este entorno predeterminado no se puede eliminar aunque se le cambie el nombre. [!DNL Target] supone que aquí es donde se sirven las actividades y pruebas finales y aprobadas.
+
+Cuando se recibe una solicitud [!DNL Target] de un nuevo sitio web o dominio, el dominio siempre aparece en el entorno **[!UICONTROL Production]**. No se puede cambiar la configuración del entorno **[!UICONTROL Production]**, por lo que se garantiza que los sitios nuevos o desconocidos solo verán el contenido que esté activo y listo. La administración de hosts también garantiza la calidad de las nuevas actividades y contenidos en los entornos de prueba, ensayo y desarrollo antes de que se activen las actividades.
 
 {{permissions-update}}
 
 Para administrar entornos, haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Entornos]**.
 
-## Añadir un entorno {#section_32097D0993724DF3A202D164D3F18674}
+## Administración de entornos {#manage-environments}
 
-1. En la lista [!UICONTROL Entornos], haga clic en **[!UICONTROL Agregar entorno]**.
+>[!NOTE]
+>
+>No se puede eliminar el entorno **[!UICONTROL Production]**, pero se le puede cambiar el nombre.
+
+Los nuevos hosts del grupo de entornos van más allá de los entornos preestablecidos **[!UICONTROL Production]**, **[!UICONTROL Staging]** y **[!UICONTROL Development]**, para facilitar la administración y la creación de informes separados. También se puede cambiar el nombre de los entornos o eliminarlos cuando ya no sean necesarios.
+
+Para agregar un entorno:
+
+1. En la lista **[!UICONTROL Entornos]**, haga clic en **[!UICONTROL Agregar entorno]**.
+
+   ![](assets/env_create_1.png)
+
 1. Elija un nombre descriptivo para el entorno.
-1. Indique el modo activo del entorno: [!UICONTROL Actividades activas] o [!UICONTROL Actividades activas e inactivas].
 
-   Si especifica [!UICONTROL Actividades activas e inactivas], los hosts de este entorno también mostrarán actividades inactivas.
+1. Indique el modo activo del entorno: **[!UICONTROL Actividades activas]** o **[!UICONTROL Actividades activas e inactivas]**.
+
+   Cuando se especifican **[!UICONTROL Actividades activas e inactivas]**, los hosts de este entorno también muestran actividades inactivas.
+
+   ![](assets/env_create_2.png)
 
 1. Haga clic en **[!UICONTROL Guardar]**.
 
-## Establecer el entorno predeterminado para los informes {#section_4F8539B07C0C45E886E8525C344D5FB0}
+1. Para administrar el **[!UICONTROL entorno]** que creó, haga clic en el icono **[!UICONTROL Editar]**.
 
-Puede seleccionar el entorno que quiere usar como predeterminado para todos los informes de actividad.
+   ![](assets/env_create_3.png)
 
-Si usa [!UICONTROL Producción] como valor predeterminado, todos los hosts desconocidos se agregarán automáticamente aquí y los datos del informe de allí se incluirán en la vista de informe predeterminada. Al crear un entorno “limpio”, se asegura de que se incluyan solo los sitios o dominios principales.
+1. Para eliminar un entorno que ya no se necesita, haga clic en el icono **[!UICONTROL Eliminar]**.
 
-Para establecer el entorno predeterminado en la creación de informes:
+1. Haga clic en **[!UICONTROL Eliminar]** para confirmar la acción.
 
-1. En la lista [!UICONTROL Entornos], haga clic en el icono Inicio
+## Establecer el entorno predeterminado para los informes {#default-environment}
+
+Se puede seleccionar un entorno como predeterminado para todos los informes de actividad. Cuando **[!UICONTROL Production]** es la opción predeterminada, todos los hosts desconocidos se agregan automáticamente y los datos del informe de esos hosts se incluyen en la vista de informe predeterminada. La creación de un entorno &quot;limpio&quot; garantiza que solo se incluyan los sitios y dominios principales.
+
+Para establecer el entorno predeterminado para los informes, en la lista **[!UICONTROL Entornos]**, haga clic en el icono Inicio.
+
+![](assets/env_create_4.png)
 
 >[!NOTE]
 >
 >Los usuarios de [!DNL Recommendations] deben volver a generar la base de datos de comportamiento y la base de datos de producto si los hosts se cambian de grupo de hosts.
 >
->Si especifica un entorno [predeterminado en un [!DNL Adobe Experience Platform] conjunto de datos](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=es#target){target=_blank}, esta configuración anula la configuración de [!DNL Target].
+>Cuando se especifica un entorno [predeterminado en un [!DNL Adobe Experience Platform] conjunto de datos](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}, esta configuración anula la configuración de [!DNL Target].
 
-## Cambiar el nombre de un entorno {#section_9F5F94285F8E495E9CE69810CE94CA08}
-
-1. En la lista [!UICONTROL Entorno], haga clic en el icono **[!UICONTROL Editar]**.
-1. Cambie el nombre del entorno.
-1. Haga clic en **[!UICONTROL Guardar]**.
-
-## Eliminar un entorno {#section_737F8869612047868D03FC755B1223D3}
-
-Puede eliminar un entorno que ya no vaya a necesitar.
-
-1. En la lista [!UICONTROL Entorno], haga clic en el icono **[!UICONTROL Eliminar]**.
-1. Haga clic en **[!UICONTROL Eliminar]** para confirmar la acción.
-
->[!NOTE]
->
->No puede eliminar el entorno [!UICONTROL Production], pero puede cambiarle el nombre.
-
-## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."} Recommendations: filtrar colecciones y exclusiones por entorno (grupo de hosts)
-
-Puede obtener una vista previa del contenido de las colecciones y exclusiones de Recommendations para un entorno seleccionado (grupo de hosts).
+## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."} Recommendations: filtrar colecciones y exclusiones por entorno (grupo de hosts) {#recs-environment}
 
 {{premium-note}}
 
-Se puede utilizar un entorno para separar los elementos disponibles en el catálogo para usos diferentes. Por ejemplo, puede usar grupos de hosts para los entornos [!UICONTROL Development] y [!UICONTROL Production], marcas diferentes o regiones geográficas diferentes. De forma predeterminada, la vista previa de los resultados en Búsqueda de catálogo, Colecciones y Exclusiones se basa en el grupo de hosts predeterminado. (También puede seleccionar otro grupo de hosts para obtener una vista previa de los resultados mediante el filtro Entorno). De forma predeterminada, los elementos recién añadidos están disponibles en todos los grupos de hosts a menos que se especifique un ID de entorno al crear o actualizar el elemento.
+El contenido de las colecciones y exclusiones de Recommendations se puede previsualizar para un entorno seleccionado (grupo de hosts). Se puede usar un entorno para separar los elementos disponibles en el catálogo para usos diferentes, por ejemplo los entornos **[!UICONTROL Development]** y **[!UICONTROL Production]**, marcas diferentes o regiones geográficas diferentes.
+
+De forma predeterminada, los resultados de la vista previa en Búsqueda de catálogo, Colecciones y Exclusiones se basan en el grupo de hosts predeterminado. Se puede seleccionar otro grupo de hosts para obtener una vista previa de los resultados mediante el filtro **[!UICONTROL Entorno]**. Después de cambiar el entorno seleccionado, haga clic en **[!UICONTROL Buscar]** para actualizar los resultados devueltos.
+
+De forma predeterminada, los elementos recién añadidos están disponibles en todos los grupos de hosts a menos que se especifique un ID de entorno al crear o actualizar el elemento.
 
 >[!NOTE]
 >
 >Las recomendaciones enviadas dependen del grupo de hosts o el ID de entorno especificado en la solicitud.
 
+Cuando los productos no están visibles, asegúrese de que se utiliza el grupo de hosts correcto. Por ejemplo, cuando se configura una recomendación para que utilice un entorno de ensayo y el grupo de hosts se establece en Ensayo, es posible que haya que volver a crear las colecciones en el entorno de ensayo para que se muestren los productos. Para ver qué productos están disponibles en cada entorno, use Búsqueda en catálogo con cada entorno.
 
-Si no ve sus productos, asegúrese de que esté utilizando el grupo de hosts correcto. Por ejemplo, si configura que la recomendación use un entorno de ensayo y establece el grupo de hosts en Ensayo, puede que tenga que volver a crear las colecciones en el entorno de ensayo para que se puedan mostrar los productos. Para ver qué productos están disponibles en cada entorno, use Búsqueda en catálogo con cada entorno. También puede obtener una vista previa del contenido de las colecciones y exclusiones de Recommendations para un entorno seleccionado (grupo de hosts).
+El filtro **[!UICONTROL Entorno]** está disponible en los siguientes lugares de la interfaz de usuario de [!DNL Target]:
 
->[!NOTE]
->Después de cambiar el entorno seleccionado, debe hacer clic en Buscar para actualizar los resultados devueltos.
-
-El filtro [!UICONTROL Entorno] está disponible en los siguientes lugares de la interfaz de usuario de Target:
-
-* Buscar en el catálogo ([!UICONTROL Recommendations > Buscar en el catálogo])
-* Cuadro de diálogo Crear colección ([!UICONTROL Recommendations > Colecciones > Crear nuevo])
-* Cuadro de diálogo Actualizar colección ([!UICONTROL Recommendations > Colecciones > Editar])
-* Cuadro de diálogo Crear exclusión ([!UICONTROL Recommendations > Exclusiones > Crear nuevo])
-* Cuadro de diálogo Actualizar exclusión ([!UICONTROL Recommendations > Exclusiones > Editar])
+* Buscar en el catálogo (**[!UICONTROL Recommendations]** > **[!UICONTROL Buscar en el catálogo]**)
+* Cuadro de diálogo Crear colección (**[!UICONTROL Recommendations]** > **[!UICONTROL Colecciones]** > **[!UICONTROL Crear nuevo]**)
+* Cuadro de diálogo Actualizar colección (**[!UICONTROL Recommendations]** > **[!UICONTROL Colecciones]** > **[!UICONTROL Editar]**)
+* Cuadro de diálogo Crear exclusión (**[!UICONTROL Recommendations]** > **[!UICONTROL Exclusiones]** > **[!UICONTROL Crear nuevo]**)
+* Cuadro de diálogo Actualizar exclusión (**[!UICONTROL Recommendations]** > **[!UICONTROL Exclusiones]** > **[!UICONTROL Editar]**)
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

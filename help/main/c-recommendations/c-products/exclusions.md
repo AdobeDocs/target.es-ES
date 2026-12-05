@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '496'
+source-wordcount: '490'
 ht-degree: 6%
 ---
 # Exclusiones {#exclusions}
@@ -58,7 +58,7 @@ Las reglas de exclusión se definen una vez y luego se aplican a cada actividad 
 
    >[!NOTE]
    >
-   >El &quot;Número de elementos&quot; registrado para cada exclusión en la vista de lista de **[!UICONTROL Exclusiones]** es el número de productos que coinciden con las reglas para esa exclusión en el grupo de hosts [configurado como predeterminado en Recommendations](/help/main/administrating-target/hosts.md) (entorno). Consulte [Planificar e implementar [!DNL Recommendations]](https://experienceleague.adobe.com/es/docs/target-dev/developer/recommendations){target=_blank} en la *Guía para desarrolladores de Adobe Target* para obtener información sobre cómo cambiar el grupo de hosts predeterminado.
+   >El &quot;Número de elementos&quot; registrado para cada exclusión en la vista de lista de **[!UICONTROL Exclusiones]** es el número de productos que coinciden con las reglas para esa exclusión en el grupo de hosts [configurado como predeterminado en Recommendations](/help/main/administrating-target/hosts.md) (entorno). Consulte [Planificar e implementar [!DNL Recommendations]](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank} para obtener información sobre cómo cambiar el grupo de hosts predeterminado.
 
 
 1. Haga clic en el icono **[!UICONTROL Mostrar filtros]** ( ![Mostrar filtros](/help/main/assets/icons/Filter.svg) ) y, a continuación, elija el [entorno](/help/main/administrating-target/environments.md) que desee en la lista desplegable **[!UICONTROL Entorno]** para obtener una vista previa del contenido de la exclusión en ese entorno. De forma predeterminada, se muestran los resultados del grupo de hosts predeterminado.
@@ -73,7 +73,7 @@ Las reglas de exclusión se definen una vez y luego se aplican a cada actividad 
 
 1. Utilice el generador de reglas para definir la exclusión.
 
-   Seleccione un parámetro en la lista **[!UICONTROL Reglas]**, seleccione un operador y, a continuación, introduzca uno o varios valores para identificar los productos. Separe los distintos valores con comas.
+   Select usa un parámetro en la lista **[!UICONTROL Reglas]**, selecciona un operador y, a continuación, introduce uno o más valores para identificar los productos. Separe los distintos valores con comas.
 
 1. Haga clic en **[!UICONTROL Crear]**.
 
@@ -103,6 +103,6 @@ Este vídeo contiene la información siguiente:
 * Creación de una colección
 * Creación de una exclusión
 
->[!VIDEO](https://video.tv.adobe.com/v/35463?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/27689)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-exclusions.md}}

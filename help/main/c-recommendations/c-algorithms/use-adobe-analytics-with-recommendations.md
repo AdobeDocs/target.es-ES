@@ -2,7 +2,7 @@
 keywords: fuente de datos de comportamiento;analytics;recommendations;criterios;variables de producto
 description: Aprenda a usar [!DNL Adobe Analytics] como origen de datos de comportamiento en [!DNL Target Recommendations].
 title: Uso de Adobe Analytics con Recommendations
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '736'
+source-wordcount: '730'
 ht-degree: 1%
 ---
 # Usar [!DNL Adobe Analytics] con [!DNL Recommendations] {#use-analytics-with-recommendations}
@@ -66,7 +66,7 @@ Implementar variables de producto en [!DNL Analytics] con los atributos necesari
 >
 >Si es un sitio de contenido, las partes de contenido respectivas deben tratarse como &quot;productos&quot; y los atributos asociados de ese contenido deben pasarse como atributos. Estos atributos pueden incluir el nombre del autor, la fecha de publicación, el título del contenido, el mes de lanzamiento, etc. La empresa debe decidir la granularidad del nivel de categoría o los tipos de categoría, según los requisitos del caso de uso.
 
-Para obtener más información sobre cómo configurar variables de producto, consulte [productos](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=es) en la guía *Implementar Adobe Analytics*. Algunas de las notas de esa documentación, por ejemplo sobre Categoría, requieren el criterio del equipo que la implementa. Se recomienda consultar [!DNL Adobe] antes de esta actividad.
+Para obtener más información sobre cómo configurar variables de producto, consulte [productos](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html). Algunas de las notas de esa documentación, por ejemplo sobre Categoría, requieren el criterio del equipo que la implementa. Se recomienda consultar [!DNL Adobe] antes de esta actividad.
 
 ### Consideraciones {#considerations}
 
@@ -91,7 +91,7 @@ Las variables de producto se asignan en [!DNL Target] para proporcionar un sumin
 
    ![Página de fuentes con el botón Crear fuente resaltado](../assets/feeds_1.png)
 
-1. Seleccione **[!UICONTROL Clasificaciones de Analytics]** y, a continuación, especifique el grupo de informes.
+1. **[!UICONTROL Clasificaciones de Analytics]** de Select y, a continuación, especifique el grupo de informes.
 
 1. Haga clic en **[!UICONTROL Siguiente]** para avanzar a la configuración de **[!UICONTROL Programar]** y, a continuación, seleccione una frecuencia para la fuente: **[!UICONTROL Diario]**, **[!UICONTROL Semanal]**, **[!UICONTROL Cada 2 semanas]** o **[!UICONTROL Nunca]**. También se puede seleccionar la hora del día a la que se procesará la fuente.
 

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%
@@ -36,7 +36,7 @@ ht-degree: 24%
 
 >[!ENDSHADEBOX]
 
-Use métricas en una actividad [!DNL Adobe Target] A/B, [!UICONTROL Segmentación de experiencias] (XT) o [!UICONTROL Prueba multivariable] (MVT) para determinar si una visita es satisfactoria. Para obtener información detallada sobre las métricas de éxito, consulte [Métricas de éxito](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
+Use métricas en una actividad [!DNL Adobe Target] A/B, **[!UICONTROL Segmentación de experiencias]** (XT) o **[!UICONTROL Prueba multivariable]** (MVT) para determinar si una visita es satisfactoria. Para obtener información detallada sobre las métricas de éxito, consulte [Métricas de éxito](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
 
 >[!NOTE]
 >
@@ -46,7 +46,7 @@ Use métricas en una actividad [!DNL Adobe Target] A/B, [!UICONTROL Segmentació
 
 1. En la sección **[!UICONTROL Configuración de informes]** de la página **[!UICONTROL Objetivos y configuración]**, seleccione una [métrica de éxito](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
 
-   La opción **[!UICONTROL Seleccionar métricas]** enumera las métricas de éxito que puede elegir para su actividad. Las métricas de éxito se dividen en las categorías siguientes:
+   La opción **[!UICONTROL Métricas de Select]** enumera las métricas de éxito que puede elegir para su actividad. Las métricas de éxito se dividen en las categorías siguientes:
 
    * **[!UICONTROL Conversión]**
    * **[!UICONTROL Ingresos]**

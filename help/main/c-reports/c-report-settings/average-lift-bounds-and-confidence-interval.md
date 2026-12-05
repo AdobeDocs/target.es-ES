@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,11 +23,11 @@ Los informes incluyen varios puntos de datos y representaciones de visualizació
 
 >[!NOTE]
 >
->Esta característica solo está disponible cuando se visualizan informes en la vista [!UICONTROL Tabla]. Esta característica no está disponible para actividades que utilicen [Analytics como fuente de informes (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
+>Esta característica solo está disponible cuando se visualizan informes en la vista **[!UICONTROL Tabla]**. Esta característica no está disponible para actividades que utilicen [Analytics como fuente de informes (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
 
 ## Interpretación de los datos {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-La siguiente ilustración muestra información de [!UICONTROL límites de alza y nivel de confianza]:
+La siguiente ilustración muestra información de **[!UICONTROL límites de alza y nivel de confianza]**:
 
 ![Informe de nivel promedio de alza y de confianza](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -122,6 +122,6 @@ Por lo tanto, los límites de alza para la Experiencia B serían:
 En algunos casos, [!DNL Target] no muestra los límites de alza:
 
 * Para cualquier actividad, cuando el número total de visitas o visitantes es menor a 30.
-* Para las actividades [!UICONTROL Asignación automática], no se muestran límites de alza hasta que una experiencia alcance un 60% de confianza.
+* Para las actividades **[!UICONTROL Asignación automática]**, no se muestran límites de alza hasta que una experiencia alcance un 60% de confianza.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

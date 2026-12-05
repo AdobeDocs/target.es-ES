@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -28,17 +28,17 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Aprenda a crear carpetas en la biblioteca [!UICONTROL Ofertas] de [!DNL Adobe Target] para organizar ofertas de código, ofertas de imágenes y otras carpetas.
+**En esta página:** Aprenda a crear carpetas en la biblioteca **[!UICONTROL Ofertas]** de [!DNL Adobe Target] para organizar ofertas de código, ofertas de imágenes y otras carpetas.
 
 >[!ENDSHADEBOX]
 
-Las carpetas de la biblioteca [!UICONTROL Ofertas] contienen ofertas de código y ofertas de imagen. Una carpeta también puede contener otras carpetas, lo que crea una estructura de subcarpetas.
+Las carpetas de la biblioteca **[!UICONTROL Ofertas]** contienen ofertas de código y ofertas de imagen. Una carpeta también puede contener otras carpetas, lo que crea una estructura de subcarpetas.
 
 Las ofertas de código y las ofertas de imagen utilizan pasos ligeramente diferentes, que se describen en las secciones siguientes.
 
 ## [!UICONTROL Oferta de código] carpetas
 
-Las carpetas de ofertas de código organizan las ofertas de código de la ficha [!UICONTROL Ofertas de código]. Para crear uno:
+Las carpetas de ofertas de código organizan las ofertas de código de la ficha **[!UICONTROL Ofertas de código]**. Para crear uno:
 
 1. Haga clic en **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]**.
 1. Haga clic en **[!UICONTROL Crear carpeta]**.
@@ -46,14 +46,14 @@ Las carpetas de ofertas de código organizan las ofertas de código de la ficha 
    ![Página de ofertas](assets/offers-1.png)
 
 1. Escriba un nombre que describa la carpeta.
-1. (Condicional) Cuando la cuenta sea [Target Premium](/help/main/c-intro/intro.md#premium) y use [espacios de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), seleccione el espacio de trabajo de la carpeta.
+1. (Condicional) Cuando la cuenta sea [Target Premium](/help/main/c-intro/intro.md#premium) y use [espacios de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace), seleccione el espacio de trabajo de la carpeta.
 1. Haga clic en **[!UICONTROL Crear]**.
 
 Para ver las tareas disponibles en ofertas y carpetas, consulte [Trabajar con contenido en la biblioteca](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 ## [!UICONTROL Oferta de imagen] carpetas
 
-Las carpetas de ofertas de imágenes organizan las ofertas de imágenes de la ficha [!UICONTROL Ofertas de imágenes]. Para crear uno:
+Las carpetas de ofertas de imágenes organizan las ofertas de imágenes de la ficha **[!UICONTROL Ofertas de imágenes]**. Para crear uno:
 
 1. Haga clic en **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de imágenes]**.
 1. Haga clic en **[!UICONTROL Crear]** > **[!UICONTROL Carpeta]**.
@@ -62,8 +62,8 @@ Las carpetas de ofertas de imágenes organizan las ofertas de imágenes de la fi
    El título no puede contener ninguno de los siguientes caracteres: signo de porcentaje `%`, barra diagonal `/`, barra diagonal inversa `\`, dos puntos `:`, asterisco `*`, signo de interrogación `?`, comillas dobles `"`, corchetes `[` y `]`, signo más `+`, barra vertical `|`, punto `.`, signo de número `#`, llaves `{` y `}`, acento circunflejo `^` o punto y coma `;`. Un guión ( `-`) puede reemplazar cualquiera de estos caracteres.
 
 1. (Opcional) Escriba un **[!UICONTROL Nombre]** para la carpeta.
-1. (Opcional) Seleccione **[!UICONTROL Privado]** para que la carpeta y su contenido solo sean visibles para su creador.
-1. (Opcional) Seleccione **[!UICONTROL Se puede volver a ordenar en la vista de lista]** para permitir que su creador y otros cambien la posición de la carpeta en la [!UICONTROL vista de lista].
+1. (Opcional) Select **[!UICONTROL Private]** para que la carpeta y su contenido solo sean visibles para su creador.
+1. (Opcional) Select **[!UICONTROL Se puede volver a ordenar en la vista de lista]** para permitir que su creador y otros cambien la posición de la carpeta en la **[!UICONTROL vista de lista]**.
 1. Haga clic en **[!UICONTROL Crear]**.
 
 >[!NOTE]

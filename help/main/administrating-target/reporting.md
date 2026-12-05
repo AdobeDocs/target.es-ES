@@ -1,7 +1,7 @@
 ---
 keywords: informe;informes;informes;solución de experience cloud;huso horario;zona horaria;moneda;excluir direcciones IP;alza estimada de ingresos;ingresos;alza de ingresos;prioridades específicas;específicas
 description: Use [!DNL Target], [!DNL Adobe Analytics] o [!DNL Adobe Customer Journey Analytics] como fuente de informes, especifique el formato predeterminado de zona horaria y moneda, agregue direcciones IP para excluir de los informes, etc.
-title: ¿Cómo configuro los informes en [!DNL Target]?
+title: Configurar la creación de informes en [!DNL Target]
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -25,91 +25,67 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '825'
-ht-degree: 21%
+source-wordcount: '686'
+ht-degree: 6%
 ---
-# Configurar la creación de informes en [!DNL Target]
+# Configurar la creación de informes en [!DNL Target] {#reporting}
 
-Configure las opciones generales para usar en los informes de [!DNL Adobe Target] que se aplican a toda la cuenta de [!DNL Target].
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar los informes de toda la cuenta: la solución de informes, la zona horaria y la moneda, las direcciones IP que se excluirán, el alza estimada de ingresos y las prioridades específicas.
+
+>[!ENDSHADEBOX]
+
+Configure las opciones generales utilizadas en los informes de [!DNL Adobe Target]. Esta configuración se aplica a toda la cuenta de [!DNL Target].
 
 {{permissions-update}}
 
-Para obtener acceso a la página de configuración de [!UICONTROL Informes], haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Informes].**
-
-Puede especificar la siguiente configuración en esta página:
-
-* La solución de Adobe Experience Cloud que se utilizará para la creación de informes
-* Zona horaria que se utilizará para los informes
-* La moneda que se utilizará para los informes
-* Direcciones IP que se excluirán de los informes
-* Si se muestra el alza estimada de los ingresos en la creación de informes
-* Si habilitar prioridades específicas
+Para obtener acceso a la página de configuración de **[!UICONTROL Informes]**, haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Informes].**
 
 >[!NOTE]
 >
->Tenga en cuenta que la zona horaria, la moneda y las direcciones IP para excluir la configuración se aplican a las actividades que usan informes de [!DNL Target]. Esta configuración no se aplica a las actividades que usan [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) o [!DNL Customer Journey Analytics] como fuente de informes.
+>La zona horaria, la moneda y las direcciones IP para excluir la configuración se aplican a las actividades que usan informes de [!DNL Target]. Esta configuración no se aplica a las actividades que usan [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) o [!DNL Customer Journey Analytics] como fuente de informes.
 
 ![Página de informes](/help/main/administrating-target/assets/reporting.png)
 
-## Solución de Reporting Cloud {#solution}
+En esta página, además de la [solución de informes](#solution), están disponibles las siguientes opciones de configuración:
 
-Establezca opciones que determinen los datos que se usan para los resultados y los informes.
+* **Zona horaria para los informes:** Especifique la zona horaria que se utilizará para los informes.
+* **Moneda para informe:** Especifique la moneda que se usará para informe.
+* **IP que se excluirán de los datos de informes de [!DNL Target]:** Especifique las direcciones IP que se excluirán de los datos de informes; para ello, introduzca cada dirección IP en una nueva línea. Por ejemplo, la exclusión de las direcciones internas de la empresa ayuda a garantizar que los datos de los informes reflejen las interacciones de los clientes en el sitio web.
+* **Mostrar el alza estimada de ingresos:** El alza estimada de ingresos se puede mostrar cuando se introduce un valor monetario para la meta. [!DNL Target] puede estimar el aumento de ingresos que se lograría si todos los usuarios vieran la experiencia ganadora. La característica de alza estimada está deshabilitada de manera predeterminada.
 
-Seleccione el origen de los informes para sus actividades: [!DNL Target], [!DNL Adobe Analytics] o [!DNL Adobe Customer Journey Analytics]. También puede elegir la fuente de informes por actividad como parte del flujo de trabajo guiado de tres partes al crear la actividad.
+  Solo los usuarios administradores de [!DNL Experience Cloud] pueden habilitar o deshabilitar esta característica. Cuando el alza estimada está desactivada, los campos correspondientes no aparecen en la interfaz. Si se deshabilita la función, no se perderán datos, incluidos los utilizados para las estimaciones, porque las estimaciones se basan en datos que se recopilan independientemente de si la función está habilitada o no. Para obtener más información, consulte [Aumento estimado de ingresos](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).
 
-Tenga en cuenta la siguiente información al elegir su fuente de informes:
+* **Habilitar prioridades específicas:** Permite las entradas de prioridad numéricas de 0 a 999. Según la configuración, la interfaz de usuario y las opciones de **[!UICONTROL Prioridad]** varían: la configuración heredada de Baja, Medium o Alta está disponible o se pueden habilitar prioridades específicas de 0 a 999.
 
-* **[!DNL Adobe Target]**: si el origen de informes está establecido en **[!DNL Target]** aquí, no se le permite crear ni activar una actividad que use [!DNL Analytics] o [!DNL Customer Journey Analytics] como origen de informes. Debe cambiar la fuente de informes a **[!UICONTROL Seleccionar por actividad]**.
-* **[!DNL Adobe Analytics]**: si el origen de informes está establecido en **[!DNL Analytics]** aquí, no se le permite crear ni activar una actividad que use [!DNL Target] o [!DNL Customer Journey Analytics] como origen de informes. Debe cambiar la fuente de informes a **[!UICONTROL Seleccionar por actividad]**.
-* **[!DNL Adobe Customer Journey Analytics]**: si el origen de informes está establecido en **[!DNL Customer Journey Analytics]** aquí, no se le permite crear ni activar una actividad que use [!DNL Target] o [!DNL Analytics] como origen de informes. Debe cambiar la fuente de informes a **[!UICONTROL Seleccionar por actividad]**.
-* **Seleccionar por actividad**: si la fuente de informes está configurada en **[!UICONTROL Seleccionar por actividad]** aquí, puede crear y activar actividades que son compatibles con la fuente de informes seleccionada.
+  La prioridad se utiliza si se asignan varias actividades a la misma ubicación con el mismo público. Si se asignan dos o más actividades a una ubicación, se mostrará la actividad con la prioridad más alta.
 
-Al determinar la fuente de informes, tenga en cuenta la siguiente información:
+## Solución de informes {#solution}
 
-* **[!DNL Analytics]**: para obtener una matriz de actividades compatibles que usan [!DNL Analytics] como fuente de informes (A4T), consulte [Tipos de actividades compatibles](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA) en *Adobe Analytics como fuente de informes para Adobe Target (A4t)*.
+Establezca las opciones que determinan qué datos se utilizan para los resultados y los informes.
 
-  La creación y activación de la actividad [!UICONTROL Automated Personalization] (AP) están permitidas independientemente de la fuente de informes seleccionada. Las actividades de [!UICONTROL Automated Personalization] no se admiten cuando elige [Adobe Analytics como fuente de informes para Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
+Select usa el origen de informes para las actividades: [!DNL Target], [!DNL Adobe Analytics] o [!DNL Adobe Customer Journey Analytics]. También se puede seleccionar la fuente de informes por actividad en el flujo de trabajo guiado de tres partes al crear la actividad.
 
-  Aunque especifique [!DNL Analytics] como fuente de informes, [!DNL Target] se usa como fuente de informes para [!DNL Automated Personalization] actividades.
+La configuración de nivel de cuenta determina qué actividades se pueden crear y activar:
 
-* **[!DNL Customer Journey Analytics]**: para obtener una matriz de actividades compatibles que usan la creación de informes de [!DNL Target] en [!DNL Customer Journey Analytics], consulte [Tipos de actividades compatibles](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities) en la creación de informes de *[!DNL Target]en[!DNL Adobe Customer Journey Analytics]*.
+| Configuración de nivel de cuenta | Actividades que se pueden crear y activar |
+|---|---|
+| **[!DNL Adobe Target]** | Actividades que usan informes de [!DNL Target] |
+| **[!DNL Adobe Analytics]** | Actividades que usan informes de [!DNL Analytics] (A4T) |
+| **[!DNL Adobe Customer Journey Analytics]** | Actividades que usan informes de [!DNL Customer Journey Analytics] |
+| **[!UICONTROL Select por actividad]** | Cualquier actividad compatible con la fuente de informes seleccionada para ella |
 
-  La creación y activación de actividades de [!UICONTROL Automated Personalization] (AP) y [!UICONTROL Segmentación automática] están permitidas independientemente de la fuente de informes seleccionada en el nivel de cuenta. Estos tipos de actividades no se admiten cuando elige [Adobe Customer Journey Analytics como fuente de informes](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) para una actividad.
+Para usar una actividad con una fuente de informes diferente a la configuración de nivel de cuenta, cambia la configuración a **[!UICONTROL Select por actividad]**.
 
-  Incluso si especifica [!DNL Customer Journey Analytics] como su fuente de informes a nivel de cuenta, [!DNL Target] se usa como fuente de informes para [!DNL Automated Personalization] actividades.
+Algunos tipos de actividades tienen excepciones:
 
-  Las actividades [!UICONTROL Asignación automática] pueden usar [!DNL Customer Journey Analytics] como fuente de informes. Ver [Crear una actividad que usa [!DNL Customer Journey Analytics] como fuente de informes](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source) en los informes de *[!DNL Target]en[!DNL Adobe Customer Journey Analytics]*. Si especifica [!DNL Customer Journey Analytics] como fuente de informes para las actividades de [!UICONTROL Segmentación automática], [!DNL Target] o [!DNL Analytics] se pueden usar como fuente de informes.
+* **[!UICONTROL Automated Personalization]** (AP): la creación y la activación están permitidas independientemente de la fuente de informes seleccionada. No se admiten actividades AP cuando se elige [!DNL Analytics] ([Adobe Analytics como fuente de informes para Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)) o [!DNL Customer Journey Analytics] ([Adobe Customer Journey Analytics como fuente de informes](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)) para una actividad. Incluso cuando cualquiera de ellos se especifica como fuente de informes, [!DNL Target] se usa como fuente de informes para actividades AP.
+* **[!UICONTROL Segmentación automática]**: la creación y la activación están permitidas independientemente de la fuente de informes seleccionada en el nivel de cuenta. Las actividades de segmentación automática no son compatibles cuando [!DNL Customer Journey Analytics] se elige como fuente de informes para una actividad. Cuando [!DNL Customer Journey Analytics] se especifica como el origen de informes para las actividades de segmentación automática, [!DNL Target] o [!DNL Analytics] se pueden usar como el origen de informes.
+* **[!UICONTROL Asignación automática]**: estas actividades pueden usar [!DNL Customer Journey Analytics] como fuente de informes. Ver [Crear una actividad que use [!DNL Customer Journey Analytics] como fuente de informes](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source).
 
-## Zona horaria para informes
-
-Especifique la zona horaria que se utilizará para la creación de informes.
-
-## Moneda para informes
-
-Especifique la moneda que se utilizará en el informe.
-
-## IP que excluir de [!DNL Target] datos de informes
-
-Especifique las direcciones IP que desee excluir de los datos del sistema de informes. Por ejemplo, la exclusión de las direcciones internas de la compañía es una buena manera de garantizar que los datos de los informes reflejen las interacciones de los clientes en el sitio web.
-
-Escriba cada dirección IP en una línea nueva.
-
-## Mostrar el alza estimada en ingresos
-
-Puede elegir mostrar el alza estimada de ingresos si introduce un valor monetario para el objetivo. [!DNL Target] puede calcular el aumento de ingresos que obtendría si todos los usuarios vieran la experiencia ganadora. La característica de alza estimada está deshabilitada de manera predeterminada.
-
-Solo los usuarios administradores de [!DNL Experience Cloud] pueden habilitar o deshabilitar esta característica. Si se deshabilita el alza estimada, los campos correspondientes no aparecerán en la interfaz. Deshabilitar esta característica no genera pérdidas de datos, incluidos los datos usados para los cálculos. Los cálculos se basan en datos recopilados, independientemente de si la característica está habilitada o no.
-
-Para obtener información detallada, consulte [Calcular el alza de ingresos](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).
-
-## Habilitar prioridades ajustadas
-
-Permitir entradas numéricas para prioridades de entre 0 y 999.
-
-La interfaz de usuario y las opciones de Prioridad varían en función de la configuración. Puede usar la configuración heredada de bajo, medio o alto, o habilitar prioridades específicas de 0 a 999.
-
-La prioridad se utiliza si se asignan varias actividades a la misma ubicación con el mismo público. Si se asignan dos o más actividades a una ubicación, se mostrará la actividad con la prioridad más alta.
+Para obtener una matriz de las actividades compatibles, consulte [Tipos de actividades compatibles](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA) para [!DNL Analytics] (A4T) y [Tipos de actividades compatibles](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities) para [!DNL Customer Journey Analytics].
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

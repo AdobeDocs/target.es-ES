@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '1510'
-ht-degree: 68%
+source-wordcount: '1635'
+ht-degree: 47%
 ---
-# Introducción a [!DNL Target]
+# Introducción a [!DNL Target] {#intro-target}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Descubra qué es [!DNL Adobe Target], en qué se diferencian [!DNL Target Standard] y [!DNL Target Premium], y dónde encontrar el kit de bienvenida y los recursos de formación.
+
+>[!ENDSHADEBOX]
 
 
 >[!CONTEXTUALHELP]
@@ -107,68 +113,58 @@ ht-degree: 68%
 >abstract="Su rendimiento actual antes de que comience el experimento; el promedio de la rama de control. Siempre es obligatorio. En el caso de las métricas de porcentaje, se introduce como porcentaje: si el 5 % de los visitantes hace clic en Comprar hoy, introduzca un 5. Para las métricas de recuento, introduzca el valor decimal sin procesar."
 
 
-[!DNL Adobe Target], parte de [!DNL Adobe Experience Cloud], ofrece herramientas completas para personalizar las experiencias de los clientes en sitios web, sitios móviles, aplicaciones, medios sociales y otros canales digitales.
+[!DNL Adobe Target], parte de [!DNL Adobe Experience Cloud], proporciona herramientas para personalizar las experiencias de los clientes en sitios web, sitios móviles, aplicaciones, medios sociales y otros canales digitales. [!DNL Target] ayuda a maximizar los ingresos y se puede otorgar licencia a [!DNL Target Standard] o [!DNL Target Premium].
 
-[!DNL Target] ayuda a maximizar los ingresos y se puede otorgar licencia a [!DNL Target Standard] o [!DNL Target Premium].
+El diagrama siguiente resume las características de las dos licencias:
+
+![Información general sobre Adobe Target: las características de Target Standard y Target Premium](/help/main/c-intro/assets/target-overview.png)
 
 ## [!UICONTROL Target Standard] {#section_ACD5EFF17AAB4E979CBEFA0145CCD905}
 
-[!DNL Target Standard] es el front-end de [!DNL Adobe Target], lo que permite la creación visual y la administración de pruebas A/B y actividades de segmentación basadas en reglas. [!DNL Target] admite la inserción de código personalizado dentro y fuera del flujo de trabajo de [[!UICONTROL Compositor de experiencias visuales]](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC). [!DNL Target Standard] ofrece una estrategia de implementación simplificada para sus propiedades digitales, con una sola línea de código en cada página que administra toda la comunicación entre su sitio y [!DNL Target].
+[!DNL Target Standard] es el cliente de [!DNL Adobe Target]. Permite la creación y administración visual de pruebas A/B y actividades de segmentación basadas en reglas. [!DNL Target] admite la inserción de código personalizado dentro y fuera del flujo de trabajo de [**[!UICONTROL Compositor de experiencias visuales]**](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC). [!DNL Target Standard] ofrece una estrategia de implementación simplificada para sus propiedades digitales, con una sola línea de código en cada página que administra toda la comunicación entre su sitio y [!DNL Target].
 
-Las prácticas recomendadas del sector están integradas en [!DNL Target Standard], por lo que son adecuadas tanto para usuarios nuevos como experimentados. Puede compartir fácilmente datos y resultados y colaborar con los integrantes del equipo mediante [!DNL Adobe Experience Cloud].
+Las prácticas recomendadas del sector están integradas en [!DNL Target Standard], por lo que son adecuadas tanto para usuarios nuevos como experimentados. Puede compartir datos y resultados y colaborar con los integrantes del equipo mediante [!DNL Adobe Experience Cloud].
 
 ## [!DNL Target Premium] {#premium}
 
 [!BADGE Premium]{type=Positive}
 
-[!DNL Target Premium] es una oferta avanzada que requiere una licencia para agregar características avanzadas a [!DNL Target Standard]. Todos los [!DNL Target Premium] artículos de las guías de [!DNL Target] incluyen el distintivo [!UICONTROL Premium] en la parte superior de cada página o en línea cerca del texto afectado. El distintivo [!UICONTROL Premium] se puede seleccionar y contiene vínculos a esta sección.
+[!DNL Target Premium] es una oferta avanzada que requiere una licencia para agregar características avanzadas a [!DNL Target Standard]. Todos los [!DNL Target Premium] artículos de las guías de [!DNL Target] incluyen el distintivo **[!UICONTROL Premium]** en la parte superior de cada página o en línea cerca del texto afectado. El distintivo **[!UICONTROL Premium]** se puede seleccionar y contiene vínculos a esta sección.
 
-**[!DNL Target Premium]incluye las siguientes características:**
+[!DNL Target Premium] incluye las siguientes características:
 
-### [!UICONTROL Personalización automatizada]
+| Función | Detalles |
+|--- |--- |
+| [**[!UICONTROL Automated Personalization]**](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) (AP) | Utiliza algoritmos avanzados de aprendizaje automático para ofrecer experiencias personalizadas y mejorar las tasas de conversión para interacciones digitales. La API registra la actividad de los visitantes y crea perfiles para dirigir el contenido a visitantes similares. Rastrea las respuestas al contenido de individuos y poblaciones, y utiliza el modelado para segmentar automáticamente a cada visitante en función de todo lo que se sepa sobre ellos. La API está completamente automatizada y aprende continuamente con un análisis humano mínimo. Crea modelos que determinan qué productos es probable que interesen a un visitante, y recopila y almacena información en perfiles de visitantes. Varios algoritmos garantizan el mejor modelo para su sistema. |
+| [**[!UICONTROL Segmentación automática]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Utiliza aprendizaje automático avanzado para identificar experiencias de alto rendimiento definidas por expertos en marketing. A continuación, ofrece la experiencia más adaptada a cada visitante, en función de los perfiles de clientes individuales y del comportamiento de visitantes anteriores con perfiles similares. **[!UICONTROL Segmentación automática]** ayuda a personalizar el contenido y fomenta las conversiones. |
+| [**[!UICONTROL Recommendations]**](/help/main/c-recommendations/recommendations.md) | Actividades que muestran automáticamente productos o contenido que podría interesar a sus clientes, en función de la actividad previa del usuario. **[!UICONTROL Recommendations]** le ayuda a dirigir a los clientes hacia artículos relevantes que es posible que no conozcan de otra manera. Ver [ejemplos de recomendaciones](#recommendations-examples). |
+| [**[!UICONTROL Recomendaciones como oferta]**](/help/main/c-recommendations/recommendations-as-an-offer.md) | Le permite incluir recomendaciones dentro de las actividades de **[!UICONTROL Prueba A/B]**, **[!UICONTROL Asignación automática]**, **[!UICONTROL Segmentación automática]** y **[!UICONTROL Segmentación de experiencias]** (XT). Consulte [Recomendaciones como oferta](#recommendations-as-an-offer). |
+| [**[!UICONTROL Permisos de usuario de Enterprise]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#enterprise-permissions) | Permite crear diferentes proyectos y asignar diferentes permisos a un único usuario para cada proyecto. Consulte [Permisos de usuario de Enterprise](#enterprise-user-permissions). |
 
-[[!UICONTROL Automated Personalization]](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) (AP) usa algoritmos avanzados de aprendizaje automático para ofrecer experiencias personalizadas y mejorar las tasas de conversión para las interacciones digitales.
+### Ejemplos de Recommendations {#recommendations-examples}
 
-La API registra la actividad de los visitantes y crea perfiles para dirigir el contenido a visitantes similares. La API realiza un seguimiento de las respuestas al contenido de las personas y la población, utilizando un modelado sofisticado para dirigirse automáticamente a cada visitante en función de todo lo que se sepa sobre ellos.
+Una recomendación determina cómo se sugiere un producto a un cliente, según las actividades de ese cliente en el sitio. En la tabla siguiente se muestran ejemplos:
 
-La AP está completamente automatizada, aprende continuamente con un mínimo de análisis humano. Crea modelos para determinar qué productos probablemente interesen a un visitante, y recopila y almacena información en perfiles de visitantes. Varios algoritmos garantizan el mejor modelo para su sistema.
+| Objetivo | Recomendación |
+|--- |--- |
+| Anime a las personas que compran una mochila a que consideren la opción de comprar botas y bastones de senderismo. | Cree una recomendación que muestre artículos que a menudo se compran juntos, empleando el criterio “Otras personas que compraron esto también compraron aquello”. |
+| Aumente el tiempo que los visitantes emplean en su sitio multimedia mediante la recomendación de contenido de vídeo similar al que están viendo en ese momento. | Cree una recomendación que sugiera otros vídeos, empleando el criterio “Otras personas que vieron esto también vieron aquello”. |
+| Sugiera que los clientes que vieron información sobre planes de ahorro en su banco también lean información sobre cuentas de planes de pensiones. | Cree una recomendación que muestre otros productos que compraron otras personas después de ver un producto, sin mostrar el primer producto en las recomendaciones, empleando el criterio &quot;Otras personas que vieron esto también compraron&quot;. |
 
-### [!UICONTROL Segmentación automática]
+### Recomendaciones como oferta {#recommendations-as-an-offer}
 
-[Segmentación automática](/help/main/c-activities/auto-target/auto-target-to-optimize.md) utiliza aprendizaje automático avanzado para identificar experiencias de alto rendimiento definidas por expertos en marketing. A continuación, ofrece la experiencia más adaptada a cada visitante en función de los perfiles de clientes individuales y del comportamiento de visitantes anteriores con perfiles similares. [!UICONTROL Segmentación automática] ayuda a personalizar el contenido y fomenta las conversiones.
-
-### Recomendaciones
-
-Las actividades de [Recommendations](/help/main/c-recommendations/recommendations.md) muestran automáticamente productos o contenido que podría interesar a sus clientes, en función de la actividad previa del usuario. [!UICONTROL Recommendations] le ayuda a dirigir a los clientes hacia artículos relevantes que es posible que no conozcan de otra manera.
-
-Una recomendación determina cómo se sugiere un producto a un cliente, según las actividades de dicho cliente en el sitio. Por ejemplo:
-
-* Anime a las personas que compran una mochila a que consideren la opción de comprar botas y bastones de senderismo.
-
-  Cree una recomendación que muestre artículos que a menudo se compran juntos, empleando el criterio “Otras personas que compraron esto también compraron aquello”.
-
-* Incremente el tiempo que pasan los visitantes en su sitio de contenido multimedia recomendando contenido de vídeo parecido al que están viendo.
-
-  Cree una recomendación que sugiera otros vídeos, empleando el criterio “Otras personas que vieron esto también vieron aquello”.
-
-* Sugiera que los clientes que vieron información sobre planes de ahorro en su banco también lean información sobre cuentas de planes de pensiones.
-
-  Muestre otros productos que compraron otras personas después de ver un determinado producto, sin mostrar el primer producto en las recomendaciones, empleando el criterio “Otras personas que vieron esto también compraron”.
-
-### Recomendaciones como oferta
-
-[Recommendations como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md) le permite incluir recomendaciones dentro de las actividades de [!UICONTROL Prueba A/B], [!UICONTROL Asignación automática], [!UICONTROL Segmentación automática] y [!UICONTROL Segmentación de experiencias] (XT).
-
-Esta funcionalidad revela capacidades completamente nuevas, como:
+[**[!UICONTROL Recommendations como oferta]**](/help/main/c-recommendations/recommendations-as-an-offer.md) le permite incluir recomendaciones dentro de las actividades de **[!UICONTROL Prueba A/B]**, **[!UICONTROL Asignación automática]**, **[!UICONTROL Segmentación automática]** y **[!UICONTROL Segmentación de experiencias]** (XT). Proporciona las siguientes capacidades:
 
 * Recomendaciones de prueba y segmentación y contenido que no sea de recomendación dentro de la misma actividad.
-* Experimentar fácilmente con la colocación de recomendaciones en la página, incluido el orden de varias recomendaciones.
-* Insertar automáticamente tráfico a la experiencia de recomendaciones de mejor rendimiento usando [!UICONTROL Asignación automática].
-* Asigne de forma dinámica a los visitantes experiencias de recomendaciones adaptadas según su perfil con [!UICONTROL Segmentación automática].
+* Experimente con la colocación de recomendaciones en la página, incluido el orden de varias recomendaciones.
+* Insertar automáticamente tráfico a la experiencia de recomendaciones de mejor rendimiento usando **[!UICONTROL Asignación automática]**.
+* Asigne de forma dinámica a los visitantes experiencias de recomendaciones adaptadas según su perfil usando **[!UICONTROL Segmentación automática]**.
 
-### Permisos de usuario de Enterprise
+### Permisos de usuario de Enterprise {#enterprise-user-permissions}
 
-La funcionalidad [Permisos de usuarios empresariales](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#concept_E396B16FA2024ADBA27BC056138F9838) permite crear diferentes proyectos (denominados Perfiles de productos en [!DNL Adobe Admin Console for Enterprise]). [!UICONTROL Permisos de usuario de Enterprise] le permiten asignar a un único usuario diferentes permisos que dictan sus derechos de acceso a cada proyecto. Estos proyectos independientes pueden compararse con el modo en el que funcionan los grupos de informes en [!DNL Adobe Analytics]. Cada proyecto tiene usuarios específicos con funciones específicas que se aplican a un conjunto de propiedades. El resultado es que los clientes pueden restringir el acceso de visualización, edición, aprobación y publicación a sus usuarios. Puede restringir los permisos a los usuarios según la región, el entorno (dev/stage/prod), el canal u otros criterios personalizados.
+[**[!UICONTROL Permisos de usuario de Enterprise]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#enterprise-permissions) le permite crear diferentes proyectos (llamados &quot;perfiles de producto&quot; en [!DNL Adobe Admin Console for Enterprise]). Puede asignar diferentes permisos a un único usuario para definir los derechos de acceso de ese usuario para cada proyecto.
+
+Estos proyectos se pueden comparar con el modo en que funcionan los grupos de informes en [!DNL Adobe Analytics]. Cada proyecto tiene usuarios específicos con funciones específicas que se aplican a un conjunto de propiedades. Como resultado, puede restringir el acceso de visualización, edición, aprobación y publicación de los usuarios. Puede restringir los permisos a los usuarios según la región, el entorno (dev/stage/prod), el canal u otros criterios personalizados.
 
 ## Funciones de Beta {#beta}
 
@@ -182,27 +178,26 @@ Los artículos de [!DNL Target] guías que describen las características de Bet
 
 >[!IMPORTANT]
 >
->[!DNL Recommendations Classic] es un producto heredado y del que ya no se ofrece licencia a los nuevos clientes. Para obtener la mejor experiencia con [!DNL Recommendations], actualice a las actividades de [!DNL Recommendations] disponibles en [!DNL Adobe Target Premium] y descritas anteriormente.
+>[!DNL Recommendations Classic] es un producto heredado y del que ya no se ofrece licencia a los nuevos clientes. Para obtener la mejor experiencia de [!DNL Recommendations], actualice a las actividades de [!DNL Recommendations] disponibles en [!DNL Adobe Target Premium], tal como se describe en la sección [Target Premium](#premium).
 
-[!DNL Recommendations Classic] muestra automáticamente productos o contenido que podrían interesar a sus clientes en función de la actividad previa del usuario en el sitio web. Recommendations le ayuda a dirigir a los clientes hacia artículos que de otra manera no conocerían, algo que mejora las ventas generadas en el sitio web.
+[!DNL Recommendations Classic] muestra automáticamente productos o contenido que podría interesar a sus clientes, en función de la actividad previa del usuario en el sitio web. Recommendations le ayuda a dirigir a los clientes hacia artículos que es posible que no conozcan de otra manera, lo que mejora las ventas generadas en el sitio web.
 
 Para obtener más información, consulte la [documentación de Recommendations Classic](/help/main/assets/adobe-recommendations-classic.pdf).
 
 ## Experience League: Kit de bienvenida de Adobe [!DNL Target] {#kit}
 
-Cree su propio programa de optimización y personalización en [!DNL Adobe Target] con este kit de bienvenida. El kit de bienvenida incluye información, herramientas y recursos clave para ayudarle a prepararse para su primera actividad de [!DNL Target] y lanzarla. El kit incluye ideas para obtener ganancias rápidas a corto plazo, así como estrategias de optimización a largo plazo.
+Cree su programa de optimización y personalización en [!DNL Adobe Target] con el kit de bienvenida. El kit de bienvenida incluye información, herramientas y recursos clave para ayudarle a prepararse para su primera actividad de [!DNL Target] y a iniciarla, así como ideas para obtener ganancias rápidas a corto plazo y estrategias de optimización a largo plazo.
 
 [Kit de bienvenida de Adobe Target](/help/main/c-intro/target-welcome-kit.md)
 
 ## Vídeo de formación: Tipos de actividades (9:03) ![Distintivo de información general](/help/main/assets/overview.png)
 
-En el siguiente vídeo, se describen los tipos de actividades disponibles en [!DNL Target Standard/Premium] y cómo el flujo de trabajo guiado de tres pasos de [!DNL Target] puede ayudarle a lograr los objetivos de su sitio.
+En el siguiente vídeo, se describen los tipos de actividades disponibles en [!DNL Target Standard/Premium] y cómo el flujo de trabajo guiado de tres pasos de [!DNL Target] puede ayudarle a lograr los objetivos de su sitio. Después de ver el vídeo, puede:
 
-* Describe los tipos de actividades incluidas en [!DNL Adobe Target]
-* Seleccionar el tipo de actividad adecuado para lograr los objetivos
-* Describir el flujo de trabajo guiado de tres pasos que sirve para todos los tipos de actividad
+* Describir los tipos de actividades incluidas en [!DNL Adobe Target].
+* Select utiliza el tipo de actividad adecuado para lograr sus objetivos.
+* Describa el flujo de trabajo guiado de tres pasos que se aplica a todos los tipos de actividades.
 
->[!VIDEO](https://video.tv.adobe.com/v/30103?captions=spa)
-
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '502'
+source-wordcount: '498'
 ht-degree: 2%
 ---
 # Trabajo con atributos de varios valores {#multi-value-attributes}
@@ -44,7 +44,7 @@ Para controlar las recomendaciones en estos casos, se pueden pasar datos de vari
 
 Para permitir que [!DNL Recommendations] identifique datos de varios valores, deben enviarse como una matriz JSON.
 
-Para un parámetro de varios valores en JavaScript (`targetPageParams`), consulte [Implementación de atributos de varios valores](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14) en *Atributos de entidad personalizados*.
+Para un parámetro de varios valores en JavaScript (`targetPageParams`), vea [Implementación de atributos de varios valores](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14).
 
 En un archivo CSV, se envía un atributo de entidad de varios valores como una matriz JSON en la celda del atributo, como en el siguiente ejemplo.
 

@@ -2,7 +2,7 @@
 keywords: Recommendations;algoritmos de Recommendations;actividad de Recommendations;Recommendations Classic
 description: Revise la información para comprender las diferencias entre las actividades heredadas de Recommendations Classic y las de Recommendations en [!DNL Target] Premium.
 title: ¿Cuál es la diferencia entre Recommendations Classic y Recommendations en [!DNL Target] Premium?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -57,7 +57,7 @@ La actividad [!DNL Recommendations] en [!DNL Target] mejora con respecto a [!DNL
 
 ## Recomendaciones como oferta {#recs-as-offer}
 
-Las recomendaciones se pueden incluir dentro de la [!UICONTROL prueba A/B] (incluidas las actividades de [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática]) y [!UICONTROL Segmentación de experiencias] (XT). Esto permite, entre otras capacidades, probar y segmentar contenido de recomendaciones y no recomendaciones dentro de la misma actividad. Para obtener más información, consulte [Recomendaciones como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md).
+Las recomendaciones se pueden incluir dentro de la **[!UICONTROL prueba A/B]** (incluidas las actividades de **[!UICONTROL Asignación automática]** y **[!UICONTROL Segmentación automática]**) y **[!UICONTROL Segmentación de experiencias]** (XT). Esto permite, entre otras capacidades, probar y segmentar contenido de recomendaciones y no recomendaciones dentro de la misma actividad. Para obtener más información, consulte [Recomendaciones como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
 ## Criterios {#criteria-comparison}
 
@@ -74,7 +74,7 @@ Para obtener más información sobre el uso y la creación de criterios, consult
 El flujo de trabajo [!DNL Recommendations] se ha simplificado. En lugar de formularios complicados, un flujo de trabajo visual le guiará por los siguientes pasos:
 
 1. Seleccionar el criterio.
-1. Seleccione un [diseño](/help/main/c-recommendations/c-design-overview/create-design.md#create-design) preconfigurado.
+1. Select tiene un [diseño](/help/main/c-recommendations/c-design-overview/create-design.md#create-design) preconfigurado.
 1. Obtener una vista previa de las recomendaciones resultantes.
 
 ## Vista previa {#visual-preview}

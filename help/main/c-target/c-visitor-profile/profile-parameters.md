@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2523'
-ht-degree: 86%
+source-wordcount: '2513'
+ht-degree: 87%
 ---
 # Atributos de perfil
 
@@ -51,7 +51,7 @@ Para configurar atributos de perfil:
 
    | Tipo de parámetro | Descripción |
    |--- |--- |
-   | mbox | Se pasan directamente a través del código de la página cuando el mBox se crea. Consulte [Pasar parámetros a un mbox global](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=es){target=_blank} en *Target Developer Guide*.<P>**Nota**: [!DNL Target] tiene un límite de 50 atributos de perfil únicos por llamada de mbox. Si necesita pasar más de 50 atributos de perfil a [!DNL Target], puede hacerlo por medio del método [!UICONTROL API de actualización de perfil]. Para obtener más información, consulte [Actualizar perfiles](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=es){target=_blank} en la *Guía para desarrolladores de Target*. |
+   | mbox | Se pasan directamente a través del código de la página cuando el mBox se crea. Ver [Pasar parámetros a un mbox global](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=es){target=_blank}.<P>**Nota**: [!DNL Target] tiene un límite de 50 atributos de perfil únicos por llamada de mbox. Si necesita pasar más de 50 atributos de perfil a [!DNL Target], puede hacerlo por medio del método **[!UICONTROL API de actualización de perfil]**. Para obtener más información, consulte [Actualizar perfiles](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=es){target=_blank}. |
    | Perfil | Definido directamente con un fragmento de código de JavaScript. Estos extractos pueden almacenar totales acumulados, como, por ejemplo, el importe total que un consumidor ha gastado, y se ejecutan en cada solicitud de mbox. Consulte *Atributos de script de perfil* a continuación. |
 
 ## Atributos de script de perfil {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -64,13 +64,13 @@ Los scripts de perfil no son lo mismo que los parámetros de perfil. Los paráme
 
 ## Creación de scripts de perfil {#section_CB02F8B97CAF407DA84F7591A7504810}
 
-Los scripts de perfil están disponibles en la ficha [!UICONTROL Audiencias] de la interfaz [!DNL Target].
+Los scripts de perfil están disponibles en la ficha **[!UICONTROL Audiencias]** de la interfaz [!DNL Target].
 
 Para agregar un script de perfil, haga clic en la ficha **[!UICONTROL Scripts de perfil]**, **[!UICONTROL Crear script]**, y luego escriba el script.
 
 O
 
-Para copiar un script de perfil existente, en la lista [!UICONTROL Scripts de perfil], haga clic en el icono de puntos suspensivos del script deseado y, a continuación, haga clic en **[!UICONTROL Duplicar]**.
+Para copiar un script de perfil existente, en la lista **[!UICONTROL Scripts de perfil]**, haga clic en el icono de puntos suspensivos del script deseado y, a continuación, haga clic en **[!UICONTROL Duplicar]**.
 
 Luego puede editar el público para crear otra parecida.
 
@@ -103,9 +103,9 @@ Tenga en cuenta lo siguiente:
 
 Puede ver tarjetas emergentes con información sobre scripts de perfil similares a las tarjetas de información de ofertas. Estas tarjetas le permiten ver la lista de actividades que hacen referencia al script de perfil seleccionado, además de otros metadatos útiles.
 
-Por ejemplo, para acceder a la siguiente tarjeta de información de script de perfil, haga clic en el icono [!UICONTROL Información] para el script de perfil deseado de la lista ([!UICONTROL Audiencias] > [!UICONTROL Scripts de perfil]).
+Por ejemplo, para acceder a la siguiente tarjeta de información de script de perfil, haga clic en el icono **[!UICONTROL Información]** para el script de perfil deseado de la lista (**[!UICONTROL Audiencias]** > **[!UICONTROL Scripts de perfil]**).
 
-La ficha [!UICONTROL Información de script] contiene la siguiente información: Nombre, descripción y código de script.
+La ficha **[!UICONTROL Información de script]** contiene la siguiente información: Nombre, descripción y código de script.
 
 ![Tarjeta de información de script de perfil](assets/profile_script_info_card.png)
 
@@ -115,9 +115,9 @@ Haga clic en **[!UICONTROL Ver detalles completos]** para ver las audiencias y a
 
 >[!NOTE]
 >
->La ficha [!UICONTROL Uso de scripts] no muestra las actividades que hacen referencia al script de perfil seleccionado en las situaciones siguientes:
+>La ficha **[!UICONTROL Uso de scripts]** no muestra las actividades que hacen referencia al script de perfil seleccionado en las situaciones siguientes:
 >
-> * La actividad está en estado [!UICONTROL Borrador].
+> * La actividad está en estado **[!UICONTROL Borrador]**.
 > * El contenido u oferta utilizado en la actividad emplea variables de script (una oferta en línea dentro de la actividad o una oferta de la biblioteca de ofertas).
 
 ## Target deshabilita los scripts de perfil en determinadas situaciones {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
@@ -182,7 +182,7 @@ Se pueden utilizar los métodos siguientes para depurar scripts de perfil:
 
 * **Utilice la herramienta de depuración mboxTrace para depurar scripts de perfil.**
 
-  Este método requiere un token de autorización que puede generarse haciendo clic en **[!UICONTROL Target]** > **[!UICONTROL Administración]** > **[!UICONTROL Implementación]** > **[!UICONTROL Generar token de autorización]** en la sección [!UICONTROL Herramientas de depuración].
+  Este método requiere un token de autorización que puede generarse haciendo clic en **[!UICONTROL Target]** > **[!UICONTROL Administración]** > **[!UICONTROL Implementación]** > **[!UICONTROL Generar token de autorización]** en la sección **[!UICONTROL Herramientas de depuración]**.
 
   A continuación, agregue estos dos parámetros a la URL de su página después de “?”: `mboxTrace=window&authorization=YOURTOKEN`.
 
@@ -303,6 +303,6 @@ En este vídeo se explica cómo usar y crear scripts de perfil.
 * Usar el menú Token disponible para acceder a las opciones disponibles
 * Habilitar y deshabilitar scripts de perfil
 
->[!VIDEO](https://video.tv.adobe.com/v/3507910?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17394)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

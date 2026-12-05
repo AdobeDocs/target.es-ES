@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 26%
@@ -33,7 +33,7 @@ Por ejemplo, con la [función de audiencias combinadas ad hoc](/help/main/c-targ
 
    ![imagen target_timeframe_dialog](assets/target_timeframe_dialog.png)
 
-1. Especifique las fechas y horas de [!UICONTROL Inicio] y [!UICONTROL Finalización] para la audiencia.
+1. Especifique las fechas y horas de **[!UICONTROL Inicio]** y **[!UICONTROL Finalización]** para la audiencia.
 
    Deje en blanco la fecha de inicio para empezar a dirigirse a su audiencia siguiendo la programación de la actividad. Deje en blanco la fecha de fin para continuar dirigiéndose a su audiencia hasta la fecha y hora de fin de la actividad.
 
@@ -51,13 +51,13 @@ Por ejemplo, con la [función de audiencias combinadas ad hoc](/help/main/c-targ
 
    ![División por semana y día](assets/week_and_day_parting.png)
 
-   Puede usar las opciones de [!UICONTROL Frecuencia], por ejemplo, para mostrar la opción &quot;Chatear ahora&quot; a los visitantes solo durante los días y las horas laborables de su centro de llamadas.
+   Puede usar las opciones de **[!UICONTROL Frecuencia]**, por ejemplo, para mostrar la opción &quot;Chatear ahora&quot; a los visitantes solo durante los días y las horas laborables de su centro de llamadas.
 
    Seleccione uno o varios días de la semana y luego defina las horas de inicio y fin. Haga clic en **[!UICONTROL Agregar frecuencia]** para especificar patrones adicionales, como desee.
 
    >[!NOTE]
    >
-   >La zona horaria de [!UICONTROL División por semana y día] aparece como GMT +/- NN:NN, donde NN:NN es la diferencia con respecto a la zona GMT. Refleja la zona horaria de la cuenta, no la del visitante. Por ejemplo, la zona horaria de California para el horario de verano del Pacífico sería GMT -07:00.
+   >La zona horaria de **[!UICONTROL División por semana y día]** aparece como GMT +/- NN:NN, donde NN:NN es la diferencia con respecto a la zona GMT. Refleja la zona horaria de la cuenta, no la del visitante. Por ejemplo, la zona horaria de California para el horario de verano del Pacífico sería GMT -07:00.
 
 1. (Opcional) Configure reglas adicionales para la audiencia.
 
@@ -72,6 +72,6 @@ Este vídeo contiene información sobre el uso de las categorías de audiencias.
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

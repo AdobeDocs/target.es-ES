@@ -2,7 +2,7 @@
 keywords: solución de problemas;preguntas más frecuentes;FAQ;recomendaciones;caracteres especiales;ponderación de atributos;similitud de contenido
 description: Vea una lista de preguntas frecuentes y sus respuestas acerca de [!DNL Target Recommendations] actividades.
 title: ¿Dónde puedo encontrar preguntas y respuestas acerca de [!DNL Recommendations]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate
@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ ¿Se muestran los objetos de [!DNL Recommendations] creados mediante la API en la interfaz de usuario de [!DNL Target]?
 
-Sí. Los objetos de [!UICONTROL Recommendations] (**[!UICONTROL Criterios]**, **[!UICONTROL Diseños]**, **[!UICONTROL Colecciones]** y **[!UICONTROL Exclusiones]**) creados mediante la API están disponibles en la interfaz de usuario y se pueden editar mediante la API o la interfaz de usuario de [!DNL Target].
+Sí. Los objetos de **[!UICONTROL Recommendations]** (**[!UICONTROL Criterios]**, **[!UICONTROL Diseños]**, **[!UICONTROL Colecciones]** y **[!UICONTROL Exclusiones]**) creados mediante la API están disponibles en la interfaz de usuario y se pueden editar mediante la API o la interfaz de usuario de [!DNL Target].
 
 +++
 
@@ -61,7 +61,7 @@ Se puede intentar realizar una sola llamada con 50 000 productos. Si la llamada 
 
 No hay un límite estricto en el número de filas o en el tamaño del archivo para la carga de un archivo CSV de fuente. Como práctica recomendada, Adobe recomienda limitar el archivo CSV a 1 GB para evitar errores durante la carga. Lo ideal es que un archivo que supere 1 GB se divida en varios archivos de fuentes.
 
-El número máximo de columnas de atributos personalizados es 100 y los atributos personalizados están limitados a 4096 caracteres. Hay otros límites en la longitud de las columnas requeridas disponibles en la página Limitaciones de [[!DNL Target] &#x200B;](/help/main/r-troubleshooting-target/target-limits.md).
+El número máximo de columnas de atributos personalizados es 100 y los atributos personalizados están limitados a 4096 caracteres. Hay otros límites en la longitud de las columnas requeridas disponibles en la página Limitaciones de [[!DNL Target] ](/help/main/r-troubleshooting-target/target-limits.md).
 
 +++
 
@@ -158,14 +158,14 @@ Si el visitante no tiene dos sesiones activas a la vez, los artículos vistos re
 
 Los criterios disponibles dependen de la categoría actual. Cuando se crean ofertas de recomendaciones, el selector de algoritmo muestra criterios basados en el ID de categoría. Si la ubicación donde se aplican los criterios no contiene el ID de categoría, determinados criterios no están disponibles en el selector de algoritmo. Si se utiliza una ubicación en la que el ID de categoría está presente en el mbox, el selector de criterios contendrá todos los criterios aplicables.
 
-[!DNL Target] tiene un valor de [Filtrar los criterios no compatibles](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=es){target=_blank} que controla el filtrado inteligente del selector de algoritmo. Para obtener acceso al valor **[!UICONTROL Filtrar los criterios no compatibles]**, haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Recommendations]**.
+[!DNL Target] tiene un valor de [Filtrar los criterios no compatibles](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} que controla el filtrado inteligente del selector de algoritmo. Para obtener acceso al valor **[!UICONTROL Filtrar los criterios no compatibles]**, haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Recommendations]**.
 
 ![Página de configuración de Recommendations con la opción Filtrar los criterios no compatibles resaltada](assets/recs_settings_filter.png)
 
 * Si el ajuste **[!UICONTROL Filtrar los criterios no compatibles]** no está habilitado, [!DNL Target] no filtra los algoritmos en el selector de algoritmos y se muestran todos ellos.
-* Si la configuración está habilitada, en las actividades [!UICONTROL Compositor de experiencias visuales] (VEC), [!DNL Target] lee entityId y el ID de categoría de la ubicación seleccionada. A continuación, muestra algoritmos basados en `currentItem|currentCategory`, si los valores respectivos están presentes en esa ubicación. Como resultado, solo los algoritmos compatibles con la ubicación seleccionada se muestran en el selector de algoritmos de forma predeterminada. Los algoritmos no compatibles se pueden seguir viendo desactivando la casilla de verificación **[!UICONTROL Compatible]** al seleccionar los criterios.
+* Si la configuración está habilitada, en las actividades **[!UICONTROL Compositor de experiencias visuales]** (VEC), [!DNL Target] lee entityId y el ID de categoría de la ubicación seleccionada. A continuación, muestra algoritmos basados en `currentItem|currentCategory`, si los valores respectivos están presentes en esa ubicación. Como resultado, solo los algoritmos compatibles con la ubicación seleccionada se muestran en el selector de algoritmos de forma predeterminada. Los algoritmos no compatibles se pueden seguir viendo desactivando la casilla de verificación **[!UICONTROL Compatible]** al seleccionar los criterios.
 
-  ![Seleccione la pantalla Criterios con la casilla Compatible resaltada](assets/compatible_checkbox.png)
+  ![Pantalla de criterios de Select con la casilla de verificación Compatible resaltada](assets/compatible_checkbox.png)
 
 [!DNL Target] no muestra la casilla de verificación **[!UICONTROL Compatible]** en los siguientes casos especiales:
 
@@ -176,7 +176,7 @@ Los criterios disponibles dependen de la categoría actual. Cuando se crean ofer
 
 >[!NOTE]
 >
->El ajuste **[!UICONTROL Filtrar los criterios no compatibles]** se aplica solo a las actividades creadas en el [!UICONTROL Compositor de experiencias visuales] (VEC). Esta configuración no se aplica a las actividades creadas en **[!UICONTROL Compositor de experiencias basadas en formularios]**, porque [!DNL Target] no tiene contexto de ubicación.
+>El ajuste **[!UICONTROL Filtrar los criterios no compatibles]** se aplica solo a las actividades creadas en el **[!UICONTROL Compositor de experiencias visuales]** (VEC). Esta configuración no se aplica a las actividades creadas en **[!UICONTROL Compositor de experiencias basadas en formularios]**, porque [!DNL Target] no tiene contexto de ubicación.
 
 +++
 
@@ -351,7 +351,7 @@ Este error suele producirse cuando la actividad tiene un conjunto de resultados 
 
 ## Problemas conocidos {#known-issues}
 
-Los siguientes son problemas conocidos de las actividades [!UICONTROL Recommendations]:
+Los siguientes son problemas conocidos de las actividades **[!UICONTROL Recommendations]**:
 
 * Cuando [!DNL Target] devuelve una oferta JSON con `getOffer()`, devuelve un tipo de JSON. Sin embargo, un diseño JSON [!DNL Recommendations] devuelve un tipo de HTML.
 * Las entidades caducadas caducan correctamente después de 60 días de no recibir actualizaciones a través de una fuente o la API. Sin embargo, las entidades caducadas no se quitan del índice **[!UICONTROL Búsqueda en el catálogo]** después de la caducidad. Las entidades eliminadas a través de una fuente o la API tampoco se eliminan actualmente del índice **[!UICONTROL Búsqueda en el catálogo]**. (IRI-857)

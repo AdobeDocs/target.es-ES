@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -29,23 +29,23 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Aprenda a abrir el [!UICONTROL Compositor de experiencias visuales] (VEC), editar experiencias y administrar la carga de páginas.
+**En esta página:** Aprenda a abrir el **[!UICONTROL Compositor de experiencias visuales]** (VEC), editar experiencias y administrar la carga de páginas.
 
 >[!ENDSHADEBOX]
 
-El [!UICONTROL Compositor de experiencias visuales] (VEC) de [!DNL Adobe Target] es un editor de WYSIWYG que permite crear y probar experiencias personalizadas directamente en sitios web y páginas web móviles, sin necesidad de editar código.
+El **[!UICONTROL Compositor de experiencias visuales]** (VEC) de [!DNL Adobe Target] es un editor de WYSIWYG que permite crear y probar experiencias personalizadas directamente en sitios web y páginas web móviles, sin necesidad de editar código.
 
 Las experiencias y ofertas para actividades [!DNL Target] se crean arrastrando y soltando elementos, intercambiando contenido y cambiando diseños de página. El compositor también proporciona opciones para editar HTML y JavaScript.
 
 ## Requisitos del explorador {#browser-requirements}
 
-[!DNL Safari] es compatible con la interfaz [!DNL Adobe Target]. Se pueden crear actividades basadas en formularios en [!DNL Safari] con todas las funciones, excepto el VEC y el [!UICONTROL Compositor de experiencias mejorado] (EEC). Si el VEC se abre en [!DNL Safari], una superposición solicitará al usuario que cambie a [!DNL Google Chrome] para editar experiencias.
+[!DNL Safari] es compatible con la interfaz [!DNL Adobe Target]. Se pueden crear actividades basadas en formularios en [!DNL Safari] con todas las funciones, excepto el VEC y el **[!UICONTROL Compositor de experiencias mejorado]** (EEC). Si el VEC se abre en [!DNL Safari], una superposición solicitará al usuario que cambie a [!DNL Google Chrome] para editar experiencias.
 
 Los exploradores como [!DNL Firefox] pueden bloquear las páginas que contienen contenido mixto, como una página no segura dentro de un sitio seguro, y evitar que se muestren en el VEC. Si una página no se muestra, haga clic en el icono situado junto a la dirección URL en la barra de direcciones del explorador y, a continuación, haga clic en **[!UICONTROL Deshabilitar la protección en esta página]**. Este problema no afecta a cómo se muestran las páginas a los visitantes del sitio.
 
 ## Abra el VEC. {#open-the-vec}
 
-Para establecer la página que se abre de forma predeterminada en el VEC, escriba una URL predeterminada de [!UICONTROL Compositor de experiencias visuales] en la pestaña [!DNL Target] **[!UICONTROL Administración]** > **[!UICONTROL Compositor de experiencias visuales]**. Si no se establece ninguna dirección URL predeterminada, el VEC se abre con una página en blanco en la que se puede especificar una dirección URL.
+Para establecer la página que se abre de forma predeterminada en el VEC, escriba una URL predeterminada de **[!UICONTROL Compositor de experiencias visuales]** en la pestaña [!DNL Target] **[!UICONTROL Administración]** > **[!UICONTROL Compositor de experiencias visuales]**. Si no se establece ninguna dirección URL predeterminada, el VEC se abre con una página en blanco en la que se puede especificar una dirección URL.
 
 ![Página de administración con la ficha Compositor de experiencias visuales resaltada, que muestra la URL predeterminada, el Compositor de experiencias mejorado y la configuración Cargar contenido mixto](/help/main/c-experiences/c-visual-experience-composer/assets/vec-highlight-refresh.png)
 
@@ -57,7 +57,7 @@ Las pestañas del carril **[!UICONTROL Experiencias]** muestran cómo se muestra
 
 ![Cambie el nombre del cuadro de diálogo de la experiencia con el nombre Vínculo a Inicio primero, abierto desde el icono de cambio de nombre de la experiencia B](/help/main/c-experiences/c-visual-experience-composer/assets/rename_exp.png)
 
-### Selección y modificación de elementos {#select-and-modify-elements}
+### Select y modificar elementos {#select-and-modify-elements}
 
 Al mover el cursor sobre la página, se resaltan elementos individuales con un cuadro contextual. Al hacer clic en un elemento resaltado, se muestran las opciones de edición para ese tipo de elemento. Por ejemplo, si selecciona una imagen y hace clic en **[!UICONTROL Cambiar oferta de imagen]**, la reemplazará y si selecciona un botón podrá cambiar el color del texto.
 
@@ -105,7 +105,7 @@ Cancelar la carga de la página en el VEC permite editar la actividad sin espera
 * Corrija una URL de página introducida incorrectamente
 * Habilitar o deshabilitar JavaScript antes de cargar la página en el VEC
 * Agregar reglas de prueba de plantilla a los criterios **[!UICONTROL Entrega de página]**
-* Omitir la opción global [!UICONTROL Compositor de experiencias mejorado] (EEC) al cargar una página a través de EEC o en modo de solo iframe
+* Omitir la opción global **[!UICONTROL Compositor de experiencias mejorado]** (EEC) al cargar una página a través de EEC o en modo de solo iframe
 
 Una vez cancelada la carga de la página, es posible cambiar entre experiencias en la actividad sin esperar a que se cargue la página. Haga clic en **[!UICONTROL Recargar]** para volver a mostrar la página en el VEC.
 

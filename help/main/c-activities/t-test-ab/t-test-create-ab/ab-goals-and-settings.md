@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -44,7 +44,7 @@ En la página **[!UICONTROL Objetivos y configuración]** de [!DNL Adobe Target]
 
 La configuración disponible depende de si usa Target o [Analytics como fuente de informes](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
 
-La misma configuración se aplica a las actividades [!UICONTROL Segmentación de experiencias] (XT) y [!UICONTROL Prueba multivariada] (MVT), excepto a la [Metodología estadística](#section_statistical-methodology), que solo está disponible para actividades A/B.
+La misma configuración se aplica a las actividades **[!UICONTROL Segmentación de experiencias]** (XT) y **[!UICONTROL Prueba multivariada]** (MVT), excepto a la [Metodología estadística](#section_statistical-methodology), que solo está disponible para actividades A/B.
 
 * [Configuración de actividades](#section_DCBDC354261F420EBD4B43EA34947BAC): objetivo, prioridad y duración
 * [Configuración de informes](#section_13119392051044FBA6387D9B3B1C43CF): fuente de informes, métrica de objetivo, métricas adicionales y audiencias

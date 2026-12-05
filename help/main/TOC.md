@@ -3,10 +3,10 @@ user-guide-title: Guía para profesionales de Adobe Target Business
 breadcrumb-title: Guía de Target
 user-guide-description: Descubra cómo personalizar las experiencias de los clientes en sitios web, aplicaciones y canales sociales para aumentar los ingresos.
 feature-set: Target
-source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 71%
+source-wordcount: '1324'
+ht-degree: 70%
 ---
 
 # Guía para profesionales de Adobe Target Business {#using}
@@ -25,27 +25,29 @@ ht-degree: 71%
     + [2024](r-release-notes/release-notes-for-previous-releases-2024.md)
 + Primeros pasos {#introduction}
   + [Introducción a Target](c-intro/intro.md)
-  + [Acceder a Target desde Adobe Experience Cloud](c-intro/target-access-from-mac.md)
-  + [Conceptos clave de Target](c-intro/target-key-concepts.md)
-  + [Información sobre la interfaz de usuario de Target](/help/main/c-intro/understand-the-target-ui.md)
-  + [Preguntas frecuentes sobre actualización de IU de Target](/help/main/c-intro/updated-ui-faq.md)
-  + [Aptitudes de compañero para Adobe Target](c-intro/coworker-skills.md)
-  + Kit de bienvenida de Adobe Target {#welcome}
-    + [Introducción al kit de bienvenida de Target](/help/main/c-intro/target-welcome-kit.md)
-    + [Capítulo 1: Introducción](/help/main/c-intro/target-welcome-kit-1.md)
-    + [Capítulo 2: Generalidades de Target](/help/main/c-intro/target-welcome-kit-2.md)
-    + [Capítulo 3: Desarrollo de las ideas de prueba y personalización](/help/main/c-intro/target-welcome-kit-3.md)
-    + [Capítulo 4: Sugerencias sobre el uso de Target](/help/main/c-intro/target-welcome-kit-4.md)
-    + [Capítulo 5: Inspiración para pruebas y actividades de personalización](/help/main/c-intro/target-welcome-kit-5.md)
-    + [Capítulo 6: Dificultades fáciles de evitar](/help/main/c-intro/target-welcome-kit-6.md)
-    + [Capítulo 7: Crear y ejecutar la primera actividad de Target](/help/main/c-intro/target-welcome-kit-7.md)
-    + [Capítulo 8: Comunicación de los resultados de las actividades](/help/main/c-intro/target-welcome-kit-8.md)
-    + [Capítulo 9: Pasos siguientes y recursos](/help/main/c-intro/target-welcome-kit-9.md)
-  + [Glosario](c-intro/glossary.md)
-  + [Cómo funciona Target](c-intro/how-target-works.md)
-  + [Capacitación y certificación](c-intro/training-and-certification.md)
-  + [Vídeos de capacitación para Target Standard y Premium](c-intro/target-standard-premium-training-videos.md)
-  + [Preguntas más frecuentes sobre la optimización y personalización de Target](c-intro/cmp-target-standard-cheatsheet.md)
+  + Comprender Target {#understand}
+    + [Conceptos clave de Target](c-intro/target-key-concepts.md)
+    + [Cómo funciona Target](c-intro/how-target-works.md)
+    + [Información sobre la interfaz de usuario de Target](/help/main/c-intro/understand-the-target-ui.md)
+    + {hide-from-toc}[Preguntas frecuentes sobre la actualización de IU de Target](/help/main/c-intro/updated-ui-faq.md)
+    + [Glosario](c-intro/glossary.md)
+  + Introducción {#get-started}
+    + [Acceder a Target desde Adobe Experience Cloud](c-intro/target-access-from-mac.md)
+    + [Aptitudes de compañero para Adobe Target](c-intro/coworker-skills.md)
+    + Kit de bienvenida de Adobe Target {#welcome}
+      + [Introducción al kit de bienvenida de Target](/help/main/c-intro/target-welcome-kit.md)
+      + [Capítulo 1: Introducción](/help/main/c-intro/target-welcome-kit-1.md)
+      + [Capítulo 2: Generalidades de Target](/help/main/c-intro/target-welcome-kit-2.md)
+      + [Capítulo 3: Desarrollo de las ideas de prueba y personalización](/help/main/c-intro/target-welcome-kit-3.md)
+      + [Capítulo 4: Sugerencias sobre el uso de Target](/help/main/c-intro/target-welcome-kit-4.md)
+      + [Capítulo 5: Inspiración para pruebas y actividades de personalización](/help/main/c-intro/target-welcome-kit-5.md)
+      + [Capítulo 6: Dificultades evitables](/help/main/c-intro/target-welcome-kit-6.md)
+      + [Capítulo 7: Crear y ejecutar la primera actividad de Target](/help/main/c-intro/target-welcome-kit-7.md)
+      + [Capítulo 8: Comunicación de los resultados de las actividades](/help/main/c-intro/target-welcome-kit-8.md)
+      + [Capítulo 9: Pasos siguientes y recursos](/help/main/c-intro/target-welcome-kit-9.md)
+  + Aprender y obtener ayuda {#learn}
+    + [Capacitación y certificación](c-intro/training-and-certification.md)
+    + [Preguntas más frecuentes sobre la optimización y personalización de Target](c-intro/cmp-target-standard-cheatsheet.md)
 + Administración de Target {#administer}
   + [Introducción a la administración de Target](administrating-target/administrating-target.md)
   + [Primeros pasos del administrador](administrating-target/start-target.md)
@@ -56,19 +58,15 @@ ht-degree: 71%
   + [Configuración de Scene7](administrating-target/scene7-settings.md)
   + [Implementación](/help/main/administrating-target/implementation.md)
   + [Preocultación de contenido](administrating-target/content-pre-hiding.md)
+  + Permisos de usuario de Enterprise {#enterprise}
+    + [Permisos de usuario de Enterprise](administrating-target/c-user-management/property-channel/property-channel.md)
+    + [Configuración de permisos de Enterprise](administrating-target/c-user-management/property-channel/properties-overview.md)
+    + [Conceder acceso a las integraciones de Adobe I/O a espacios de trabajo y asignar funciones](administrating-target/c-user-management/property-channel/configure-adobe-io-integration.md)
   + [Hosts](administrating-target/hosts.md)
   + [Entornos](/help/main/administrating-target/environments.md)
   + [URL INCLUIDAS EN LA LISTA DE PERMITIDOS](administrating-target/allowlisted-urls.md)
   + [Tokens de respuesta](administrating-target/response-tokens.md)
-  + Administrar usuarios {#manage-users}
-    + [Administración de usuarios](administrating-target/c-user-management/user-management.md)
-    + Usuarios {#users}
-      + [Introducción a los usuarios](administrating-target/c-user-management/c-user-management/user-management.md)
-      + [Resolución de problemas de la administración de usuarios](administrating-target/c-user-management/c-user-management/troubleshooting-user-management.md)
-    + Permisos de usuario de Enterprise {#enterprise}
-      + [Permisos de usuario de Enterprise](administrating-target/c-user-management/property-channel/property-channel.md)
-      + [Configuración de permisos de Enterprise](administrating-target/c-user-management/property-channel/properties-overview.md)
-      + [Conceder acceso a las integraciones de Adobe I/O a espacios de trabajo y asignar funciones](administrating-target/c-user-management/property-channel/configure-adobe-io-integration.md)
+  + [Administrar usuarios](administrating-target/c-user-management/c-user-management/user-management.md)
   + [Recommendations](/help/main/administrating-target/recommendations-settings.md)
 + Implementación de Target {#implement-target}
   + [Introducción a la implementación de Target](c-implementing-target/implementing-target.md)
@@ -158,7 +156,7 @@ ht-degree: 71%
     + [Ofertas de Automated Personalization de Target](c-activities/t-automated-personalization/ap-target-offers.md)
     + [Gestión de exclusiones](c-activities/t-automated-personalization/managing-exclusions.md)
     + [Grupos de informes de ofertas en Automated Personalization](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)
-    + [Selección de la experiencia de control](c-activities/t-automated-personalization/experience-as-control.md)
+    + [Select la experiencia de control](c-activities/t-automated-personalization/experience-as-control.md)
     + [Preguntas frecuentes de Automated Personalization](c-activities/t-automated-personalization/automated-personalization-faq.md)
     + [Resolución de problemas de Automated Personalization](c-activities/t-automated-personalization/ap-trouble.md)
   + Segmentación de experiencias {#experience-targeting}
@@ -334,4 +332,4 @@ ht-degree: 71%
   + [Límites](r-troubleshooting-target/target-limits.md)
 + API de Target {#apis}
   + [Introducción a los SDK y las API de Adobe Target](/help/main/api/api-overview.md)
-+ [Recursos e información de contacto &#x200B;](cmp-resources-and-contact-information.md)
++ [Recursos e información de contacto ](cmp-resources-and-contact-information.md)

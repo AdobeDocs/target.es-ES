@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1004'
-ht-degree: 50%
+source-wordcount: '999'
+ht-degree: 49%
 ---
 # Rastreo de clics {#click-tracking}
 
@@ -98,7 +98,7 @@ Si ya conoce la ruta DOM al selector, puede agregarla manualmente si hace clic e
 
   ![Selector de ruta DOM](../assets/click-tracking-5.png)
 
-  Para obtener más información, consulte [Desplazamiento por elementos utilizando la ruta DOM](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path) en *Opciones del Compositor de experiencias visuales*.
+  Para obtener más información, consulte [Desplazamiento por elementos utilizando la ruta DOM](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path).
 
 * Puede buscar una página diferente para rastrear clics en una página donde podría no estar modificando contenido. Se debe incluir esta página diferente en la actividad que usa la [característica multipágina](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) y se debe implementar [!DNL at.js] en ella.
 * Asegúrese de seleccionar el nivel de elemento que desee rastrear. Por ejemplo, al especificar un botón, asegúrese de seleccionar el vínculo y no el texto del botón.
@@ -152,6 +152,6 @@ Este vídeo contiene información sobre la creación de métricas de éxito del 
 * Comprenda y cree las métricas **[!UICONTROL Conversión]**, **[!UICONTROL Ingresos]** y **[!UICONTROL Participación]**
 * Compilar una métrica para el rastreo de clics
 
->[!VIDEO](https://video.tv.adobe.com/v/3507818?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17380)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

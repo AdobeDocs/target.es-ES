@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,11 +33,11 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Después de usar el [!UICONTROL Importador de clasificaciones] para descargar clasificaciones, el valor `post_tnt_action` puede coincidir con un nombre de actividad. Esta página explica cómo y describe el formato de la cadena TNT.
+Después de usar el **[!UICONTROL Importador de clasificaciones]** para descargar clasificaciones, el valor `post_tnt_action` puede coincidir con un nombre de actividad. Esta página explica cómo y describe el formato de la cadena TNT.
 
 ## Descargar las clasificaciones
 
-Las clasificaciones de la cadena A4T/TNT se pueden descargar desde Herramientas de administración [Importador de clasificaciones](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=es). La variable se denomina &quot;TNT&quot; en la lista de exportación. Los datos descargados incluyen nombres descriptivos para actividades, experiencias, etc.
+Las clasificaciones de la cadena A4T/TNT se pueden descargar desde Herramientas de administración [Importador de clasificaciones](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html). La variable se denomina &quot;TNT&quot; en la lista de exportación. Los datos descargados incluyen nombres descriptivos para actividades, experiencias, etc.
 
 Este archivo de búsqueda es útil para los clientes que reciben la fuente de datos del flujo de navegación de [!DNL Adobe]. El archivo proporciona nombres descriptivos para las columnas `post_tnt` y `post_tnt_action`.
 
@@ -50,7 +50,7 @@ El formato de la cadena TNT depende del tipo de actividad.
 | Prueba **[!UICONTROL A/B estándar]** y **[!UICONTROL Segmentación de experiencias]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL Asignación automática]** y **[!UICONTROL Segmentación automática]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-Los valores `targettype` y `algorithmId` son identificadores internos utilizados por las actividades [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática].
+Los valores `targettype` y `algorithmId` son identificadores internos utilizados por las actividades **[!UICONTROL Asignación automática]** y **[!UICONTROL Segmentación automática]**.
 
 El valor `event` es uno de los siguientes:
 
@@ -65,6 +65,6 @@ El valor `event` es uno de los siguientes:
 
 ## Importar el archivo de clasificación
 
-El archivo de clasificación se puede importar con frecuencia desde la interfaz de usuario mediante una [importación del explorador](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=es) o una [importación de FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=es). Los servicios de ingeniería también pueden participar para obtener el archivo como una tabla de búsqueda junto con una fuente de datos de secuencias de clic.
+El archivo de clasificación se puede importar con frecuencia desde la interfaz de usuario mediante una [importación del explorador](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) o una [importación de FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en). Los servicios de ingeniería también pueden participar para obtener el archivo como una tabla de búsqueda junto con una fuente de datos de secuencias de clic.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

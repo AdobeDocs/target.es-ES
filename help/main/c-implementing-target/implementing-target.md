@@ -28,34 +28,37 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: ba0ce3db805626226821c736087e32443243ea4e
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 10%
+source-wordcount: '291'
+ht-degree: 9%
 ---
-# Introducción a la implementación de [!DNL Target]
 
-Antes de empezar a usar [!DNL Adobe Target], debe implementarlo en el sitio.
+# Introducción a la implementación de [!DNL Target] {#get-started-implementing}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda dónde encontrar la información necesaria para implementar [!DNL Target] en su sitio, por tipo de implementación.
+
+>[!ENDSHADEBOX]
+
+Antes de empezar a usar [!DNL Adobe Target], debe implementarlo en el sitio. La [Guía para desarrolladores de Adobe Target](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=es){target=_blank} contiene la información que necesita saber antes de implementar [!DNL Target].
 
 {{permissions-update}}
 
-La [Guía para desarrolladores de Adobe Target](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=es){target=_blank} contiene información que necesita saber antes de implementar [!DNL Target].
+La Guía para desarrolladores incluye información sobre los siguientes tipos de implementación:
 
-El portal para desarrolladores incluye información sobre los siguientes tipos de implementación:
+| Tipo de implementación | Información proporcionada |
+|---|---|
+| [Lado del cliente](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/overview) | Implementación con [!DNL Adobe Experience Platform Web SDK] o [!DNL Target Web SDK] (at.js). |
+| [Lado del servidor](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview) | Implementación con los SDK de Node.js, Java, .NET y Python. |
+| [Híbrido](https://experienceleague.adobe.com/en/docs/target-dev/developer/hybrid-overview) | Implementación con una combinación de implementaciones del lado del cliente y del servidor. |
+| [Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations) | Implementación de [!DNL Recommendations], una oferta de [Target Premium](/help/main/c-intro/intro.md#premium). |
+| [Aplicaciones móviles](https://experienceleague.adobe.com/en/docs/target-dev/developer/mobile-apps/overview) | Implementación con los SDK de [!DNL Adobe Experience Platform Mobile]. |
+| [Correo electrónico](https://experienceleague.adobe.com/en/docs/target-dev/developer/implement-email/overview) | Implementación de [!DNL Target] en correos electrónicos. |
 
-* **Lado del cliente**: Información acerca de la implementación mediante [!DNL Adobe Experience Platform Web SDK] o [!DNL Target Web SDK] (at.js).
-* **Lado del servidor**: Información sobre la implementación de acerca del uso de los SDK de Node.JS, JAVA, .NET y Python.
-* **Híbrido**: Información acerca de la implementación si usa una combinación de implementaciones del lado del cliente y del lado del servidor.
-* **Recommendations**: Información para ayudarle a implementar [!DNL Recommendations], una oferta de [Target Premium](/help/main/c-intro/intro.md#premium).
-* **Aplicaciones móviles**: Información que le ayudará a implementar mediante los SDK de [!DNL Adobe Experience Platform Mobile].
-* **Correo electrónico**: Información que le ayudará a implementar [!DNL Target] en los correos electrónicos.
-
-Para obtener más información, consulte la [Guía para desarrolladores de Adobe Target](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=es){target=_blank}.
+Para obtener más información, consulte la [Guía para desarrolladores de Adobe Target](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=es){target=_blank}. Para las API disponibles, consulte [Introducción a los SDK y las API de Adobe Target](/help/main/api/api-overview.md#get-started-api).
 
 >[!NOTE]
 >
 >Toda la información que se incluyó anteriormente en la sección *Implementar Target* de esta guía (la *Guía para profesionales de Adobe Target*) ahora se incluye en la [Guía para desarrolladores](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=es){target=_blank}.
-
-
-
-

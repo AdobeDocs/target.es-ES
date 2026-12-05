@@ -2,7 +2,7 @@
 keywords: Automated Personalization;ap;solucionar problemas;resolución de problemas;modelo;alza
 description: Explore los desafíos potenciales que podría enfrentar al usar las actividades de [!UICONTROL Automated Personalization] (AP) en Adobe Target, junto con las soluciones sugeridas.
 title: ¿Cómo puedo solucionar problemas de actividades de [!UICONTROL Automated Personalization]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate, Experienced
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%
@@ -39,7 +39,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Las actividades no siempre salen como se esperaba. Utilice la siguiente lista para identificar la causa de los problemas más comunes en las actividades de [!UICONTROL Automated Personalization] (AP) y para aplicar la solución sugerida.
+Las actividades no siempre salen como se esperaba. Utilice la siguiente lista para identificar la causa de los problemas más comunes en las actividades de **[!UICONTROL Automated Personalization]** (AP) y para aplicar la solución sugerida.
 
 ## Modelos y alza {#models-and-lift}
 

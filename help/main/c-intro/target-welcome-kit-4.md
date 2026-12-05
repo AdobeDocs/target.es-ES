@@ -1,7 +1,7 @@
 ---
 keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;introducción a
 description: Lea sugerencias de nuestro panel de expertos acerca del uso de Adobe [!DNL Target] en sus tareas de prueba y personalización.
-title: ¿Dónde puedo encontrar sugerencias y trucos sobre el uso de Target?
+title: 'Capítulo 4: Sugerencias sobre el uso de Target'
 feature: Overview
 role: User, Admin
 level: Beginner, Intermediate
@@ -39,196 +39,264 @@ topic_v2:
     internal-label: Administration
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '2987'
-ht-degree: 71%
+source-wordcount: '2881'
+ht-degree: 11%
 ---
-# Capítulo 4: Sugerencias sobre el uso de Target
 
-En base a nuestro trabajo con muchos usuarios de [!DNL Target], hemos observado maneras de obtener más valor de su solución de [!DNL Target]. Las distintas sugerencias que se incluyen en este capítulo ofrecen un resumen de estos recursos. Pese a que es posible que no esté listo para usar todas estas ideas de inmediato, manténgase al tanto de esta lista. Cuanto más experiencia adquiera con la solución y cuanto más madure su programa, más útiles le resultarán estas sugerencias para lograr más con [!DNL Target].
+# Capítulo 4: Sugerencias sobre el uso de Target {#welcome-kit-4}
 
-## Sugerencia 1: Intensifique la personalización ofreciendo datos adicionales en el perfil del visitante.
+>[!BEGINSHADEBOX]
 
-Puede personalizar experiencias con datos de [!DNL Target] de inmediato. Sin embargo, puede mejorar la personalización agregando datos propios. De este modo, puede enriquecer su perfil con datos históricos de [!DNL Adobe Analytics] y datos en tiempo real de [!DNL Adobe Audience Manager]. También puede usar Atributos de cliente, una función del servicio principal Personas de [!DNL Adobe Experience Cloud], que permite incorporar fácilmente datos de CRM, datos de socios de segundo nivel y datos comprados de terceros a [!DNL Target].
+**En esta página:** Conozca 22 sugerencias para obtener más valor de [!DNL Target], desde el uso de datos y audiencias de visitantes hasta el diseño de pruebas y la optimización para móviles.
 
-Por ejemplo, puede asociar datos de compra de su sistema de puntos de venta a un perfil del visitante. Para ello, basta con crear un archivo CSV con hasta 200 variables sin conexión y cargarlo directamente en [!DNL Adobe Experience Cloud] mediante una operación de carga de archivo, o bien puede utilizar el FTP para alojar el archivo y programar su actualización periódica. Cuando los Atributos del cliente se encuentren en [!DNL Adobe Experience Cloud], podrá asignarlos a soluciones de [!DNL Experience Cloud], como [!DNL Adobe Analytics] y [!DNL Target], donde estarán disponibles para tareas de análisis, pruebas y personalización.
+>[!ENDSHADEBOX]
 
-Consulte [Atributos personalizados](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/working-with-customer-attributes.html?lang=es) para obtener instrucciones paso a paso.
+En función del trabajo realizado con muchos usuarios de [!DNL Target], este capítulo resume las formas de obtener más valor de [!DNL Target]. No todas estas ideas se aplican de inmediato, así que tenga esta lista a mano: a medida que la experiencia crece y el programa madura, estas sugerencias ayudan a lograr más con [!DNL Target].
 
-**Datos útiles**: Como [!DNL Target] es una plataforma abierta y agnóstica que funciona con diferentes tecnologías, puede agregar datos de sistemas CRM o comprados de muchas maneras diferentes. Esto significa que puede elegir el método que mejor funcione para su organización.
+## Datos y audiencias
 
-Consulte [Métodos para obtener los datos en Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=es){target=_blank} para obtener más información.
+Las siguientes sugerencias explican cómo profundizar la personalización mediante el enriquecimiento de los datos del visitante y la creación de mejores audiencias.
 
-## Sugerencia 2: Intensifique la personalización mediante la fusión de audiencias de [!DNL Target] con otras audiencias de Adobe Experience Cloud.
++++ Intensifique la personalización aumentando el perfil del visitante con datos adicionales
 
-La fusión de públicos que residen en diferentes soluciones de [!DNL Adobe Experience Cloud] puede ofrecerle una perspectiva mucho más amplia de sus clientes, así como mayor capacidad de personalización. Por ejemplo, aunque [!DNL Target] proporciona datos de público en tiempo real, [!DNL Adobe Analytics] ofrece datos de público históricos. La combinación de ambos datos puede ayudarle a identificar cuándo el comportamiento de un cliente es coherente y cuándo puede haber una oportunidad para actuar ante un nuevo comportamiento. Simplemente haga clic en el menú desplegable situado junto a &quot;Todos los visitantes&quot; cuando cree una actividad. A continuación, active las casillas de hasta veinte audiencias, haga clic en &quot;Combinar varias audiencias&quot; y en &quot;Guardar&quot;.
+Personalization con datos de [!DNL Target] funciona de forma predeterminada. Es posible realizar una personalización más profunda añadiendo otros datos. El perfil se puede ampliar con datos históricos de [!DNL Adobe Analytics] y datos en tiempo real de [!DNL Adobe Audience Manager]. Los atributos del cliente, una característica del servicio principal Personas de [!DNL Adobe Experience Cloud], también agrega datos de CRM, datos de socios de segundo nivel y datos comprados de terceros a [!DNL Target].
 
-Consulte [Combinación de varios públicos](/help/main/c-target/combining-multiple-audiences.md) para obtener instrucciones paso a paso.
+Por ejemplo, los datos de compra de un sistema de puntos de venta se pueden asociar a un perfil del visitante. Para ello, cree un archivo CSV con hasta 200 variables sin conexión y cárguelo directamente en [!DNL Adobe Experience Cloud] mediante una carga de archivo, o use FTP para hospedar el archivo y programar actualizaciones regulares. Una vez que los Atributos del cliente se encuentran en [!DNL Adobe Experience Cloud], se pueden asignar a [!DNL Experience Cloud] soluciones como [!DNL Adobe Analytics] y [!DNL Target], donde están disponibles para análisis, pruebas y personalización.
 
-**Datos útiles**: Los públicos de [!DNL Adobe Audience Manager] están disponibles en [!DNL Target] automáticamente. Sin embargo, el uso compartido de públicos de [!DNL Adobe Analytics] requiere un poco de configuración manual. Simplemente marque la casilla &quot;Convertir esto en audiencia de Experience Cloud&quot; durante el proceso de creación de audiencias en [!DNL Analytics]. A continuación, desde [!DNL Target], haga clic en &quot;Importar audiencias de Experience Cloud&quot;.
+Para obtener instrucciones paso a paso, vea [Atributos personalizados](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/working-with-customer-attributes.html?lang=es).
 
-## Sugerencia 3: Exporte datos de [!DNL Target] para usarlos con herramientas de terceros.
+**Datos útiles:** [!DNL Target] es una plataforma abierta y agnóstica que funciona bien con diferentes tecnologías, por lo que los datos comprados o de CRM se pueden agregar de muchas maneras diferentes. Esto permite elegir el método que mejor funcione para la organización.
 
-Con los tokens de respuesta, los administradores pueden obtener fácilmente datos de [!DNL Target] y usarlos en herramientas de terceros. Esto puede resultar útil cuando desea agregar los datos a los datos recopilados en una herramienta de encuesta. Por ejemplo, si una encuesta muestra una muestra de población que obtuvo una puntuación de experiencia de &quot;9&quot; y otra que obtuvo una puntuación de experiencia de &quot;4&quot;, puede utilizar los datos para ver quién vio la experiencia A y quién la experiencia B. También puede usar tokens de respuesta para exportar datos de [!DNL Target] a su almacén de datos interno. Simplemente haga clic en &quot;Administración&quot; y, a continuación, active el conmutador situado junto al token de respuesta deseado en la posición ON. A continuación, cree una actividad. Los datos están listos para transferirlos al proveedor de terceros. Puede verificar que [!DNL Target] está exportando los datos con las herramientas de depuración.
+Para obtener más información, vea [Métodos para obtener datos en Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=es){target=_blank}.
 
-Consulte [Tokens de respuesta](/help/main/administrating-target/response-tokens.md) para obtener instrucciones paso a paso.
++++
 
-**Sugerencia útil**: Para que un administrador pueda activar un token de respuesta asociado a un tercero, un desarrollador debe configurar una asociación con dicha compañía de terceros.
++++ Personalice más profundamente combinando audiencias de Target con otras audiencias de Adobe Experience Cloud
 
-Consulte [Tokens de respuesta](/help/main/administrating-target/response-tokens.md) para obtener instrucciones paso a paso.
+La fusión de audiencias que residen en diferentes soluciones de [!DNL Adobe Experience Cloud] proporciona una comprensión mucho más amplia de los clientes y la capacidad de realizar personalizaciones más profundas. Por ejemplo, aunque [!DNL Target] proporciona datos de público en tiempo real, [!DNL Adobe Analytics] ofrece datos de público históricos. La combinación de ambos datos puede ayudar a identificar cuándo el comportamiento de un cliente es coherente y cuándo puede haber una oportunidad para actuar ante un nuevo comportamiento. Para ello, haga clic en el menú desplegable situado junto a **[!UICONTROL Todos los visitantes]** al crear una actividad, seleccione las casillas de verificación de hasta veinte audiencias, haga clic en **[!UICONTROL Combinar varias audiencias]** y haga clic en **[!UICONTROL Guardar]**.
 
-**Haga esto primero**: asegúrese de que está utilizando la versión 1.1 o posterior de at.js. Si utiliza una versión anterior, verá los tokens de respuesta, pero at.js no podrá utilizarlos.
+Para obtener instrucciones paso a paso, vea [Combinar varias audiencias](/help/main/c-target/combining-multiple-audiences.md).
 
-## Sugerencia 4: Cree públicos a partir de estas variables clave para aumentar el valor de la actividad.
+**Datos útiles:** Las audiencias de [!DNL Adobe Audience Manager] están disponibles automáticamente en [!DNL Target]. El uso compartido de audiencias de [!DNL Adobe Analytics] requiere cierta configuración manual: selecciona la casilla de verificación **[!UICONTROL Convertir en audiencia de Experience Cloud]** durante el proceso de creación de audiencias en [!DNL Analytics]. A continuación, desde [!DNL Target], haga clic en **[!UICONTROL Importar audiencias de Experience Cloud]**.
+
++++
+
++++ Exportación de datos de Target para utilizarlos con herramientas de terceros
+
+Con los tokens de respuesta, los administradores pueden obtener datos de [!DNL Target] y usarlos en herramientas de terceros. Esto puede resultar útil para agregar datos de [!DNL Target] a los datos recopilados en una herramienta de encuesta. Por ejemplo, si una encuesta muestra que una muestra de población obtuvo una puntuación de experiencia de &quot;9&quot; y otra obtuvo una puntuación de experiencia de &quot;4&quot;, los datos de [!DNL Target] muestran quién vio la experiencia A y quién la experiencia B. Los tokens de respuesta también pueden exportar datos de [!DNL Target] a un almacén de datos interno. Para ello, haga clic en **[!UICONTROL Administración]** y coloque el conmutador situado junto al token de respuesta deseado en la posición ON. A continuación, cree una actividad. Los datos están listos para transferirlos al proveedor de terceros. Las herramientas de depuración comprueban que [!DNL Target] está exportando los datos.
+
+Para obtener instrucciones paso a paso, consulte [Tokens de respuesta](/help/main/administrating-target/response-tokens.md).
+
+**Sugerencia útil:** Para que un administrador pueda activar un token de respuesta asociado a un tercero, un desarrollador debe configurar una asociación con esa compañía de terceros.
+
+**Haga esto primero:** Asegúrese de que se utiliza la versión 1.1 o posterior de at.js. Con una versión anterior, los tokens de respuesta son visibles, pero at.js no puede utilizarlos.
+
++++
+
++++ Cree audiencias a partir de estas variables clave para aumentar el valor de una actividad
 
 Cuando cree públicos para dirigir o probar promociones y ofertas, tenga primero en cuenta las variables siguientes:
 
-* Comportamiento. Patrones de visita al sitio y patrones de compra.
-* Referente. Sitios de referencia y campañas.
-* Temporal. Horas del día, días de la semana y factores de temporada.
-* Sin conexión. Patrones de visita y compra en tiendas físicas.
-* Entorno. País de origen, sistema operativo, tipo de navegador.
+* **Comportamiento:** patrones de visita al sitio y patrones de compra
+* **Referente:** sitios y campañas de referencia
+* **Temporal:** veces al día, días de la semana y factores de temporada
+* **Sin conexión:** patrones de visitas y compras en tiendas físicas
+* **Entorno:** país de origen, sistema operativo y tipo de explorador
 
-## Sugerencia 5: Proporcione a los usuarios el nivel de acceso que necesitan para realizar su trabajo.
++++
 
-Facilite el trabajo con los datos de su organización a la vez que mantiene la seguridad. [!DNL Target Premium] permite a los administradores controlar el nivel de acceso que se concede a los distintos equipos internos y externos.
+## Configuración de administración y actividad
 
-Consulte [Permisos de usuarios empresariales](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) para obtener más información.
+Las siguientes sugerencias abarcan el acceso de los usuarios, las opciones de configuración de actividades y el control de calidad.
 
-**Sugerencia útil**: Al agregar usuarios, si el nombre de un miembro del equipo no se ha agregado previamente a su organización (como puede ser el caso de un empleado de una agencia de terceros), al escribir su dirección de correo electrónico y contraseña, se almacenará en déclencheur una invitación por correo electrónico para unirse al espacio de trabajo de un equipo.
++++ Proporcione a los usuarios el nivel de acceso necesario para realizar su trabajo
 
-¿Es usuario de Target Standard? Puede [asignar tres niveles de acceso](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) a los usuarios con funciones de solo lectura, editor y aprobador.
+[!DNL Target Premium] permite a los administradores controlar el nivel de acceso que se concede a los distintos equipos internos y externos, lo que permite trabajar con los datos de la organización a la vez que se mantiene segura.
 
-## Sugerencia 6: Descubra el rendimiento de una oferta en un recorrido de cliente probándola en todas las páginas del recorrido.
+Para obtener más información, consulte [Permisos de usuario de Enterprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
 
-Puede ver el rendimiento de una oferta, como, por ejemplo, el envío gratuito, durante el recorrido del cliente en varias páginas del sitio web.
+**Sugerencia útil:** Al agregar usuarios, si el nombre de un miembro del equipo no se ha agregado previamente a la organización (como puede ser el caso de un empleado de una agencia de terceros), al escribir su dirección de correo electrónico y contraseña se envía una invitación por correo electrónico para unirse al área de trabajo de un equipo.
 
-Consulte [Actividad multipágina](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) para obtener instrucciones paso a paso.
+En [!DNL Target Standard], [aún se pueden asignar tres niveles de acceso](/help/main/administrating-target/c-user-management/c-user-management/user-management.md), con funciones de solo lectura, editor y aprobador.
 
-**Sugerencia útil**: Si cambia la dirección URL después de especificar un intervalo de páginas, se restablecerá la experiencia. Esto significa que las variaciones especificadas dejarán de mostrarse. Si necesita cambiar la dirección URL, recuerde que debe redefinir la experiencia.
++++
 
-## Sugerencia 7: Pruebe una oferta con distintos públicos para descubrir si los públicos tienen preferencias diferentes.
++++ Descubra el rendimiento de una oferta en un recorrido de clientes probándola en todas las páginas del recorrido
 
-Con las versiones de Experience, puede ejecutar una prueba con variaciones para tantos públicos como desee. Por ejemplo, puede crear una publicidad tipo titular que ofrezca envío gratuito (con imágenes y variaciones de moneda para clientes de EE.UU., Reino Unido y EE.AA.UU.) sin tener que ejecutar pruebas para tres públicos diferentes.
+Al probar una oferta, como el envío gratuito, en todas las páginas del recorrido de un cliente, se muestra el rendimiento de la oferta durante un recorrido que se produce en varias páginas de un sitio web.
 
-Consulte [Audiencias de experiencias múltiples en una prueba A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md) para obtener instrucciones paso a paso.
+Para obtener instrucciones paso a paso, consulte [Actividad multipágina](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md).
 
-## Sugerencia 8: Ahorre tiempo con la replicación de experiencias de actividad en páginas similares.
+**Sugerencia útil:** Si cambia la dirección URL después de especificar un intervalo de páginas, se restablecerá la experiencia, de modo que las variaciones especificadas dejarán de aparecer. Cuando sea necesario cambiar la dirección URL, redefina la experiencia.
 
-Cree una variación en una página web, como, por ejemplo, un nuevo color de botón, y aplíquela automáticamente a todas las páginas que compartan la misma plantilla. Puede especificar páginas o aplicar las variaciones a todas las páginas similares del sitio web.
++++
 
-Consulte [Incluir la misma experiencia en páginas similares](/help/main/c-experiences/c-visual-experience-composer/temtest.md) para obtener instrucciones paso a paso.
++++ Prueba de una oferta con distintas audiencias para descubrir si las audiencias tienen preferencias diferentes
 
-## Sugerencia 9: Reduzca el desorden en la biblioteca de públicos creando públicos únicos.
+Con las versiones de Experience, una prueba se puede ejecutar con variaciones para tantas audiencias como sea necesario. Por ejemplo, un anuncio publicitario que ofrezca envío gratuito puede utilizar variaciones de imágenes y divisas para clientes de EE. UU., Reino Unido y EE. UU. sin ejecutar pruebas para tres audiencias diferentes.
 
-Si va a segmentar un segmento que sabe que no volverá a segmentar (por ejemplo, clientes afectados por un evento meteorológico inesperado), la creación de una audiencia de un solo uso puede ayudarle a realizar el trabajo sin necesidad de agregar desorden a la biblioteca de audiencias. Esto facilita la búsqueda de públicos que utiliza una y otra vez.
+Para obtener instrucciones paso a paso, consulte [Audiencias de experiencias múltiples en una prueba A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md).
 
-Consulte [Creación de públicos solo de actividad](/help/main/c-target/creating-activity-only-audience.md) para obtener instrucciones paso a paso.
++++
 
-**Capacidad muy solicitada**: Nuestros clientes nos pidieron que fuese posible evitar que los públicos de un solo uso se guardaran automáticamente en la Biblioteca de públicos. Ahora, ya no es necesario eliminar públicos manualmente para mantener las bibliotecas organizadas.
++++ Ahorre tiempo con la replicación de experiencias de actividad en páginas similares
 
-## Sugerencia 10: Ejecute pruebas sencillas más rápido al no someterlas al proceso de control de calidad estándar.
+Una variación creada en una página web, como, por ejemplo, un nuevo color de botón, se puede aplicar automáticamente a todas las páginas que compartan la misma plantilla. Se pueden especificar páginas o las variaciones se pueden aplicar a todas las páginas similares del sitio web.
 
-No hay nada peor que tener una actividad lista y tener que esperar semanas para que complete el proceso estándar de control de calidad. Puede realizar el control de calidad de la mayoría de las actividades simplemente pasando unos cuantos vínculos de control de calidad a compañeros para probarlos en varios navegadores. Es probable que quiera realizar más pruebas de control de calidad en actividades que cambian drásticamente el funcionamiento del sitio; sin embargo, en realidad debería tener menos actividades de ese tipo y muchas más actividades básicas. Agregar mejores controles de derechos para que menos personas puedan publicar cosas también agrega límites significativos y le permite hacer lo que debe hacer, pero sin sacrificar velocidad ni eficacia. Otra opción es contar con un recurso de TI designado que supervise cuando corresponda el proceso de control de calidad.
+Para obtener instrucciones paso a paso, consulte [Incluir la misma experiencia en páginas similares](/help/main/c-experiences/c-visual-experience-composer/temtest.md).
 
-Consulte [Control de calidad de actividades](/help/main/c-activities/c-activity-qa/activity-qa.md) para obtener instrucciones paso a paso.
++++
 
-## Sugerencia 11: Ejecute pruebas en páginas de tráfico intenso para que alcancen la relevancia estadística con mayor rapidez.
++++ Reduzca el desorden en la biblioteca de audiencias creando audiencias únicas
 
-Muchos especialistas en marketing inician programas de optimización de segmentación del público y direccionamiento sin comprobar si los niveles de tráfico y los públicos representados proporcionarán resultados significativos dentro del marco temporal de prueba para sus objetivos de optimización y conversión. Para evitar este error común, responda antes a las preguntas siguientes:
+Al segmentar un segmento que se sabe que no va a volver a ser objetivo, por ejemplo clientes afectados por un evento meteorológico inesperado, una audiencia de un solo uso ayuda a realizar el trabajo sin añadir desorden a la Biblioteca de audiencias. Esto facilita la búsqueda de audiencias que se utilizan una y otra vez.
 
-* ¿Cuántos visitantes únicos diarios tiene la página?
-* ¿Cuál es la tasa de conversión de la página?
-* ¿Cuánto tiempo espera que se ejecute la prueba antes de que pueda darla por completa con seguridad?
+Para obtener instrucciones paso a paso, consulte [Crear una audiencia solo de actividad](/help/main/c-target/creating-activity-only-audience.md).
 
-**Sugerencia útil**: Use la [!DNL Adobe Target] [Calculadora de tamaño de muestra](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) para determinar el tamaño de muestra necesario para que la prueba se realice correctamente.
+**Capacidad muy solicitada:** Los clientes pidieron la capacidad de evitar que las audiencias de un solo uso se guardaran automáticamente en la Biblioteca de audiencias. Ya no es necesario eliminar audiencias manualmente para mantener las bibliotecas organizadas.
 
-## Sugerencia 12: Diseñe pruebas más sencillas para asegurarse de que puede crearlas e implementarlas.
++++
 
-Tras considerar todos los aspectos relacionados con el diseño de pruebas, el plan puede llegar a ser muy complejo. Determine si la prueba es demasiado ambiciosa en función de dónde se encuentre su negocio con las pruebas y de la capacidad de su grupo para diseñar, codificar, ejecutar y analizar los resultados. En caso de que sí lo sea, deberá reducir su alcance y su complejidad. Es mejor comenzar con una prueba pequeña que no realizar ninguna prueba. No puede proporcionar un alza impactante si nunca inicia la prueba. Es importante equilibrar las aspiraciones del equipo con la realidad de sus recursos y capacidades.
++++ Ejecute pruebas sencillas más rápido al no someterlas al proceso de control de calidad estándar
 
-## Sugerencia 13: Divida las pruebas complejas en actividades de prueba más pequeñas para que sean alcanzables.
+Esperar semanas a que una actividad esté lista para completarse durante el proceso de control de calidad estándar ralentiza las pruebas. La mayoría de las actividades se pueden probar con un control de calidad pasando algunos vínculos de control de calidad a compañeros para probarlos en varios navegadores. Es muy probable que los esfuerzos que cambian drásticamente la función del sitio necesiten más pruebas de control de calidad, pero debería haber menos de esas actividades y actividades mucho más básicas. Añadir mejores controles de derechos para que menos personas puedan publicar cosas también agrega límites significativos y permite lograr lo que se necesita sin sacrificar velocidad y eficacia. Otra opción es designar un recurso de TI para supervisar a tiempo el proceso de control de calidad.
 
-En lugar de desarrollar una prueba de gran tamaño con múltiples variables y desarrollo complejo, desarrolle una serie de pruebas menos complejas y más pequeñas con mínimas variables. Esto permite le permitirá obtener una perspectiva más detallada del rendimiento de las pruebas en función de variables específicas. También reduce los posibles problemas técnicos que conlleva el desarrollo de proyectos de mayor envergadura.
+Para obtener instrucciones paso a paso, consulte [Control de calidad de la actividad](/help/main/c-activities/c-activity-qa/activity-qa.md).
+
++++
+
+## Diseño y tráfico de prueba
+
+Las siguientes sugerencias indican dónde realizar pruebas, cuán complejas deben ser las pruebas y en qué parte de funnel realizar pruebas.
+
++++ Ejecute pruebas en páginas de tráfico intenso para que alcancen la relevancia estadística con mayor rapidez
+
+Muchos especialistas en marketing inician programas de optimización de segmentación de audiencia y direccionamiento sin comprobar si los niveles de tráfico y las audiencias representadas proporcionan resultados significativos dentro del marco temporal de prueba para sus objetivos de optimización y conversión. Para evitar este error común, determine lo siguiente por adelantado:
+
+* El número de visitantes únicos diarios de la página
+* La tasa de conversión de la página
+* El tiempo que se espera que se ejecute la prueba antes de que se pueda invocar como completada con seguridad
+
+**Sugerencia útil:** Use la [!DNL Adobe Target] [Calculadora de tamaño de muestra](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) para determinar el tamaño de muestra necesario para que la prueba se realice correctamente.
+
++++
+
++++ Diseñar pruebas más sencillas para asegurarse de que se pueden crear e implementar
+
+Después de considerar todos los aspectos del diseño de la prueba, un plan puede volverse muy complejo. Determine si la prueba es demasiado ambiciosa en función de dónde se encuentre el negocio con las pruebas y de la capacidad del grupo para diseñar, codificar, ejecutar y analizar los resultados. Si es así, reduzca su ámbito y complejidad. Es mejor comenzar con una prueba pequeña que no realizar ninguna prueba, ya que el alza impactante no se puede entregar si la prueba nunca se inicia. Es importante equilibrar las aspiraciones del equipo con la realidad de los recursos y las capacidades.
+
++++
+
++++ Divida las pruebas complejas en actividades de prueba más pequeñas para que sean alcanzables
+
+En lugar de desarrollar una prueba de gran tamaño con múltiples variables y desarrollo complejo, desarrolle una serie de pruebas más pequeñas y menos complejas con mínimas variables. Esto permite comprender mejor el rendimiento de las pruebas en función de variables específicas. También reduce los problemas técnicos que conlleva el desarrollo de proyectos más grandes.
 
 ![Ilustración de la división de pruebas complejas](/help/main/c-intro/assets/break-complex-tasks.png)
 
-## Sugerencia 14: Maximice el impacto de la prueba realizando pruebas más cerca del final del embudo de conversión.
++++
 
-Realizar las pruebas lo más cerca posible de la página en la que los visitantes hagan clic para completar su compra, enviar su solicitud o completar la conversión tiende a ofrecer los resultados más impactantes. Los visitantes que llegan al final del embudo están más cualificados, han invertido más tiempo y están preparados para realizar compras, por lo que la prueba de perspectivas sobre sus preferencias y sus acciones puede ayudarle a realizar cambios rentables. Dado que las páginas en la ruta de compra son críticas para las tasas de conversión, las pruebas que se realicen en esas páginas deben socializarse con las partes interesadas clave antes de su implementación.
++++ Maximice el impacto de las pruebas realizando pruebas más cerca del final del funnel de conversión
+
+Realizar las pruebas lo más cerca posible de la página en la que los visitantes hagan clic para completar su compra, enviar su solicitud o completar la conversión tiende a ofrecer los resultados más impactantes. Los visitantes que llegan al final de funnel están más cualificados, han invertido más tiempo y están listos para realizar compras, por lo que la prueba de perspectivas sobre sus preferencias y sus acciones puede ayudarle a realizar cambios rentables. Las páginas en la ruta de compra son críticas para las tasas de conversión, por lo que las pruebas realizadas en esas páginas deben socializarse con las partes interesadas clave antes de su implementación.
 
 ![Ilustración sobre el embudo de conversión](/help/main/c-intro/assets/conversion-funnel.png)
 
-## Sugerencia 15: Actualice constantemente las pruebas para realizar mejoras de manera iterativa.
++++
 
-Si su hipótesis resultó no ser cierta, piense en formas de mejorar la prueba. Recuerde que aunque ninguna de las experiencias que probó funcionara mejor, su experimento no fue una pérdida de tiempo. El hecho de que una prueba se realice correctamente no siempre significa un aumento de ingresos o conversiones. Si la prueba realmente confirmó su hipótesis, entonces estará en camino de desarrollar una teoría general. Pero incluso cuando tenga un claro resultado ganador, no se detenga allí. Con frecuencia, los especialistas en marketing cometen el error de realizar la prueba una vez y confiar en los resultados obtenidos sin comprender realmente qué factor fue el que llevó al éxito. En cambio, planee repetir esos resultados para determinar las razones por las que la opción favorita destacaba entre las demás. Esto le proporcionará perspectivas más detalladas que podrá usar en futuras campañas.
+## Resultados, iteración y comunicación
 
-## Sugerencia 16: Compare pruebas y actividades de personalización para obtener ideas y mejorar la segmentación.
+Las siguientes sugerencias explican cómo actuar sobre los resultados de las pruebas y cómo compartirlos.
 
-La comparación del rendimiento de conversión de distintas audiencias de diferentes pruebas en diferentes ubicaciones puede ayudar a enfocar y refinar la estrategia de optimización de una empresa. Utilice comparaciones de prueba para identificar qué públicos merecen más la pena probar, cuáles deben recibir experiencias segmentadas y qué tipos de experiencias tienen más probabilidades de generar respuestas.
++++ Actualizar constantemente las pruebas para realizar mejoras iterativas
+
+Si la hipótesis resultó no ser cierta, piense en formas de mejorar la prueba. Aunque ninguna de las experiencias que se probaron funcionara mejor, el experimento no fue una pérdida de tiempo. El hecho de que una prueba se realice correctamente no siempre significa un aumento de ingresos o conversiones. Si la prueba apoyaba la hipótesis, el trabajo está en camino de desarrollar una teoría general. Incluso cuando hay un claro resultado ganador, no se detenga allí. Con demasiada frecuencia, los especialistas en marketing realizan pruebas una vez y luego se basan en esos resultados sin comprender qué factor fue el que llevó al éxito. En cambio, planee repetir esos resultados para determinar las razones por las que la opción favorita destacaba entre las demás. Esto ofrece perspectivas más detalladas para futuras campañas.
+
++++
+
++++ Compare pruebas y actividades de personalización para obtener ideas y mejorar la segmentación
+
+La comparación del rendimiento de conversión de distintas audiencias de diferentes pruebas en diferentes ubicaciones puede ayudar a enfocar y refinar la estrategia de optimización de una empresa. Las comparaciones de pruebas identifican qué audiencias merecen más la pena probar, cuáles deben recibir experiencias segmentadas y qué tipos de experiencias tienen más probabilidades de generar respuestas.
 
 Por ejemplo, un cliente de servicios financieros dirigió una campaña promocional para una tarjeta de crédito que incluía incentivos de eventos deportivos profesionales. Mediante pruebas multivariadas factoriales parciales de sus páginas objetivo, el cliente pudo encontrar el equilibrio óptimo en el envío de mensajes sobre los beneficios de las tarjetas de crédito con incentivos deportivos para dirigirse a distintos públicos de su base de clientes. Este método permitió a la compañía aprovechar y maximizar la conversión en un periodo clave durante un importante evento deportivo.
 
-## Sugerencia 17: haga que las pruebas sean útiles al iniciarlas únicamente si sabe que podrá tomar acciones basándose en los datos.
++++
 
-No tiene sentido realizar una prueba si no tiene claro cómo va a actuar con los datos. Esto incluye saber cuál es la métrica de éxito clave, qué debe suceder para impulsar a un ganador, cómo seguirá los resultados de las pruebas y qué hará con la información del público. Para que la prueba se realice de forma rápida y con éxito, es vital que todos los grupos involucrados en la prueba (desarrolladores, creativos, especialistas en pruebas y otros) conozcan su papel antes de su inicio.
++++ Hacer que las pruebas sean útiles al iniciarlas solo si se pueden llevar a cabo acciones con los datos
 
-## Sugerencia 18: Antes de iniciar una prueba, asegúrese de que la empresa impulse al ganador.
+No tiene sentido realizar una prueba sin tener claro cómo actuar sobre los datos. Esto incluye saber la métrica de éxito clave, qué debe suceder para impulsar a un ganador, cómo seguir los resultados de las pruebas y qué hacer con la información de la audiencia. Para que la prueba se realice de forma rápida y con éxito, todos los grupos involucrados en la prueba (desarrolladores, creativos, especialistas en pruebas y otros) deben conocer su papel antes de que se inicie la prueba.
 
-Las organizaciones de optimización de éxito creen en el concepto de las pruebas y saben que sus opiniones profesionales sobre cuál será la experiencia ganadora de la prueba no siempre son ciertas. Estas organizaciones determinan la experiencia ganadora en función de los datos y suelen publicar la experiencia tras la obtención de los resultados, aunque no esté alineada con las expectativas o parezca ilógica.
++++
 
-Por ejemplo, un cliente de servicios de atención médica de Adobe demostró recientemente el valor que tienen las pruebas mostrando cómo un banner principal que el equipo había considerado como un éxito asegurado afectó negativamente a la conversión. Si su organización aún no ha adoptado completamente las pruebas, es mejor realizar primero pruebas de ámbito más simple y más pequeñas para que los cambios de los resultados de las pruebas se puedan realizar de forma gradual.
++++ Antes de iniciar una prueba, asegúrese de que la empresa impulse al ganador
 
-## Sugerencia 19: Comunique a todos que ha iniciado una prueba para evitar problemas cuando cambie el sitio.
+Las organizaciones de optimización de éxito creen en el concepto de las pruebas y saben que las opiniones de los profesionales sobre qué experiencia ganará una prueba no siempre son ciertas. Estas organizaciones determinan la experiencia ganadora en función de los datos y suelen publicar la experiencia tras la obtención de los resultados, aunque no esté alineada con las expectativas o parezca ilógica.
 
-Una de las ventajas de configurar las actividades para que utilicen parámetros de control de calidad es que puede compartir esos vínculos con todos los miembros de su equipo. De este modo, se asegurará de que más personas estén al tanto de la actividad y de que no supongan que el sitio no funciona correctamente cuando se topen con una variante de prueba.
+Por ejemplo, un cliente de servicios de atención médica de Adobe demostró recientemente el valor de las pruebas mostrando que un banner que el equipo había considerado seguro que tendría éxito afectaba negativamente a la conversión. Si una organización aún no ha adoptado completamente las pruebas, es mejor realizar primero pruebas de ámbito más simple y más pequeñas para que los cambios de los resultados de las pruebas se puedan realizar de forma gradual.
 
-Una vez finalizadas las pruebas, la comunicación de los lanzamientos de las campañas, los resultados de las pruebas y, en especial, las lecciones aprendidas, le ayudará a sensibilizar a los demás de los resultados de las pruebas y a despertar su interés. Compartir los resultados con todos los miembros de la organización también evita volver a probar hipótesis. Asimismo, muestra a los demás qué es lo que funciona y les ayuda a cuestionar sus propias ideas sobre lo que funciona a partir de lo que haya averiguado. Es aconsejable preparar una plantilla para utilizarla cada vez que desee compartir conclusiones y aprendizajes clave.
-A continuación, considere la posibilidad de crear un libro que se pueda compartir o una presentación de Microsoft PowerPoint que capture todo este conocimiento de manera incremental.
++++
 
-## Sugerencia 20: Aproveche la funcionalidad móvil para crear actividades móviles más innovadoras.
++++ Anunciar el inicio de una prueba para evitar problemas cuando cambie el sitio
 
-Las experiencias de los usuarios de dispositivos de tableta y smartphones deben centrarse en los controles táctiles como elemento de interacción principal del visitante en lugar de los clics de ratón o los controles de teclado. Aproveche los controles de las pantallas de dispositivos móviles, como, por ejemplo, deslizamientos de dedo, toques, arrastres, pellizcos de pantalla y zoom. Utilice botones grandes y sencillos para designar las interacciones y la navegación, como, por ejemplo, un carrito de la compra o un botón de reproducción de vídeo de gran tamaño. Si diseña contenido para la distribución minorista a través de dispositivos móviles, incluya una visualización de producto enriquecida que esté optimizada para estos dispositivos. Busque siempre oportunidades para cambiar el enfoque de la experiencia del usuario a visores integrados, de gran tamaño, con características interactivas de zoom y vista panorámica o de 360 grados, así como a funciones de vídeo mejoradas.
+Una de las ventajas de configurar actividades para que utilicen parámetros de control de calidad es que los vínculos se pueden compartir con todos los miembros del equipo. Esto concienciará a más personas sobre la actividad y les garantizará que no supondrán que el sitio no funciona correctamente cuando se encuentren con una variante de prueba.
 
-## Sugerencia 21: Ayude a los visitantes móviles a encontrar lo que desean optimizando la búsqueda móvil.
+Una vez finalizadas las pruebas, la comunicación de los lanzamientos de las campañas, los resultados de las pruebas y, en especial, las lecciones aprendidas, aumenta la concienciación y el interés por los resultados de las pruebas. Compartir los resultados con todos los miembros de la organización también evita volver a probar hipótesis, enseña a los demás qué es lo que funciona y les ayuda a cuestionar sus propias ideas sobre lo que funciona basándose en los resultados. Es aconsejable preparar una plantilla para utilizarla cada vez que desee compartir conclusiones y aprendizajes clave. A continuación, considere la posibilidad de crear un libro que se pueda compartir o una presentación de Microsoft PowerPoint que capture todo este conocimiento de manera incremental.
 
-Los usuarios de móviles tienen una intención alta. La mayoría de ellos utilizan las funciones de búsqueda antes de hacer cualquier otra cosa en los sitios de comercio electrónico, lo que hace que la optimización de la búsqueda en sitios móviles sea crucial. Para mejorar la optimización de los motores de búsqueda (SEO) para móviles, utilice indicaciones de navegación explícitas que faciliten la exploración del contenido. Además, implemente funciones de sugerencias y correcciones automáticas en los cuadros de búsqueda para resolver la dificultad que plantea la escritura los en dispositivos móviles. Ofrezca resultados de búsqueda relevantes y convincentes optimizados según el tamaño y la ubicación de la pantalla.
++++
 
-## Sugerencia 22: Llegue mejor a los públicos móviles gracias al direccionamiento según la hora del día para las campañas móviles de marketing en buscadores.
+## Móvil
 
-Sepa cómo y cuándo llegar a su audiencia, y cómo administrar mejor su gasto en publicidad diaria dividiendo sus campañas móviles en diferentes segmentos a lo largo del día.
+Las siguientes sugerencias abarcan actividades móviles, búsquedas y campañas.
 
-Muchos especialistas en marketing cometen el error de no asignar suficiente presupuesto para capturar esa cuota de información en las horas de mayor utilización de dispositivos particulares, dejando escapar cuantiosos ingresos y posibles clientes.
++++ Aproveche la funcionalidad móvil para crear actividades móviles más innovadoras
 
-Por ejemplo, el uso de dispositivos de tableta suele aumentar en el horario nocturno y hay muchos usuarios que navegan mientras ven la televisión. Por el contrario, los usuarios de smartphones suelen acceder al contenido en sus desplazamientos. Los tiempos de picos de conversión también varían según el sector, por lo que es importante comprender cuándo es más probable que actúen sus clientes específicos.
+Las experiencias de los usuarios de dispositivos de tableta y smartphones deben centrarse en los controles táctiles como elemento de interacción principal del visitante en lugar de los clics de ratón o los controles de teclado. Aproveche los controles de las pantallas de dispositivos móviles, como, por ejemplo, deslizamientos de dedo, toques, arrastres, pellizcos de pantalla y zoom. Utilice botones grandes y sencillos para designar las interacciones y la navegación, como un carrito de la compra o un botón de reproducción de vídeo de gran tamaño. Al diseñar para la venta minorista móvil, incorpore una visualización de producto enriquecida que esté optimizada para el tipo de dispositivo. Busque siempre oportunidades para cambiar el enfoque de la experiencia del usuario a visores integrados, de gran tamaño, con características interactivas de zoom y vista panorámica o de 360 grados, así como a funciones de vídeo mejoradas.
+
++++
+
++++ Ayude a los visitantes móviles a encontrar lo que desean optimizando la búsqueda móvil
+
+Los usuarios de móviles tienen una intención alta. La mayoría de ellos utiliza la búsqueda antes de hacer cualquier otra cosa en los sitios de comercio electrónico, lo que hace que la optimización de la búsqueda en sitios móviles sea crucial. Para mejorar la optimización de los motores de búsqueda (SEO) para móviles, utilice indicaciones de navegación explícitas que faciliten la exploración del contenido. Además, implemente funciones de sugerencias y correcciones automáticas en los cuadros de búsqueda para resolver la dificultad que plantea la escritura en dispositivos móviles. Ofrezca resultados de búsqueda relevantes y convincentes optimizados según el tamaño y la ubicación de la pantalla.
+
++++
+
++++ Llegue mejor a las audiencias móviles gracias al direccionamiento según la hora del día para las campañas móviles de marketing en buscadores
+
+La partición por día de las campañas móviles en diferentes segmentos a lo largo del día ayuda a comprender cómo y cuándo llegar a la audiencia, y cómo administrar mejor el gasto en publicidad diaria.
+
+Muchos especialistas en marketing cometen el error de no asignar suficiente presupuesto para capturar esa cuota de voz en las horas en que el uso de dispositivos particulares es más pesado, lo que renuncia a una gran cantidad de ingresos y posibles clientes.
+
+Por ejemplo, el uso de dispositivos de tableta suele aumentar en el horario nocturno y hay muchos usuarios que navegan mientras ven la televisión. Por el contrario, los usuarios de smartphones suelen acceder al contenido en sus desplazamientos. Los tiempos de picos de conversión también varían según el sector, por lo que es importante comprender cuándo es más probable que actúen los clientes específicos de una empresa.
+
++++
 
 ## Recuerde
 
-Considere las siguientes ideas antes de pasar al siguiente capítulo: &quot;Inspiración para pruebas y actividades de personalización&quot;.
+Vale la pena considerar las siguientes ideas antes de pasar al [Capítulo 5: Inspiración para pruebas y actividades de personalización](/help/main/c-intro/target-welcome-kit-5.md).
 
-### Cuando cree las pruebas, no las decore, actúe de manera intencionada.
+### Sea intencional al crear pruebas
 
 * Controle el flujo con rutas oculares intencionadas centradas en los puntos de conversión.
-* Asegúrese de usar sus bienes en su propio beneficio.
-* Aproveche el enfoque de la imagen para asegurarse de que las imágenes no sean decorativas, sino que funcionen para usted.
-* Reduzca el desorden, la fricción y la confusión con contenido sencillo.
-* Asegúrese de que dispone de llamadas a la acción efectivas cuando necesite que el usuario tome medidas.
+* Use bienes raíces para aprovechar.
+* Utilice el enfoque de la imagen para que las imágenes funcionen para la prueba y no sean decorativas.
+* Reduzca el desorden, la fricción y la confusión con una copia simplificada.
+* Incluya llamadas a la acción efectivas cuando el usuario necesite realizar alguna acción.
 * Agregue credibilidad utilizando contenido generado por el usuario siempre que sea posible.
 
-### Simplifique su sitio web.
+### Simplificar el sitio web
 
 * No &quot;obligue&quot; a los clientes a leer. No lo harán.
-* Facilite la lectura rápida.
+* Facilite el análisis del contenido.
 * Utilice bloques de contenido con viñetas.
-* Asegúrese de que su contenido siga un proceso lógico claro y ordenado.
+* Asegúrese de que la copia siga un proceso lógico claro y secuencial.
 
-### Utilice llamadas a la acción (CTA) efectivas.
+### Uso de llamadas a la acción (CTA) efectivas.
 
-* Póngase en el lugar del cliente.
+* Considere la perspectiva del cliente.
 * Utilice un lenguaje orientado a la acción.
 * Tenga en cuenta la motivación de la conversión.
 * Aborde el resultado de la conversión.
-* Asegúrese de que las CTA tengan visibilidad.
+* Asegúrese de que las CTA estén visibles.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-4.md}}

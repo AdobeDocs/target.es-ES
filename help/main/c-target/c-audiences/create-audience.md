@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 50%
 ---
 # Generar audiencias en [!DNL Target]
 
-Cree audiencias personalizadas y guárdelas en la biblioteca [!DNL Adobe Target] [!UICONTROL Audiencias] para usarlas en sus actividades. También puede copiar una audiencia existente y editarla para crear una similar y combinar varias audiencias.
+Cree audiencias personalizadas y guárdelas en la biblioteca [!DNL Adobe Target] **[!UICONTROL Audiencias]** para usarlas en sus actividades. También puede copiar una audiencia existente y editarla para crear una similar y combinar varias audiencias.
 
 ## Información general de público
 
@@ -49,11 +49,11 @@ Por ejemplo, la siguiente regla segmenta a los visitantes que usan [!DNL Chrome]
 
    ![imagen audiences_list](assets/audiences_list.png)
 
-1. En la lista [!UICONTROL Audiencias], haga clic en **[!UICONTROL Crear audiencia]**.
+1. En la lista **[!UICONTROL Audiencias]**, haga clic en **[!UICONTROL Crear audiencia]**.
 
    O
 
-   Para copiar una audiencia existente, en la lista [!UICONTROL Audiencias], haga clic en el icono **[!UICONTROL Más acciones]** ( ![Más acciones](/help/main/assets/icons/MoreSmallListVert.svg) ) de la audiencia que desee copiar y, a continuación, haga clic en **[!UICONTROL Duplicar]**. Luego puede editar el público para crear otra parecida.
+   Para copiar una audiencia existente, en la lista **[!UICONTROL Audiencias]**, haga clic en el icono **[!UICONTROL Más acciones]** ( ![Más acciones](/help/main/assets/icons/MoreSmallListVert.svg) ) de la audiencia que desee copiar y, a continuación, haga clic en **[!UICONTROL Duplicar]**. Luego puede editar el público para crear otra parecida.
 
 1. Escriba un nombre descriptivo y único para la audiencia, así como una descripción opcional.
 
@@ -92,6 +92,6 @@ Este vídeo contiene información sobre la creación de audiencias.
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

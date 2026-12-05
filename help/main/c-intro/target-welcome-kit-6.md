@@ -1,7 +1,7 @@
 ---
 keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;introducción a
 description: Aprenda de los errores de otros para no cometerlos al utilizar Adobe [!DNL Target] como parte de su estrategia de pruebas y personalización.
-title: ¿Cuáles son los errores más comunes que se cometen al usar [!DNL Target] y cómo puedo evitarlos?
+title: 'Capítulo 6: Dificultades evitables'
 feature: Overview
 role: User
 level: Beginner
@@ -25,27 +25,32 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '404'
-ht-degree: 80%
+source-wordcount: '390'
+ht-degree: 43%
 ---
-# Capítulo 6: Dificultades fáciles de evitar
 
-Lo bueno de comenzar su programa de optimización y personalización ahora es que las personas que ya llevan haciendo esto durante un tiempo ya han descubierto muchos de los errores que se pueden cometer fácilmente. Al conocer estos problemas, podrá evitarlos fácilmente o solucionarlos.
+# Capítulo 6: Dificultades evitables {#welcome-kit-6}
 
->[!NOTE]
->
->Consulte [Diez dificultades comunes de las pruebas A/B y cómo evitarlas](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md) para obtener información detallada. Además de las ideas que se presentan en ese artículo, mantenga esta breve lista a mano para evitar estas dificultades comunes de los procesos de prueba y personalización.
+>[!BEGINSHADEBOX]
+
+**En esta página:** Conozca las dificultades comunes de las pruebas y la personalización, y cómo evitarlas o corregirlas.
+
+>[!ENDSHADEBOX]
+
+Comenzar un programa de optimización y personalización ahora tiene una ventaja: las personas que lo han estado haciendo durante un tiempo ya han descubierto muchos de los errores que son fáciles de cometer. Conocer estas dificultades hace posible evitarlas o solucionarlas.
+
+La siguiente lista corta complementa las ideas de [Diez dificultades comunes de las pruebas A/B y cómo evitarlas](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md), lo que proporciona información detallada.
 
 | Escollo | Solución |
-| --- | --- |
+|---|---|
 | No tener tráfico suficiente para obtener resultados estadísticamente significativos. | Use la [!DNL Adobe Target] [Calculadora de tamaño de muestra](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) con antelación para comprender cuánto tiempo debe ejecutarse la prueba y, a continuación, ejecutarla hasta su finalización. |
-| Realizar un cambio que sea demasiado pequeño o que no se pueda notar. | Haga que el cambio sea lo suficientemente sustancial para que pueda ser visible cuando esté a unos metros de la pantalla. |
+| Realizar un cambio que sea demasiado pequeño o que no se pueda notar. | Haga que el cambio sea lo suficientemente sustancial como para ser visible cuando esté a unos metros de la pantalla. |
 | No alinear las actividades con los objetivos empresariales. | Aumente la atención prestada a la metodología de establecimiento de prioridades y comunique esa metodología a los interesados internos. |
 | Tener poco o ningún registro de pruebas. | Póngase en contacto con los interesados internos y permita que envíen pruebas que estén alineadas con los objetivos clave del negocio. |
-| Ampliar el plazo de lanzamiento de actividades una vez vencidos los plazos | Mejore la documentación de las actividades e incluya detalles específicos sobre la configuración de las pruebas. |
-| Seleccionar datos de métricas de éxito de actividades que no ayudan a tomar decisiones. | Documente todas las métricas de prueba principales e incluya métricas adicionales para obtener perspectivas adicionales. |
+| La ampliación de la actividad inicia plazos pasados. | Mejore la documentación de las actividades e incluya detalles específicos sobre la configuración de las pruebas. |
+| Seleccionar datos de métricas de éxito de actividades que no ayudan a tomar decisiones. | Documente todas las métricas de prueba principales e incluya métricas adicionales para obtener más información. |
 | Realizar cambios durante la prueba que puedan afectar a los resultados. | Mantenga un calendario de próximas promociones y cambios en el sitio. Comunique claramente los lanzamientos de actividades de [!DNL Target] para evitar conflictos. |
 | Cambiar experiencias o criterios de prueba cerca del inicio de una actividad. | Solicite la firma de las partes interesadas clave al principio del proceso de la actividad de prueba. |
 | Concluir una actividad antes de que los resultados sean estadísticamente significativos. | Compruebe la duración de la prueba con la [!DNL Adobe Target] [Calculadora de tamaño de muestra](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6). |

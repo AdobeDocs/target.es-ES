@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 39%
@@ -36,13 +36,13 @@ Al crear un público personalizado basado en un parámetro de mbox, `mboxParamet
    Para seleccionar el parámetro deseado:
 
    * Al crear una audiencia, seleccione un nombre de parámetro en la lista, empiece a escribir los primeros caracteres del nombre de parámetro deseado o escriba el nombre completo del parámetro deseado.
-   * Si recuerda el nombre del mbox, pero no el nombre del parámetro, use la lista desplegable [!UICONTROL Filtrar por] para filtrar por un mbox conocido que pase el parámetro deseado.
+   * Si recuerda el nombre del mbox, pero no el nombre del parámetro, use la lista desplegable **[!UICONTROL Filtrar por]** para filtrar por un mbox conocido que pase el parámetro deseado.
 
    Con ninguno de estos métodos existe vínculo entre el mbox y el parámetro. La audiencia funciona según el parámetro en todos los mboxes que pasan dicho parámetro.
 
    >[!NOTE]
    >
-   >El mbox que seleccione en la lista desplegable [!UICONTROL Filtrar por] no se guardará al crear la actividad. Esta opción le permite filtrar los parámetros en función del mbox seleccionado.
+   >El mbox que seleccione en la lista desplegable **[!UICONTROL Filtrar por]** no se guardará al crear la actividad. Esta opción le permite filtrar los parámetros en función del mbox seleccionado.
 
    Si edita una audiencia existente, el criterio de filtrado se muestra con el nombre de mbox que se suministró durante la creación.
 
@@ -88,6 +88,6 @@ Este vídeo contiene información sobre el uso de las categorías de audiencias.
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

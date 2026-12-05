@@ -2,7 +2,7 @@
 keywords: estimador de tráfico;personalización automatizada;ap;estimar tráfico
 description: Use el [!UICONTROL Estimador de tráfico] para saber si tiene tráfico suficiente para que una actividad de [!UICONTROL Automated Personalization] se realice correctamente.
 title: ¿Cuánto tráfico es necesario para una actividad [!UICONTROL Automated Personalization] correcta?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -51,7 +51,7 @@ El **[!UICONTROL Estimador de tráfico]** determina si hay tráfico suficiente p
 
 Mientras crea una actividad **[!UICONTROL Automated Personalization]**, el **[!UICONTROL Estimador de tráfico]** le permite comprobar si el tráfico a su página es suficiente para que los modelos personalizados estén listos a tiempo. Si ejecuta esta comprobación antes del inicio de la actividad, evitará pruebas que no lleguen a suficientes visitantes para ofrecer contenido personalizado. También se muestra cómo ajustar el número de combinaciones de ofertas o la duración de la actividad si el tráfico no es suficiente.
 
-1. Desde tu actividad **[!UICONTROL Automated Personalization]**, accede a la página **[!UICONTROL Experiencias]** del **[!UICONTROL Compositor de experiencias visuales].
+1. Desde tu actividad **[!UICONTROL Automated Personalization]**, accede a la página **[!UICONTROL Experiencias]** del **[!UICONTROL Compositor de experiencias visuales]**.
 
 1. Haga clic en el icono **[!UICONTROL Tráfico]** (![icono Estimador de tráfico](/help/main/assets/icons/Gauge2.svg)).
 

@@ -1,7 +1,7 @@
 ---
 keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;introducción a
 description: Inicie su programa de optimización y personalización con Adobe Target. El kit de bienvenida de Adobe [!DNL Target] es un buen punto de partida.
-title: ¿Cómo empiezo con Target?
+title: 'Capítulo 1: Introducción'
 feature: Overview
 role: User, Leader
 level: Beginner
@@ -23,27 +23,37 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '387'
-ht-degree: 71%
+source-wordcount: '332'
+ht-degree: 22%
 ---
-# Capítulo 1: Introducción
 
-Si es como la mayoría de las empresas de hoy, ha modernizado sus canales de marketing digital. Ahora está buscando maneras de distinguir su marca, para separarse del resto y, al hacerlo, aumentar los ingresos, las tasas de conversión y otras métricas clave de la empresa. Una forma de hacerlo es optimizar y personalizar las experiencias digitales que ofrezca a sus clientes mediante lo que sepa acerca de ellos para sacar el máximo partido de sus interacciones en su sitio web, sitio móvil, aplicación móvil o cualquier otro punto de contacto de marca. Incluso puede que desee ampliar esta optimización y personalización más allá de sus puntos de contacto digitales tradicionales a puntos de contacto como quioscos, dispositivos con Internet de las cosas (IoT), interacciones con centros de llamadas y asistentes de voz como Alexa. Las marcas que han utilizado [!DNL Target] para probar y personalizar sus experiencias digitales han obtenido resultados increíbles.
+# Capítulo 1: Introducción {#welcome-kit-1}
 
-Por ejemplo:
+>[!BEGINSHADEBOX]
 
-* Un banco importante probó y racionalizó un formulario de solicitud de préstamos. Los inicios de la aplicación se triplicaron y las aplicaciones completadas se incrementaron en más del 50 por ciento.
-* Una gran compañía de tecnología B2B personalizó las páginas de producto con recursos como guías y white papers. Los clics en recursos aumentaron en más de un 25 por ciento.
-* Una gran compañía hotelera personalizó su contenido de aplicación móvil. Las tasas de conversión se duplicaron en comparación con su sitio móvil, y la aplicación superó los 1500 millones de dólares en reservas.
+**En esta página:** Descubra por qué es importante optimizar y personalizar las experiencias digitales y cómo el kit de bienvenida ayuda a iniciar una primera actividad de [!DNL Target].
 
-Para interactuar con sus clientes de esta manera, es necesario contar con una solución que se pueda usar prácticamente en cualquier punto de contacto y que utilice casi cualquier fuente de datos para entenderlos. [!DNL Adobe Target], parte de [!DNL Adobe Experience Cloud], es esa solución. [!DNL Target] le ofrece las funciones de optimización y personalización que necesita para ofrecer a sus clientes las experiencias más relevantes y oportunas que generan más ingresos y conversiones.
+>[!ENDSHADEBOX]
 
-Si está revisando este kit de bienvenida, ya ha decidido crear su programa de optimización y personalización en [!DNL Adobe Target]. Nos alegra que lo hicieras.
+Muchas empresas han modernizado sus canales de marketing digital y ahora buscan formas de distinguir su marca, separarse del resto y aumentar los ingresos, las tasas de conversión y otras métricas clave de la empresa.
 
-Ahora queremos asegurarnos de que empiece a usarlo de la manera correcta, de inmediato.
+Una forma de hacerlo es optimizar y personalizar las experiencias digitales que se ofrecen a los clientes mediante lo que se conoce sobre ellos para sacar el máximo partido de sus interacciones. Este enfoque se aplica a:
 
-Para ayudarle, hemos creado este kit de bienvenida, con información, herramientas y recursos clave para ayudarle a prepararse para su primera actividad de [!DNL Target] y a iniciarla. A largo plazo, estos contenidos también proporcionan la base para crear un programa de optimización y personalización exitoso.
+* **Puntos de contacto digitales tradicionales:** un sitio web, sitio móvil, aplicación móvil o cualquier otro punto de contacto de marca.
+* **Otros puntos de contacto:** quioscos, dispositivos con Internet de las cosas (IoT), interacciones con centros de llamadas y asistentes de voz como Alexa.
+
+Las marcas que usan [!DNL Target] para probar y personalizar sus experiencias digitales han logrado resultados sólidos:
+
+| Empresa | Actividad | Resultado |
+|---|---|---|
+| Un banco importante | Se probó y racionalizó un formulario de solicitud de préstamo. | Los inicios de la aplicación se triplicaron y las aplicaciones completadas se incrementaron en más del 50 por ciento. |
+| Una gran compañía de tecnología B2B | Páginas de producto personalizadas con recursos como guías y white papers. | Los clics en recursos aumentaron en más de un 25 por ciento. |
+| Una gran compañía hotelera | Personalizó el contenido de su aplicación móvil. | Las tasas de conversión se duplicaron en comparación con su sitio móvil, y la aplicación superó los 1500 millones de dólares en reservas. |
+
+Para interactuar con los clientes de esta manera, es necesario contar con una solución que funcione en casi cualquier punto de contacto y que utilice casi cualquier fuente de datos para comprender a los clientes. [!DNL Adobe Target], parte de [!DNL Adobe Experience Cloud], es esa solución. [!DNL Target] proporciona las capacidades de optimización y personalización necesarias para ofrecer experiencias muy relevantes y oportunas que generan más ingresos y conversiones.
+
+El kit de bienvenida proporciona información, herramientas y recursos clave para prepararse para una primera actividad de [!DNL Target], iniciarla y utilizarla correctamente desde el principio. [!DNL Target]A largo plazo, estos contenidos también proporcionan la base para crear un programa de optimización y personalización exitoso.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

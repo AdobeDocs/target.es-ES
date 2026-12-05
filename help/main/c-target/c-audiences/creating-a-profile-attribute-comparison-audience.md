@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '444'
 ht-degree: 55%
@@ -35,7 +35,7 @@ Defina una audiencia en [!DNL Adobe Target] para comparar dos atributos de perfi
 
 ## Información general {#section_303CBC78194D49A2A004945D425441E1}
 
-Los públicos están definidos por reglas que determinan quién se incluye o excluye de una actividad de [!DNL Target]. Una definición de audiencia puede incluir múltiples reglas, cada una de las cuales puede incluir múltiples parámetros. Si una de las reglas que incluye usa la categoría [!UICONTROL Perfil del visitante], puede definir una regla basada en el valor específico de un atributo de perfil de visitante o comparar el valor de ese atributo con otro atributo de perfil de visitante.
+Los públicos están definidos por reglas que determinan quién se incluye o excluye de una actividad de [!DNL Target]. Una definición de audiencia puede incluir múltiples reglas, cada una de las cuales puede incluir múltiples parámetros. Si una de las reglas que incluye usa la categoría **[!UICONTROL Perfil del visitante]**, puede definir una regla basada en el valor específico de un atributo de perfil de visitante o comparar el valor de ese atributo con otro atributo de perfil de visitante.
 
 Por ejemplo, supongamos que trabaja para una empresa de muebles y ha cargado dos puntuaciones de tendencia de clientes en [!DNL Target]:
 
@@ -79,6 +79,6 @@ Para obtener más información, consulte [Métodos para obtener datos en Target]
 
 Vea el siguiente vídeo para obtener más información y ver un caso en el que podría utilizar esta función:
 
->[!VIDEO](https://video.tv.adobe.com/v/328109?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/23218/)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}
