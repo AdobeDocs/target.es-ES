@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ ¿Se muestran los objetos de [!DNL Recommendations] creados mediante la API en la interfaz de usuario de [!DNL Target]?
 
-Sí. Los objetos de [!UICONTROL Recommendations] (**[!UICONTROL Criterios]**, **[!UICONTROL Diseños]**, **[!UICONTROL Colecciones]** y **[!UICONTROL Exclusiones]**) creados mediante la API están disponibles en la interfaz de usuario y se pueden editar mediante la API o la interfaz de usuario de [!DNL Target].
+Sí. Los objetos de **[!UICONTROL Recommendations]** (**[!UICONTROL Criterios]**, **[!UICONTROL Diseños]**, **[!UICONTROL Colecciones]** y **[!UICONTROL Exclusiones]**) creados mediante la API están disponibles en la interfaz de usuario y se pueden editar mediante la API o la interfaz de usuario de [!DNL Target].
 
 +++
 
@@ -163,9 +163,9 @@ Los criterios disponibles dependen de la categoría actual. Cuando se crean ofer
 ![Página de configuración de Recommendations con la opción Filtrar los criterios no compatibles resaltada](assets/recs_settings_filter.png)
 
 * Si el ajuste **[!UICONTROL Filtrar los criterios no compatibles]** no está habilitado, [!DNL Target] no filtra los algoritmos en el selector de algoritmos y se muestran todos ellos.
-* Si la configuración está habilitada, en las actividades [!UICONTROL Compositor de experiencias visuales] (VEC), [!DNL Target] lee entityId y el ID de categoría de la ubicación seleccionada. A continuación, muestra algoritmos basados en `currentItem|currentCategory`, si los valores respectivos están presentes en esa ubicación. Como resultado, solo los algoritmos compatibles con la ubicación seleccionada se muestran en el selector de algoritmos de forma predeterminada. Los algoritmos no compatibles se pueden seguir viendo desactivando la casilla de verificación **[!UICONTROL Compatible]** al seleccionar los criterios.
+* Si la configuración está habilitada, en las actividades **[!UICONTROL Compositor de experiencias visuales]** (VEC), [!DNL Target] lee entityId y el ID de categoría de la ubicación seleccionada. A continuación, muestra algoritmos basados en `currentItem|currentCategory`, si los valores respectivos están presentes en esa ubicación. Como resultado, solo los algoritmos compatibles con la ubicación seleccionada se muestran en el selector de algoritmos de forma predeterminada. Los algoritmos no compatibles se pueden seguir viendo desactivando la casilla de verificación **[!UICONTROL Compatible]** al seleccionar los criterios.
 
-  ![Seleccione la pantalla Criterios con la casilla Compatible resaltada](assets/compatible_checkbox.png)
+  ![Pantalla de criterios de Select con la casilla de verificación Compatible resaltada](assets/compatible_checkbox.png)
 
 [!DNL Target] no muestra la casilla de verificación **[!UICONTROL Compatible]** en los siguientes casos especiales:
 
@@ -176,7 +176,7 @@ Los criterios disponibles dependen de la categoría actual. Cuando se crean ofer
 
 >[!NOTE]
 >
->El ajuste **[!UICONTROL Filtrar los criterios no compatibles]** se aplica solo a las actividades creadas en el [!UICONTROL Compositor de experiencias visuales] (VEC). Esta configuración no se aplica a las actividades creadas en **[!UICONTROL Compositor de experiencias basadas en formularios]**, porque [!DNL Target] no tiene contexto de ubicación.
+>El ajuste **[!UICONTROL Filtrar los criterios no compatibles]** se aplica solo a las actividades creadas en el **[!UICONTROL Compositor de experiencias visuales]** (VEC). Esta configuración no se aplica a las actividades creadas en **[!UICONTROL Compositor de experiencias basadas en formularios]**, porque [!DNL Target] no tiene contexto de ubicación.
 
 +++
 
@@ -351,7 +351,7 @@ Este error suele producirse cuando la actividad tiene un conjunto de resultados 
 
 ## Problemas conocidos {#known-issues}
 
-Los siguientes son problemas conocidos de las actividades [!UICONTROL Recommendations]:
+Los siguientes son problemas conocidos de las actividades **[!UICONTROL Recommendations]**:
 
 * Cuando [!DNL Target] devuelve una oferta JSON con `getOffer()`, devuelve un tipo de JSON. Sin embargo, un diseño JSON [!DNL Recommendations] devuelve un tipo de HTML.
 * Las entidades caducadas caducan correctamente después de 60 días de no recibir actualizaciones a través de una fuente o la API. Sin embargo, las entidades caducadas no se quitan del índice **[!UICONTROL Búsqueda en el catálogo]** después de la caducidad. Las entidades eliminadas a través de una fuente o la API tampoco se eliminan actualmente del índice **[!UICONTROL Búsqueda en el catálogo]**. (IRI-857)

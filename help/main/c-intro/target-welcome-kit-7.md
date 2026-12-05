@@ -1,7 +1,7 @@
 ---
 keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;introducción a
-description: Empecemos con su primera actividad en Adobe [!DNL Target] para que pueda obtener el retorno de su inversión.
-title: Necesito crear mi primera actividad en Target. ¿Por dónde empiezo?
+description: Empiece con una primera actividad en Adobe [!DNL Target] para obtener el retorno de la inversión (ROI).
+title: 'Capítulo 7: Creación y ejecución de la primera actividad de [!DNL Target]'
 feature: Overview
 role: User
 level: Beginner
@@ -27,107 +27,112 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '1754'
-ht-degree: 69%
+source-wordcount: '1596'
+ht-degree: 13%
 ---
-# Capítulo 7: Creación y ejecución de la primera actividad de [!DNL Target]
 
-¿Está listo para comenzar con su primera actividad en [!DNL Target]? Excelente. Vamos a diseñar una actividad para su sitio web, sitio móvil o aplicación móvil que no sea excesivamente compleja, pero que pueda proporcionar un retorno de la inversión rápido y que le entusiasme con el potencial de usar [!DNL Target] para probar y personalizar. En función de su organización y de su enfoque, puede considerar la posibilidad de seguir una de las tres rutas diferentes con esta primera actividad.
+# Capítulo 7: Creación y ejecución de la primera actividad de [!DNL Target] {#welcome-kit-7}
 
-La clave de su primera actividad, sin embargo, es establecer una línea de base de la métrica empresarial que está intentando mejorar: ingresos, clics, envíos de formularios, registros completados, etc. En una prueba A/B, a menudo puede utilizar la experiencia u oferta actual como un control y medir el impacto de una variante de esa experiencia u oferta frente a ella. Sin embargo, con la mayoría de las actividades de personalización, lo ideal sería determinar el rendimiento de la experiencia actual antes de lanzar una versión personalizada de ella. Esto le permitirá medir el impacto de la personalización.
+>[!BEGINSHADEBOX]
 
-## Ruta 1: Pruebas A/B en todo el tráfico de visitantes
+**En esta página:** Aprenda a elegir una ruta, generar una idea y planificar una primera actividad de [!DNL Target] con el planificador de actividades antes de crearla e iniciarla.
 
-Puede configurar una [actividad de Prueba A/B](/help/main/c-activities/t-test-ab/test-ab.md) básica en la que probar una variación de una oferta o experiencia frente a una o más variaciones para ver cuáles prefieren los visitantes. Si solo está buscando la variante ganadora, puede optar por aprovechar la IA para obtener resultados más rápidos seleccionando [Asignación automática](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) en el segundo paso del flujo de trabajo de configuración de la prueba A/B.
+>[!ENDSHADEBOX]
 
-Ejemplo: Una compañía de medios prueba su texto actual sobre una oferta de suscripción de regalo en la página principal de su sitio web o móvil para observar qué variación induce a que más visitantes compren una suscripción de regalo. Si selecciona Asignación automática, la actividad desplazará más tráfico hacia la variante ganadora mientras se ejecuta la prueba. Si no es así, esperará a que implemente manualmente la experiencia ganadora una vez finalizada la prueba.
+Una primera actividad [!DNL Target] de un sitio web, sitio móvil o aplicación móvil no tiene por qué ser demasiado compleja, pero puede proporcionar un retorno de la inversión rápido y mostrar el potencial de usar [!DNL Target] para probar y personalizar. Dependiendo de la organización y su enfoque, hay tres rutas para esa primera actividad.
 
-## Ruta 2: Personalización a un público específico
+La clave de una primera actividad es establecer una línea de base de la métrica empresarial para mejorar, como ingresos, clics, envíos de formularios o registros completados. En una prueba A/B, la experiencia u oferta actual puede utilizarse a menudo como un &quot;control&quot;, y el impacto de una variante de esa experiencia u oferta se mide con respecto a ella. Con la mayoría de las actividades de personalización, el rendimiento de la experiencia actual está determinado idealmente antes de que se inicie una versión personalizada. Esto permite medir el impacto de la personalización.
 
-Puede configurar una actividad [Direccionamiento de experiencias](/help/main/c-activities/t-experience-target/experience-target.md) (XT) de modo que se dirija a un público específico que usted sepa que es valiosa con una oferta o experiencia que sepa que interesará.
+## Elija una ruta para la primera actividad
+
+### Ruta 1: Pruebas A/B en todo el tráfico de visitantes
+
+Una actividad básica de [prueba A/B](/help/main/c-activities/t-test-ab/test-ab.md) prueba una variación de una oferta o experiencia frente a una o más variaciones para ver cuáles prefieren los visitantes. Cuando solo se necesita la variante ganadora, la IA puede ofrecer resultados más rápidos seleccionando [Asignación automática](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) en el segundo paso del flujo de trabajo de configuración de la prueba A/B.
+
+Ejemplo: Una compañía de medios prueba su texto actual sobre una oferta de suscripción de regalo en la página principal de su sitio web o móvil para observar qué variación induce a que más visitantes compren una suscripción de regalo. Con la asignación automática, la actividad desplaza más tráfico hacia la variante ganadora mientras se ejecuta la prueba. De lo contrario, la experiencia ganadora se activará manualmente una vez finalizada la prueba.
+
+### Ruta 2: Personalización a un público específico
+
+Una actividad [Segmentación de experiencias](/help/main/c-activities/t-experience-target/experience-target.md) (XT) se dirige a una audiencia específica que se sabe que es valiosa con una oferta o experiencia que se sabe que resuena con ella.
 
 Ejemplo: Una aerolínea se dirige a sus miembros de nivel platino con una oferta especial que duplica sus puntos en la compra de su próximo vuelo, como forma de recompensarlos y consolidar la lealtad del cliente.
 
-## Ruta 3: Aplicación de IA y automatización para personalizar a escala a visitantes individuales
+### Ruta 3: Aplique IA y automatización para personalizar a escala a visitantes individuales
 
-Puede configurar una actividad controlada por IA para ofrecer la mejor experiencia de varios visitantes simplemente seleccionando [Segmentación automática](/help/main/c-activities/auto-target/auto-target-to-optimize.md) en el segundo paso del flujo de trabajo de configuración de la prueba A/B. El uso de la segmentación automática con su primera actividad puede resultar extremadamente útil cuando no sabe qué experiencia va a interesar a distintos visitantes. Con la segmentación automática, el aprendizaje automático evalúa y puntúa atributos predictivos en tiempo real y determina qué atributos de los visitantes son los más importantes a la hora de determinar qué experiencia se ofrece.
+Una actividad controlada por IA puede ofrecer la mejor experiencia de varios visitantes seleccionando [Segmentación automática](/help/main/c-activities/auto-target/auto-target-to-optimize.md) en el segundo paso del flujo de trabajo de configuración de la prueba A/B. El uso de la segmentación automática para una primera actividad es útil cuando no se sabe qué experiencia va a interesar a distintos visitantes. Con la segmentación automática, el aprendizaje automático evalúa y puntúa atributos predictivos en tiempo real y determina qué atributos de los visitantes son los más importantes a la hora de decidir qué experiencia se ofrece.
 
 Ejemplo: Una compañía de telecomunicaciones que vende varias marcas y modelos de teléfono activa la segmentación automática para utilizar la automatización y el aprendizaje automático a fin de determinar cuál de las cuatro experiencias u ofertas diferentes de su página de inicio o de la pantalla de apertura de la aplicación móvil interesará más a su amplia variedad de visitantes.
 
 ## Generación de una idea de actividad
 
-Podría hacer esa prueba básica de cambio de color de botón o de copia, pero ¿qué tal si prueba o personaliza algo que tenga el potencial de demostrar las capacidades más sólidas de [!DNL Target] para mover la aguja de las métricas de empresa que importan? Algo que sorprende a los ejecutivos del grupo C y a los líderes de las unidades empresariales.
+Es posible realizar una prueba básica de cambio de color de botón o de copia, pero es más valiosa una prueba que muestre cómo [!DNL Target] puede mover las métricas comerciales importantes. Idealmente, la actividad también llama la atención de los ejecutivos del grupo C y de los líderes de las unidades de negocio.
 
-Estas son solo algunas formas de concebir esas ideas de actividades que son fáciles de implementar, pero que pueden tener un gran impacto empresarial:
+A continuación se indican algunas formas de concebir ideas de actividades que son sencillas de implementar, pero que pueden tener un gran impacto empresarial:
 
-* **Use lo que sabe.** Tal vez ya conoce bien a sus clientes y tiene una idea precisa de lo que les interesa. Utilícelo para desarrollar experiencias personalizadas.
-* **Use su solución de análisis.** Busque los lugares en el sitio donde los clientes abandonaron un flujo de compra o salieron de una página. Revise las páginas y formule una hipótesis sobre lo que podría estar causando la salida antes de realizar la acción deseada.
-* **Use sus poderes de observación.** Examine algunas páginas clave de su sitio web y siga su instinto para identificar los aspectos que deben mejorarse. Tal vez una página de detalles del producto que está demasiado abarrotada y llena de palabras, por lo que debe simplificarla. Tal vez el botón de compra es difícil de encontrar, así que muévalo a un lugar más visible.
-* **Mira a tus competidores.** Una rápida revisión de los sitios web de sus competidores puede revelar diseños, ofertas, textos y otros elementos que usted cree que son muy efectivos para obtener resultados comerciales. Considere la posibilidad de probar esos enfoques en su sitio.
-* **Aproveche los comentarios de los clientes.** Es posible que sus clientes le hayan aportado ideas para mejorar su experiencia a través de una encuesta en línea o en las llamadas del servicio de atención al cliente. Identifique los puntos problemáticos que hayan sido mencionados por varios clientes e idee una experiencia que pueda eliminarlos.
+* **Use lo que ya se conoce.** Es posible que los clientes ya sean conocidos, con una idea precisa de lo que les interesa. Utilícelo para desarrollar experiencias personalizadas.
+* **Usar la solución de análisis.** Busque los lugares en el sitio donde los clientes abandonaron un flujo de compra o salieron de una página. Revise las páginas y formule una hipótesis sobre lo que podría estar causando la salida antes de realizar la acción deseada.
+* **Usar observación.** Examine algunas páginas clave del sitio web y siga su instinto para identificar los aspectos que deben mejorarse. Una página de detalles del producto puede estar demasiado abarrotada y llena de palabras, por lo que debe simplificarla. Puede que sea difícil encontrar un botón de compra, así que muévalo a una ubicación más visible.
+* **Mira a los competidores.** Una rápida revisión de los sitios web de la competencia puede revelar diseños, ofertas, textos y otros elementos que parecen ser muy eficaces para obtener resultados comerciales. Considere la posibilidad de probar estos enfoques en el sitio.
+* **Usar comentarios del cliente.** Es posible que los clientes hayan sugerido mejoras en su experiencia a través de una encuesta en línea o en las llamadas del servicio de atención al cliente. Identifique los puntos problemáticos que hayan sido mencionados por varios clientes e idee una experiencia que pueda eliminarlos.
 
-Cuando se le ocurra una idea que probar, tenga en cuenta que debería poder explicar, idealmente con datos, por qué cree que la idea de prueba que propone puede mejorar la experiencia del cliente y las métricas que importan a la empresa.
+Una idea de prueba propuesta debería ser explicable, idealmente con datos, en términos de por qué puede mejorar la experiencia del cliente y las métricas que importan al negocio.
 
-## Planificación de la actividad con el planificador de actividades
+## Planifique la actividad con el planificador de actividades
 
-Hemos incluido [Adobe Target Activity Planner](/help/main/assets/activity-planner.pdf) como un PDF independiente que puedes guardar y usar una y otra vez. Haga clic en el vínculo para ver el archivo PDF. Haga clic con el botón derecho para descargar el archivo PDF.
-
-Para ejecutar una actividad efectiva, debe rellenar cada área del planificador. Utilice esta herramienta para que usted y otros piensen en ideas para las actividades de prueba y personalización.
+El [Planificador de actividades de Adobe Target](/help/main/assets/activity-planner.pdf) se incluye como un PDF independiente que se puede guardar y usar una y otra vez. Haga clic en el vínculo para ver el archivo de PDF y haga clic con el botón derecho para descargarlo. Cada área del planificador debe completarse para ejecutar una actividad efectiva. Utilice el planificador para intercambiar ideas sobre actividades de prueba y personalización con otros.
 
 ![Adobe Target Activity Planner](/help/main/c-intro/assets/activity-planner.png)
 
-Este es el tipo de reflexión que corresponde a cada área del planificador:
+En la lista siguiente se describe el tipo de reflexión que corresponde a cada área del planificador:
 
-### ¿Qué se puede mejorar?
+* **¿Qué se puede mejorar?**
 
-Seleccione el canal o el punto de contacto que desee mejorar. Añada la dirección URL del elemento o descríbalo. En este caso, agregará la dirección URL de la página web para la que planea crear una variación de prueba o una experiencia personalizada.
+  Select el canal o punto de contacto para mejorar. Añada la dirección URL del elemento o descríbalo. En este caso, añada la dirección URL de la página web para la que está planificada una variación de prueba o una experiencia personalizada.
 
-### ¿Cuál es su hipótesis?
+* **¿Cuál es su hipótesis?**
 
-Explique claramente cuál es el problema con la experiencia actual de la página web, incluidos los datos o la fuente que utilizó para identificar el problema. Explique lo que planea cambiar y por qué cree que mejoraría la experiencia del cliente. Por último, explique el resultado que espera y describa el valor comercial de las métricas de éxito empresarial que cree que ofrecerá esta nueva experiencia.
+  Explique claramente el problema con la experiencia actual de la página web, incluidos los datos o la fuente utilizados para identificar el problema. Explique qué se ha planificado cambiar y por qué se cree que el cambio mejora la experiencia del cliente. Por último, explique el resultado esperado y describa el valor comercial, en términos de métricas de éxito empresarial, que se cree que ofrece la nueva experiencia.
 
-### ¿Qué tipo de actividad se necesita?
+* **¿Qué tipo de actividad se necesita?**
 
-Marque la casilla del tipo de actividad que desea ejecutar. Puede revisar el tema [Tipos de actividades de Target](/help/main/c-activities/target-activities-guide.md) o el capítulo [Generalidades de Adobe Target](/help/main/c-intro/target-welcome-kit-2.md) para comprender los diferentes tipos de actividades disponibles.
+  Select marca la casilla del tipo de actividad que se va a ejecutar. [Los tipos de actividades de Target](/help/main/c-activities/target-activities-guide.md) y [Capítulo 2: Generalidades de Target](/help/main/c-intro/target-welcome-kit-2.md) describen los diferentes tipos de actividades disponibles.
 
-### ¿Quién es el público destinatario?
+* **¿Quién es la audiencia de destino?**
 
-En una prueba A/B con una experiencia de control y una variante, por ejemplo, puede incluir toda la población de visitantes. De forma predeterminada, [!DNL Target] envía el 50 % al control y el 50 % a la variante. Pero si está personalizando, podría describir el público o públicos que está personalizando. Al utilizar IA, es posible que tenga en cuenta que está utilizando IA para personalizar al individuo. Tenga en cuenta que la hipótesis debe explicar por qué elige un público específico para una actividad, si elige alguna.
+  En una prueba A/B con una experiencia de control y una variante, por ejemplo, se puede incluir toda la población de visitantes. De forma predeterminada, [!DNL Target] envía el 50 % al control y el 50 % a la variante. Al personalizar, describa la audiencia o audiencias que desea personalizar. Al utilizar IA, tenga en cuenta que la IA personaliza al individuo. La hipótesis debe indicar por qué se elige una audiencia específica para una actividad, si se elige una.
 
-### ¿Cuáles son las métricas principales para medir el impacto de la actividad?
+* **¿Cuáles son las métricas principales y secundarias para medir el impacto de la actividad?**
 
-Describa las métricas comerciales que utilizará como indicador del éxito de su actividad. Por ejemplo, aumento de ingresos por visitante (RPV), tasa de conversión o valor de pedido promedio (AOV). Cuanto más pueda vincular el impacto a los resultados empresariales, mejor, por lo que si puede vincular el impacto a los ingresos, es ideal.
+  Describa las métricas comerciales que indican el éxito de la actividad como, por ejemplo, el aumento de ingresos por visitante (RPV), la tasa de conversión o el valor de pedido promedio (AOV). Cuanto más se vincule el impacto a los resultados empresariales, mejor, por lo que vincular el impacto a los ingresos es ideal.
 
-### ¿Cuáles son las métricas secundarias para medir el impacto de la actividad?
+  Las métricas secundarias siguen el mismo enfoque. Select es una métrica que ayuda a medir el impacto de la actividad en la empresa.
 
-Es igual que la métrica principal. Seleccione una métrica que le ayude a medir el impacto de la actividad en la empresa.
+* **¿Qué recursos y equipos deben involucrarse?**
 
-### ¿Qué recursos o equipos deben implicarse?
+  Si la actividad requiere la asistencia de un diseñador, un desarrollador web o un analista de datos, documente esto aquí, explicando qué debe hacer cada uno como parte de la actividad.
 
-Si su actividad requiere el asistente de un diseñador, un desarrollador web o un analista de datos, documente esto aquí, explicando lo que deberán hacer como parte de la actividad.
+* **Si se ejecuta una prueba, ¿durante cuánto tiempo debe ejecutarse esta prueba para alcanzar la relevancia?**
 
-### Si se ejecuta una prueba, ¿durante cuánto tiempo debe ejecutarse esta prueba para alcanzar la relevancia?
+  Se necesita un determinado número de visitantes en la población de prueba para extraer una conclusión estadísticamente significativa de la prueba. Con sólo dos participantes, por ejemplo, habría poca confianza en los resultados.
 
-Se necesita añadir un determinado número de visitantes a la población de prueba para extraer una conclusión estadísticamente relevante de la prueba. Piense en ello: si solo dos personas participan en su prueba, ¿va a confiar en los resultados?
+  [!DNL Target] se basa en principios estadísticos para determinar si los resultados de una prueba son estadísticamente válidos. La [!DNL Adobe Target] [calculadora de tamaño de muestra](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) ayuda a determinar cuánto tiempo se debe ejecutar una prueba, basándose en la confianza necesaria en los resultados. Haga clic en el vínculo **[!UICONTROL Más información]** de esta casilla del planificador para abrir y utilizar la calculadora.
 
-[!DNL Target] se basa en principios estadísticos para determinar que los resultados de una prueba son estadísticamente válidos. La [!DNL Adobe Target] [calculadora de tamaño de muestra](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) le ayuda a determinar el tiempo necesario para ejecutar una prueba en función de la confianza que necesite en sus resultados. Haga clic en el vínculo [!UICONTROL Más información] de este cuadro para abrir y utilizar la calculadora.
+* **¿Qué importancia tiene esta actividad?**
 
-### ¿Qué importancia tiene esta actividad?
+  Ninguna organización tiene recursos ilimitados para ejecutar todas las actividades de prueba y personalización que desee. Utilice esta área para asignar un número, por ejemplo, de 1 a 5, o una etiqueta como baja, media o alta, que refleje la importancia relativa de la actividad para la empresa. En muchos casos, una actividad se prioriza teniendo en cuenta el nivel de esfuerzo, tiempo y coste de configurarla con respecto al nivel de beneficio que podría proporcionar.
 
-Ninguna organización tiene recursos ilimitados para ejecutar todas las actividades de prueba y personalización que desee. Utilice esta área para asignar un número, por ejemplo, de 1 a 5 o una etiqueta con baja, media o alta para reflejar la importancia relativa de esta actividad para la empresa. En muchos casos, la priorización de una actividad se realiza teniendo en cuenta el nivel de esfuerzo, tiempo y coste para configurarla en comparación con el nivel de beneficio que podría proporcionar.
+* **¿Cuáles son los resultados?**
 
-### ¿Cuáles son los resultados?
+  Una vez finalizada la actividad, documente los resultados enlazándolos a la hipótesis original, a cualquier audiencia importante utilizada en la actividad y a las métricas de éxito principales y secundarias indicadas anteriormente. [Capítulo 8: Comunicación de los resultados de la actividad](/help/main/c-intro/target-welcome-kit-8.md) describe cómo comunicar dichos resultados.
 
-Una vez finalizada la actividad, documente los resultados asegurándose de enlazarlos con la hipótesis original, con los públicos importantes que utilizó en la actividad, y con las métricas de éxito principales y secundarias indicadas anteriormente con las que pretendía evaluar los resultados de la actividad. El capítulo siguiente trata acerca de la comunicación de los resultados de la actividad.
+* **¿Qué se debe refinar en la actividad? ¿Cuáles son los pasos siguientes?**
 
-### ¿Qué se debe refinar en la actividad/cuáles son los pasos siguientes?
+  Los resultados de las actividades a menudo proporcionan información sobre las siguientes acciones. Si una variación de experiencia se ha realizado correctamente, puede que valga la pena codificarla en el sitio web. Puede haber oportunidades para aplicar ese éxito en otras páginas similares. Los resultados también pueden indicar que se necesita más trabajo para mejorar la experiencia del cliente en la página. Utilice esta área para documentar las lecciones clave de la actividad y lo que se hará en función de esas lecciones.
 
-Los resultados de la actividad a menudo proporcionan información sobre las acciones que debe realizar a continuación. Si una variación de experiencia se ha realizado correctamente, es posible que desee codificarla en el sitio web. Es posible que vea oportunidades para aplicar ese éxito en otras páginas similares. Los resultados pueden indicar que queda mucho por hacer para mejorar la experiencia del cliente en esta página. Utilice esta área para documentar las lecciones clave de la actividad y lo que hará en función de esas lecciones.
+## Abra Target, y cree e inicie la actividad
 
-## Abra [!DNL Target], y cree e inicie su actividad
-
-Ha rellenado su planificador de actividades. Ahora es el momento de entrar en la solución y crear su actividad. [!DNL Target] facilita la modificación de la página web en [!UICONTROL Compositor de experiencias visuales].
+Una vez completado el Planificador de actividades, genere la actividad en [!DNL Target]. En [!DNL Target], se puede modificar una página web en [Compositor de experiencias visuales](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md#vec-overview). Para obtener instrucciones paso a paso, consulte [Crear una actividad de prueba A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md#create-ab-activity).
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-7.md}}

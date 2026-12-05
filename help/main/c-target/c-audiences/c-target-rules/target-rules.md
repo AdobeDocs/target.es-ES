@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -31,15 +31,15 @@ Cuando se selecciona una categoría en concreto, se puede aplicar una o más con
 
 Después de crear una regla, haga clic en **[!UICONTROL Finalizado]**. Se mostrará un resumen de la regla junto al vínculo de la segmentación para el nivel que esté segmentando.
 
-Puede ajustar aún más la regla si agrega más condiciones o si crea reglas adicionales en otras categorías. Por ejemplo, solo puede segmentar usuarios de Firefox de San Francisco que accedan al sitio desde Google. Defina la categoría [!UICONTROL Geo] para segmentar usuarios de San Francisco, la categoría [!UICONTROL Browser] para segmentar usuarios que usen Firefox y la categoría [!UICONTROL Traffic Sources] para segmentar usuarios que vienen de [!UICONTROL Desde Google]. Las reglas creadas en las distintas categorías se combinan con el operador AND.
+Puede ajustar aún más la regla si agrega más condiciones o si crea reglas adicionales en otras categorías. Por ejemplo, solo puede segmentar usuarios de Firefox de San Francisco que accedan al sitio desde Google. Defina la categoría **[!UICONTROL Geo]** para segmentar usuarios de San Francisco, la categoría **[!UICONTROL Browser]** para segmentar usuarios que usen Firefox y la categoría **[!UICONTROL Traffic Sources]** para segmentar usuarios que vienen de **[!UICONTROL Desde Google]**. Las reglas creadas en las distintas categorías se combinan con el operador AND.
 
 Para crear reglas de segmentación complejas que incluyan operaciones O entre categorías, cree un objetivo de expresión.
 
 También puede segmentar parámetros de perfil personalizados y parámetros de `user.`. Al agregar una audiencia, arrastra y suelta **[!UICONTROL Perfil del visitante]** y, a continuación, elige el parámetro que quieras usar para segmentar la actividad. Si el parámetro deseado no se muestra, un mbox no ha activado el parámetro.
 
-Use el cuadro de búsqueda para buscar la lista [!UICONTROL Audiencias]. Puede buscar cualquier parte del nombre de una audiencia, o bien encerrar entre comillas una cadena específica.
+Use el cuadro de búsqueda para buscar la lista **[!UICONTROL Audiencias]**. Puede buscar cualquier parte del nombre de una audiencia, o bien encerrar entre comillas una cadena específica.
 
-Puede ordenar la lista [!UICONTROL Audiencia] por nombre de audiencia o por la fecha de la última modificación. Para ordenar por nombre o fecha, haga clic en el encabezado de columna y, a continuación, seleccione si quiere mostrar los públicos en orden ascendente o descendente.
+Puede ordenar la lista **[!UICONTROL Audiencia]** por nombre de audiencia o por la fecha de la última modificación. Para ordenar por nombre o fecha, haga clic en el encabezado de columna y, a continuación, seleccione si quiere mostrar los públicos en orden ascendente o descendente.
 
 ## Vídeo de formación: Creación de audiencias ![Distintivo de tutorial](/help/main/assets/tutorial.png)
 

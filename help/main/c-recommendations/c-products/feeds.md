@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '2810'
+source-wordcount: '2805'
 ht-degree: 25%
 ---
 # Fuentes {#feeds}
@@ -64,7 +64,7 @@ Las entidades y atributos de entidad cargados caducan al cabo de 61 días. Esto 
 
 ### Lista de fuentes
 
-La lista [!UICONTROL Fuentes] (**[!UICONTROL Recomendaciones]** > **[!UICONTROL Fuentes]**) proporciona información sobre cualquier fuente que haya creado. Contiene las siguientes columnas:
+La lista **[!UICONTROL Fuentes]** (**[!UICONTROL Recomendaciones]** > **[!UICONTROL Fuentes]**) proporciona información sobre cualquier fuente que haya creado. Contiene las siguientes columnas:
 
 | Columna | Descripción |
 |---|---|
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics] clasificaciones de productos {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-La clasificación de producto [!DNL Adobe Analytics] es la única clasificación disponible para Recommendations. Para obtener más información acerca de este archivo de clasificación, consulte [Acerca de las clasificaciones](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=es) en la guía de *Componentes de Analytics*. Es posible que su implementación actual de no incluya toda la información que necesita en Recommendations. Por lo tanto, si desea agregar información a su archivo de clasificaciones, consulte esta guía del usuario.
+La clasificación de producto [!DNL Adobe Analytics] es la única clasificación disponible para Recommendations. Para obtener más información acerca de este archivo de clasificación, vea [Acerca de las clasificaciones](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=es). Es posible que su implementación actual de no incluya toda la información que necesita en Recommendations. Por lo tanto, si desea agregar información a su archivo de clasificaciones, consulte esta guía del usuario.
 
 >[!IMPORTANT]
 >
@@ -256,7 +256,7 @@ El origen determina dónde [!DNL Recommendations] recupera los datos de entidad 
 
 1. Elija un nombre descriptivo para la fuente.
 
-1. Seleccione un **[!UICONTROL tipo Source]**.
+1. Select **[!UICONTROL tipo Source]**.
 
    * **[!UICONTROL CSV]**
    * **[!UICONTROL Fuente de productos Google]**
@@ -316,7 +316,7 @@ El origen determina dónde [!DNL Recommendations] recupera los datos de entidad 
 
 1. (Opcional) Si quiere que la fuente pertenezca a un entorno (grupo de hosts), seleccione el grupo de hosts.
 
-   De manera predeterminada, la fuente pertenece a todos los grupos de hosts. De este modo se garantiza que los elementos de la fuente estén disponibles en cualquier entorno. Para obtener más información, consulte [Hosts](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E).
+   De manera predeterminada, la fuente pertenece a todos los grupos de hosts. De este modo se garantiza que los elementos de la fuente estén disponibles en cualquier entorno. Para obtener más información, consulte [Hosts](/help/main/administrating-target/hosts.md#hosts).
 
 1. Haga clic en **[!UICONTROL Guardar]**.
 

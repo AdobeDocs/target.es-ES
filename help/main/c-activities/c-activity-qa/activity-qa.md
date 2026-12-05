@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -198,7 +198,7 @@ En la tabla siguiente se enumeran los parámetros que se pueden ver incluidos en
 | `at_preview_evaluate_as_true_audience_ids` | Cadena | Vacío | Lista de ID de segmento separados por guiones bajos (&quot;_&quot;) que siempre (en los niveles de segmentación e informes) deben evaluarse como &quot;true&quot; en el ámbito de la solicitud [!DNL Target]. |
 | `_AT_Debug` | Cadena | Ventana o consola | Registro de consola o nueva ventana. |
 | `adobe_mc_ref` |  |  | Pasa la URL de referencia de la página predeterminada a la nueva página. Cuando se utiliza con `AppMeasurement.js` versión 2.1 (o posterior), [!DNL Adobe Analytics] usa este valor de parámetro como URL de referencia en la nueva página. |
-| `adobe_mc_sdid` |  |  | Pasa [!DNL Supplemental Data Id] (SDID) y [!DNL Experience Cloud Org Id] de la página predeterminada a la nueva página. Al pasar estos identificadores, [!UICONTROL Analytics for Target] (A4T) puede &quot;unir&quot; la solicitud [!DNL Target] de la página predeterminada con la solicitud [!DNL Analytics] de la nueva página. |
+| `adobe_mc_sdid` |  |  | Pasa [!DNL Supplemental Data Id] (SDID) y [!DNL Experience Cloud Org Id] de la página predeterminada a la nueva página. Al pasar estos identificadores, **[!UICONTROL Analytics for Target]** (A4T) puede &quot;unir&quot; la solicitud [!DNL Target] de la página predeterminada con la solicitud [!DNL Analytics] de la nueva página. |
 
 +++
 
@@ -214,12 +214,12 @@ En la tabla siguiente se enumeran los distintos tipos de actividades y se indica
 
 | Tipo de actividad | at.js 1.x | at.js 2.x | Platform Web SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL Prueba A/B] | Sí | Sí | Sí |
-| [!UICONTROL Asignación automática] | Sí | Sí | Sí |
-| [!UICONTROL Segmentación automática] | Sí | Sí | Sí |
-| [!UICONTROL Automated Personalization] (AP) | Sí | Sí | Sí |
-| [!UICONTROL Segmentación de experiencias] (XT) | Sí | Sí | Sí |
-| [!UICONTROL Prueba multivariada] (MVT) | Sí | Sí | Sí |
-| [!UICONTROL Recommendations] | Sí | Sí | Sí |
+| **[!UICONTROL Prueba A/B]** | Sí | Sí | Sí |
+| **[!UICONTROL Asignación automática]** | Sí | Sí | Sí |
+| **[!UICONTROL Segmentación automática]** | Sí | Sí | Sí |
+| **[!UICONTROL Automated Personalization]** (AP) | Sí | Sí | Sí |
+| **[!UICONTROL Segmentación de experiencias]** (XT) | Sí | Sí | Sí |
+| **[!UICONTROL Prueba multivariada]** (MVT) | Sí | Sí | Sí |
+| **[!UICONTROL Recommendations]** | Sí | Sí | Sí |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: ingresos;alza de ingresos;aumento estimado de ingresos;estimar alza;valor estimado
-description: Calcule el alza que podría lograr si todos los visitantes ven la experiencia ganadora, si las tendencias continúan como lo han hecho durante la prueba.
-title: ¿Qué calculo para el alza de ingresos?
+description: Calcule el alza que se podría lograr si todos los visitantes ven la experiencia ganadora, si las tendencias continúan como lo han hecho durante la prueba.
+title: Estimar el aumento de ingresos
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -23,45 +23,54 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '536'
-ht-degree: 84%
+source-wordcount: '510'
+ht-degree: 11%
 ---
-# Estimar el aumento de ingresos
+# Estimar el aumento de ingresos {#estimating-lift}
 
-Use [!DNL Adobe Target] para calcular el aumento de ingresos que obtendría si todos los usuarios vieran la experiencia ganadora.
+>[!BEGINSHADEBOX]
+
+**En esta página:** Descubra cómo [!DNL Target] calcula el aumento de ingresos si todos los visitantes ven la experiencia ganadora y si no se muestra la estimación.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
->El alza estimada no está disponible para las [!UICONTROL actividades de segmentación de experiencias] (XT) en este momento.
+>El alza estimada no está disponible para las **[!UICONTROL actividades de segmentación de experiencias]** (XT) en este momento.
 
-La característica de alza estimada está desactivada de manera predeterminada. Se puede habilitar en las preferencias de cuenta. Solo los usuarios administradores de Experience Cloud pueden habilitar o deshabilitar esta característica. Si se deshabilita el alza estimada, los campos correspondientes no aparecerán en la interfaz. Deshabilitar esta característica no genera pérdidas de datos, incluidos los datos usados para los cálculos. Los cálculos se basan en datos recopilados, independientemente de si la característica está habilitada o no.
+[!DNL Adobe Target] puede calcular el aumento de ingresos que se lograría si todos los visitantes vieran la experiencia ganadora y las tendencias continuaran como lo hicieron durante la prueba. La estimación se basa en el alza conseguida por la experiencia ganadora y en el número total de visitantes a lo largo de la duración de la actividad.
 
 >[!IMPORTANT]
 >
->El alza estimada es solo una aproximación. Su precisión depende de varios factores, como las cifras previstas si continuaran las tendencias actuales. Estos valores se calculan según el rendimiento anterior y no debe utilizarse como orientación financiera. Los resultados futuros pueden variar.
+>El alza estimada es solo una aproximación. Su precisión depende de varios factores, como las cifras previstas si continuaran las tendencias actuales. Los valores se basan en el rendimiento anterior y no deben utilizarse como orientación financiera. Los resultados futuros pueden variar.
 
-Esto calcula el aumento obtenido por la experiencia ganadora y el número total de visitantes en toda la duración de la actividad, y muestra el aumento que obtendría si todos los visitantes vieran la experiencia ganadora y las tendencias continuaran igual que durante la prueba.
+La característica de alza estimada está desactivada de manera predeterminada. Solo los usuarios administradores de [!DNL Experience Cloud] pueden habilitarlo o deshabilitarlo en las preferencias de cuenta. Para obtener más información, consulte [Configurar informes](/help/main/administrating-target/reporting.md). Cuando la función está desactivada, los campos correspondientes no aparecen en la interfaz. Si se deshabilita no se pierden datos, incluidos los datos utilizados para las estimaciones, porque esos datos se recopilan independientemente de si la función está habilitada o no.
 
-El aumento estimado en los ingresos se calcula en función de los ingresos por visita (RPV) obtenidos de la métrica del objetivo principal.
+## Cómo se calcula la estimación
 
-El alza estimada se calcula mediante la fórmula siguiente: (&lt;winning experience RPV> - &lt;control experience RPV&lt;)&#42;&lt;total number of visitors in the activity>
+El alza estimada de ingresos se basa en los ingresos por visita (RPV) de la métrica **[!UICONTROL Objetivo principal]**, usando la siguiente fórmula:
 
-El número resultante se redondea a un decimal, como máximo, si la forma corta tiene un solo dígito antes del decimal. Por ejemplo: 1,6 millones de dólares, 60 000 dólares, 900 dólares, 8500 dólares, 205 000 dólares
+`(<winning experience RPV> - <control experience RPV>) * <total number of visitors in the activity>`
 
-Por ejemplo, si la experiencia ganadora muestra un aumento de 0,59 dólares y la experiencia de control muestra un aumento de 0,15 dólares, la estimación calculará un aumento de 0,44 dólares por visitante. Si tiene 75 000 visitantes, el aumento de ingresos resultante será de 33 000 dólares si todos los visitantes ven la experiencia ganadora y continúan las tendencias actuales.
+El resultado se condensa y se redondea a un máximo de un decimal cuando la forma condensada tiene un solo dígito antes del decimal. Por ejemplo: 1,6 millones de dólares, 60 mil dólares, 900 dólares, 8500 dólares, 205 mil dólares.
 
-Igualmente, si la experiencia ganadora muestra un aumento de 0,17 dólares en la experiencia de control y recibe 192 000 visitantes durante toda la prueba, si continúan las tendencias actuales puede prever un aumento de ingresos de 32 640 dólares.
+Veamos los siguientes ejemplos:
 
-El alza estimada en el campo de ingresos se muestra como “---” en las siguientes circunstancias:
+* La experiencia ganadora muestra un alza de 0,59 $ y la experiencia de control muestra un alza de 0,15 $, una diferencia de 0,44 $ por visitante. Con 75 000 visitantes, el aumento de ingresos es de 33 000 $ si todos los visitantes ven la experiencia ganadora y las tendencias actuales continúan.
+* La experiencia ganadora muestra un alza de 0,17 $ sobre la experiencia de control y la prueba ha tenido 192 000 visitantes. El aumento de ingresos previsto es de 32.640 dólares si continúan las tendencias actuales.
 
-* Si no hay suficientes visitantes para realizar un cálculo razonable.
-* Si no se ha proporcionado el valor estimado de la métrica en la página de configuración de la métrica.
-* Si la experiencia que da mejores resultados es la de control.
+Los ingresos estimados si el 100% de los visitantes ven la experiencia ganadora aparecen en la parte superior de los informes de [!DNL Target].
 
-Al configurar los objetivos de una actividad, el campo Valor estimado proporciona un valor para el objetivo. Este valor permite a Target calcular el alza estimada de ingresos. Este campo es opcional; sin embargo, los ingresos en aumento de las métricas sin ingresos no se pueden calcular sin él. El tipo de datos es moneda. Este campo se muestra de forma progresiva después de que el usuario indique la acción realizada para alcanzar el objetivo.
+## Valor estimado de una meta
 
-Los ingresos estimados si el 100 % de los visitantes ven la experiencia ganadora se muestra en la parte superior de los informes de Target.
+Al configurar los objetivos de una actividad, el campo **[!UICONTROL Valor estimado]** proporciona un valor monetario para la meta. Este valor permite que [!DNL Target] calcule el alza estimada de ingresos. El campo es opcional, pero los ingresos incrementales de cualquier métrica que no sea de ingresos no se pueden calcular sin él. El tipo de datos es moneda y el campo se muestra progresivamente después de que el usuario indique la acción realizada para satisfacer el objetivo.
+
+El alza estimada en el campo de ingresos muestra &quot;—&quot; en las siguientes circunstancias:
+
+* No ha habido suficientes visitantes para calcular una estimación razonable.
+* No se ha proporcionado ningún valor estimado para la métrica en la página de configuración de métrica.
+* La experiencia con mejor rendimiento es el control.
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

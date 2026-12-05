@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -25,15 +25,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Descubra cómo el [!UICONTROL Compositor de experiencias visuales] (VEC) actualizado introducido en la versión [!DNL Adobe Target Standard/Premium] 25.2.1 difiere de la versión anterior.
+**En esta página:** Descubra cómo el **[!UICONTROL Compositor de experiencias visuales]** (VEC) actualizado introducido en la versión [!DNL Adobe Target Standard/Premium] 25.2.1 difiere de la versión anterior.
 
 >[!ENDSHADEBOX]
 
-La versión de [!DNL Adobe Target Standard/Premium] 25.2.1 (17 de febrero de 2025) presenta un [!UICONTROL Compositor de experiencias visuales] (VEC) actualizado. Este artículo explica las diferencias entre las versiones anteriores y actualizadas del VEC.
+La versión de [!DNL Adobe Target Standard/Premium] 25.2.1 (17 de febrero de 2025) presenta un **[!UICONTROL Compositor de experiencias visuales]** (VEC) actualizado. Este artículo explica las diferencias entre las versiones anteriores y actualizadas del VEC.
 
 >[!IMPORTANT]
 >
->El [!UICONTROL Compositor de experiencias visuales] actualizado requiere la extensión [!DNL Adobe Experience Cloud] [**[!UICONTROL Ayuda de edición visual &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) disponible en [!DNL Chrome Web Store].
+>El **[!UICONTROL Compositor de experiencias visuales]** actualizado requiere la extensión [!DNL Adobe Experience Cloud] [**[!UICONTROL Ayuda de edición visual &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) disponible en [!DNL Chrome Web Store].
 
 El VEC se muestra cuando se crea una actividad o cuando se edita una actividad existente.
 
@@ -75,7 +75,7 @@ Para abrir el carril **[!UICONTROL Modificaciones]**, haga clic en el icono **[!
 
 El carril **[!UICONTROL Modificaciones]** muestra todos los cambios realizados en la página en el VEC y permite cambios adicionales (como Selector de CSS, Mbox y Código personalizado).
 
-Haga clic en el icono **[!UICONTROL Más opciones]** ( ![Icono de más acciones](/help/main/assets/icons/MoreSmall.svg) ) para agregar una modificación, eliminar todas las modificaciones o eliminar todas las modificaciones no válidas. Haga clic en **[!UICONTROL Seleccionar]** para realizar operaciones masivas: **[!UICONTROL Aplicar a todas las páginas]** o **[!UICONTROL Eliminar]**.
+Haga clic en el icono **[!UICONTROL Más opciones]** ( ![Icono de más acciones](/help/main/assets/icons/MoreSmall.svg) ) para agregar una modificación, eliminar todas las modificaciones o eliminar todas las modificaciones no válidas. Haga clic en **[!UICONTROL Select]** para realizar operaciones masivas: **[!UICONTROL Aplicar a todas las páginas]** o **[!UICONTROL Eliminar]**.
 
 Para volver a mostrar el carril **[!UICONTROL Modificaciones]**, haga clic en el icono **[!UICONTROL Ocultar modificaciones]** ( ![Mostrar modificaciones](/help/main/assets/icons/History.svg) ) en el carril **[!UICONTROL Modificaciones]**.
 
@@ -133,7 +133,7 @@ La siguiente ilustración muestra los cambios de interfaz de usuario de alto niv
 
 ## Más información sobre la IU actualizada
 
-* [[!DNL Target Standard/Premium] 25.2.1 (17 de febrero de 2025) notas de la versión](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Proporciona un resumen de los cambios clave de la interfaz de usuario en [!DNL Target] para **[!UICONTROL Actividades]**, **[!UICONTROL Recommendations]** y [!UICONTROL Compositor de experiencias visuales] (VEC).
+* [[!DNL Target Standard/Premium] 25.2.1 (17 de febrero de 2025) notas de la versión](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Proporciona un resumen de los cambios clave de la interfaz de usuario en [!DNL Target] para **[!UICONTROL Actividades]**, **[!UICONTROL Recommendations]** y **[!UICONTROL Compositor de experiencias visuales]** (VEC).
 
 * [[!DNL Target Standard/Premium] 25.1.1 (9 de enero de 2025) notas de la versión](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): Proporciona un resumen de los cambios clave de la interfaz de usuario en [!DNL Target] para la **[!UICONTROL Biblioteca de ofertas]**.
 
@@ -141,6 +141,6 @@ La siguiente ilustración muestra los cambios de interfaz de usuario de alto niv
 
 * [[!UICONTROL Compositor de experiencias visuales] opciones](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): Explica la interfaz de usuario de VEC actualizada y sus opciones.
 
-* [[!DNL Target] Preguntas más frecuentes sobre la actualización de la interfaz de usuario](/help/main/c-intro/updated-ui-faq.md): responde preguntas comunes sobre la nueva interfaz de usuario de [!DNL Target] y [!UICONTROL Compositor de experiencias visuales] (VEC), incluidos los cambios de navegación, las ubicaciones de las características y la obsolescencia de la opción de versión de la interfaz de usuario temporal.
+* [[!DNL Target] Preguntas más frecuentes sobre la actualización de la interfaz de usuario](/help/main/c-intro/updated-ui-faq.md): responde preguntas comunes sobre la nueva interfaz de usuario de [!DNL Target] y **[!UICONTROL Compositor de experiencias visuales]** (VEC), incluidos los cambios de navegación, las ubicaciones de las características y la obsolescencia de la opción de versión de la interfaz de usuario temporal.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

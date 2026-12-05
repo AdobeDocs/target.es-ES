@@ -1,7 +1,7 @@
 ---
 keywords: formación;certificación;Target;cursos en línea;cursos;clase;clases
 description: Busque las clases y certificaciones de Adobe [!DNL Target] que ofrecen los servicios de formación de Adobe.
-title: ¿Dónde puedo encontrar clases de formación y certificación?
+title: Capacitación y certificación
 feature: Overview
 role: User
 level: Beginner
@@ -19,20 +19,25 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 89%
+source-wordcount: '109'
+ht-degree: 33%
 ---
-# Capacitación y certificación
+# Capacitación y certificación {#training-and-certification}
 
-Los Servicios de formación de Adobe ofrecen clases y certificaciones para productos y soluciones de Adobe, incluido Adobe Target.
+>[!BEGINSHADEBOX]
 
-Para ver una lista de los cursos en línea y los presenciales con profesor, visite el [sitio web de formación para clientes de Adobe](https://training.adobe.com/training/courses.html#solution=adobeTarget).
+**En esta página:** Busque las clases y certificaciones que Adobe Training Services ofrece para [!DNL Adobe Target], así como los contactos de cada región.
 
-Para obtener más información, póngase en contacto con el centro de Adobe Training Services de su zona geográfica.
+>[!ENDSHADEBOX]
 
-| EE. UU. | [ats@adobe.com](mailto:ats@adobe.com) |
+Los servicios de formación de Adobe ofrecen clases y certificaciones para productos y soluciones de Adobe, entre los que se incluyen [!DNL Adobe Target]. Para obtener una lista de los cursos presenciales y en línea disponibles, visite el [sitio web de Adobe Customer Training](https://training.adobe.com/training/courses.html#solution=adobeTarget).
+
+Para obtener más información, póngase en contacto con el centro de servicios de formación de Adobe para el área geográfica:
+
+| Región | Contacto |
 |---|---|
+| EE. UU. | [ats@adobe.com](mailto:ats@adobe.com) |
 | Europa, Oriente Medio y África | [ats_emea@adobe.com](mailto:ats_emea@adobe.com) |
 | Asia-Pacífico | [ats_apac@adobe.com](mailto:ats_apac@adobe.com) |

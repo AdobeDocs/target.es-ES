@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1114'
 ht-degree: 10%
 ---
 # Crear una actividad de prueba A/B {#create-ab-activity}
@@ -46,7 +46,7 @@ Use **[!UICONTROL Compositor de experiencias visuales]** (VEC) en [!DNL Adobe Ta
 >
 >Además de la actividad **[!UICONTROL Prueba A/B]** manual **(predeterminada) (que se describe en este artículo), [!DNL Target] proporciona dos tipos adicionales de actividades de**&#x200B;[!UICONTROL &#x200B; Prueba A/B &#x200B;]&#x200B;**:**&#x200B;[!UICONTROL &#x200B; Asignación automática &#x200B;]&#x200B;**y**&#x200B;[!UICONTROL &#x200B; Segmentación automática &#x200B;]&#x200B;**.**
 >
->Consulte [Tipos de actividades de pruebas A/B](/help/main/c-activities/t-test-ab/test-ab.md#types) en *Información general sobre las pruebas A/B*.
+>Consulte [Tipos de actividades de pruebas A/B](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 La actividad sigue el flujo de trabajo guiado de tres pasos del VEC:
 

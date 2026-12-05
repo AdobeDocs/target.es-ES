@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 >[!ENDSHADEBOX]
 
-La vista previa de las recomendaciones antes de iniciar una actividad confirma que los resultados están disponibles. Esto se aplica a las actividades de [!UICONTROL Recommendations], [!UICONTROL Prueba A/B] y [!UICONTROL Segmentación de experiencias] (XT) que contienen [ofertas de Recommendations](/help/main/c-recommendations/recommendations-as-an-offer.md). [!DNL Target Recommendations] ofrece varias formas de obtener una vista previa de las recomendaciones.
+La vista previa de las recomendaciones antes de iniciar una actividad confirma que los resultados están disponibles. Esto se aplica a las actividades de **[!UICONTROL Recommendations]**, **[!UICONTROL Prueba A/B]** y **[!UICONTROL Segmentación de experiencias]** (XT) que contienen [ofertas de Recommendations](/help/main/c-recommendations/recommendations-as-an-offer.md). [!DNL Target Recommendations] ofrece varias formas de obtener una vista previa de las recomendaciones.
 
 ## Comprobación del estado del algoritmo {#check-status}
 

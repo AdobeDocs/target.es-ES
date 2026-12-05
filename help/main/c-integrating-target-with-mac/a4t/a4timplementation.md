@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 4%
+source-wordcount: '1025'
+ht-degree: 5%
 ---
 # Implementación de Analytics for [!DNL Target] {#a4t-implementation}
 
@@ -56,9 +56,9 @@ Los siguientes pasos implementan la integración en un sitio que utiliza Platfor
 
 1. [Instalar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=es) y [configurar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=es) Platform Web SDK en las páginas del sitio. SDK entrega [!DNL Target] experiencias y aplica [!DNL Analytics] con fines de seguimiento y análisis.
 
-1. Habilite las opciones de informes. En la interfaz de usuario de [!DNL Target], haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Informes]** y, a continuación, elija **[!UICONTROL Seleccionar por actividad]** o **[!UICONTROL Adobe Analytics]**.
+1. Habilite las opciones de informes. En la interfaz de usuario de [!DNL Target], haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Informes]** y, a continuación, elija **[!UICONTROL Select por actividad]** o **[!UICONTROL Adobe Analytics]**.
 
-   * **[!UICONTROL Seleccionar por actividad]** permite elegir entre [!DNL Target] y [!DNL Analytics] cuando se crea cada actividad.
+   * **[!UICONTROL Select por actividad]** permite elegir entre [!DNL Target] y [!DNL Analytics] cuando se crea cada actividad.
    * **[!UICONTROL Adobe Analytics]** establece [!DNL Analytics] como el origen de informes para todas las actividades que se crean.
 
 ## ![distintivo de at.js](/help/main/assets/atjs.png) Pasos de implementación para at.js {#section_73961BAD5BB4430A95E073DE5C026277}
@@ -71,11 +71,11 @@ Los siguientes pasos implementan la integración en un sitio que usa at.js. Las 
 
 1. Implemente el servicio de ID de visitante de Experience Cloud, que identifica a los usuarios en [!DNL Adobe Experience Cloud] soluciones. Implementar o migrar a la versión requerida del ID de visitante de Experience Cloud.
 
-   Para obtener instrucciones de configuración, consulte [Implementación del servicio Experience Cloud ID para Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=es) en la documentación de *Servicio de ID de visitante de Experience Cloud*.
+   Para obtener instrucciones de configuración, consulte [Implementación del servicio Experience Cloud ID para Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=es).
 
 1. Actualice AppMeasurement para JavaScript o s_code. Implemente o migre a la versión requerida de appMeasurement.js.
 
-   Para obtener una nueva implementación, consulte [Descripción general de la implementación de JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=es) en la *Guía de implementación de Analytics*. Para una migración, consulte [Migración a AppMeasurement para JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=es) en la misma guía.
+   Para ver una nueva implementación, consulte [Descripción general de la implementación de JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=es). Para realizar una migración, consulte [Migración a AppMeasurement para JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=es).
 
 1. Descargue y actualice at.js. Implemente o migre a la versión requerida de at.js con la cuenta de producción. No se requieren modificaciones en el código.
 
@@ -115,7 +115,7 @@ Los siguientes pasos implementan la integración en un sitio que usa at.js. Las 
    }
    ```
 
-   La carga útil se puede reenviar a [!DNL Analytics] mediante la [API de inserción de datos](https://helpx.adobe.com/es/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). Para las actividades de Asignación automática y Segmentación automática, sessionId también debe reenviarse. Para obtener más información, consulte [Informes de Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=es){target=_blank} en la guía de *SDK de Adobe Target*.
+   La carga útil se puede reenviar a [!DNL Analytics] mediante la [API de inserción de datos](https://helpx.adobe.com/es/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). Para las actividades de Asignación automática y Segmentación automática, sessionId también debe reenviarse. Para obtener más información, consulte [Informes de Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=es){target=_blank}.
 
    +++
 
@@ -187,9 +187,9 @@ Los siguientes pasos implementan la integración en un sitio que usa at.js. Las 
 
 1. (Opcional) Elimine el código de integración anterior. Adobe recomienda eliminar la integración anterior para simplificar la implementación y para eliminar la necesidad de resolver discrepancias entre los sistemas. Se puede eliminar cualquier código implementado para una integración anterior de SC a T&amp;T, incluido `mboxLoadSCPlugin`.
 
-1. Habilite las opciones de informes. En la interfaz de usuario de [!DNL Target], haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Informes]** y, a continuación, elija **[!UICONTROL Seleccionar por actividad]** o **[!UICONTROL Adobe Analytics]**.
+1. Habilite las opciones de informes. En la interfaz de usuario de [!DNL Target], haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Informes]** y, a continuación, elija **[!UICONTROL Select por actividad]** o **[!UICONTROL Adobe Analytics]**.
 
-   * **[!UICONTROL Seleccionar por actividad]** permite elegir entre [!DNL Target] y [!DNL Analytics] cuando se crea cada actividad.
+   * **[!UICONTROL Select por actividad]** permite elegir entre [!DNL Target] y [!DNL Analytics] cuando se crea cada actividad.
    * **[!UICONTROL Adobe Analytics]** establece [!DNL Analytics] como el origen de informes para todas las actividades que se crean.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4timplementation.md}}

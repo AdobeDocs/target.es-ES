@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1278'
 ht-degree: 6%
@@ -51,7 +51,7 @@ Algunos ejemplos de ofertas remotas son:
 
 >[!NOTE]
 >
->Las ofertas remotas se pueden crear en la página **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]** o en el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md). No se pueden crear ni aplicar en el [!UICONTROL Compositor de experiencias visuales] (VEC) porque el contenido se inserta en las ubicaciones de solicitud [!DNL Target], que probablemente no sean apropiadas para una solicitud [!DNL Target] global.
+>Las ofertas remotas se pueden crear en la página **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]** o en el [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md). No se pueden crear ni aplicar en el **[!UICONTROL Compositor de experiencias visuales]** (VEC) porque el contenido se inserta en las ubicaciones de solicitud [!DNL Target], que probablemente no sean apropiadas para una solicitud [!DNL Target] global.
 
 ## Prácticas recomendadas para utilizar ofertas remotas {#section_7718512D08E14121B6F6B8C38134F4BC}
 
@@ -71,7 +71,7 @@ Las siguientes prácticas recomendadas se aplican a ofertas remotas en actividad
 * Cuando la oferta reside en el mismo dominio que las solicitudes de [!DNL Target], la opción **[!UICONTROL En el sitio en la caché]** permite direcciones URL relativas para la ubicación de la oferta. Cuando la actividad pasa de los servidores de ensayo a la producción, el contenido permanece accesible sin un cambio manual de la dirección URL.
 
 * Para una prueba que involucre datos generados dinámicamente por el servidor, la opción **[!UICONTROL Dinámica in situ]** podría ser la correcta.
-* Para probar solamente la apariencia del contenido de ofertas remotas existente, use [!UICONTROL Compositor de experiencias visuales] para cambiar la apariencia del contenido devuelto desde el sistema de administración de contenido.
+* Para probar solamente la apariencia del contenido de ofertas remotas existente, use **[!UICONTROL Compositor de experiencias visuales]** para cambiar la apariencia del contenido devuelto desde el sistema de administración de contenido.
 * La [matriz de selección de ofertas remotas](#reference_B23BEDD29DDD47709A7651AFD27E776B) ayuda a elegir el tipo de oferta que mejor se adapte a un caso específico. Si tiene alguna pregunta, consulte con el representante de cuentas.
 
 ## [!UICONTROL Direcciones URL en caché] y [!UICONTROL dinámicas en el sitio] {#url-type}
@@ -126,7 +126,7 @@ La matriz de selección de ofertas remotas ayuda a decidir qué tipo de oferta r
 
 ## Crear una oferta remota desde la página [!UICONTROL Ofertas de código] {#create-from-code-offers}
 
-Una oferta remota creada en la página [!UICONTROL Ofertas de código] hace referencia al contenido alojado en un CMS o en otro sistema, para que [!DNL Target] pueda entregar este contenido en las actividades.
+Una oferta remota creada en la página **[!UICONTROL Ofertas de código]** hace referencia al contenido alojado en un CMS o en otro sistema, para que [!DNL Target] pueda entregar este contenido en las actividades.
 
 1. Haga clic en **[!UICONTROL Ofertas]** y seleccione la pestaña **[!UICONTROL Ofertas de código]**.
 1. Haga clic en **[!UICONTROL Crear oferta]** > **[!UICONTROL Oferta remota]**.
@@ -135,11 +135,11 @@ Una oferta remota creada en la página [!UICONTROL Ofertas de código] hace refe
 
 1. En el cuadro de diálogo **[!UICONTROL Crear oferta remota]**, escriba un nombre descriptivo para la oferta.
 
-   Un nombre descriptivo ayuda a los usuarios a localizar rápidamente la oferta en la biblioteca [!UICONTROL Ofertas].
+   Un nombre descriptivo ayuda a los usuarios a localizar rápidamente la oferta en la biblioteca **[!UICONTROL Ofertas]**.
 
-1. (Condicional) Para una [[!DNL Target Premium] cuenta](/help/main/c-intro/intro.md#premium), seleccione el [espacio de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Condicional) Para una [[!DNL Target Premium] cuenta](/help/main/c-intro/intro.md#premium), seleccione el [espacio de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
-1. Seleccione el tipo de URL **[!UICONTROL En la caché del sitio]** o **[!UICONTROL Dinámico en el sitio]**. Ver [URL dinámicas en el sitio y en caché](#url-type).
+1. Select el tipo de dirección URL **[!UICONTROL En la caché del sitio]** o **[!UICONTROL Dinámica en el sitio]**. Ver [URL dinámicas en el sitio y en caché](#url-type).
 
    ![Cambiar diálogo de oferta de redireccionamiento con una oferta de redireccionamiento seleccionada y el botón Agregar](assets/remote_offer_1.png)
 
@@ -163,11 +163,11 @@ También se puede crear una oferta remota mientras se crea una actividad en [Com
 
 1. Introduzca un nombre descriptivo para la oferta.
 
-   Un nombre descriptivo ayuda a los usuarios a localizar rápidamente la oferta en la biblioteca [!UICONTROL Assets].
+   Un nombre descriptivo ayuda a los usuarios a localizar rápidamente la oferta en la biblioteca **[!UICONTROL Assets]**.
 
-1. (Condicional) Para una [[!DNL Target Premium] cuenta](/help/main/c-intro/intro.md#premium), seleccione el [espacio de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Condicional) Para una [[!DNL Target Premium] cuenta](/help/main/c-intro/intro.md#premium), seleccione el [espacio de trabajo](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
-1. Seleccione el tipo de URL **[!UICONTROL En la caché del sitio]** o **[!UICONTROL Dinámico en el sitio]**. Ver [URL dinámicas en el sitio y en caché](#url-type).
+1. Select el tipo de dirección URL **[!UICONTROL En la caché del sitio]** o **[!UICONTROL Dinámica en el sitio]**. Ver [URL dinámicas en el sitio y en caché](#url-type).
 
    ![Cambiar diálogo de oferta de redireccionamiento con una oferta de redireccionamiento seleccionada y el botón Agregar](assets/remote_offer_1.png)
 
@@ -177,9 +177,9 @@ También se puede crear una oferta remota mientras se crea una actividad en [Com
 
 ## Usar ofertas remotas en actividades {#use-remote-offers}
 
-Las ofertas remotas se aplican con [[!UICONTROL Compositor de experiencias basadas en formularios]](/help/main/c-experiences/form-experience-composer.md), una interfaz no visual para crear experiencias y ofertas. El compositor es útil en las actividades [!UICONTROL Pruebas A/B], [!UICONTROL Segmentación de experiencias] (XT), [!UICONTROL Automated Personalization] (AP) y [!UICONTROL Recommendations] cuando el [!UICONTROL Compositor de experiencias visuales] no está disponible o es práctico, por ejemplo para crear experiencias que usan ofertas remotas. Actualmente, las ofertas remotas no se pueden aplicar en el [!UICONTROL Compositor de experiencias visuales] (VEC).
+Las ofertas remotas se aplican con [[!UICONTROL Compositor de experiencias basadas en formularios]](/help/main/c-experiences/form-experience-composer.md), una interfaz no visual para crear experiencias y ofertas. El compositor es útil en las actividades **[!UICONTROL Pruebas A/B]**, **[!UICONTROL Segmentación de experiencias]** (XT), **[!UICONTROL Automated Personalization]** (AP) y **[!UICONTROL Recommendations]** cuando el **[!UICONTROL Compositor de experiencias visuales]** no está disponible o es práctico, por ejemplo para crear experiencias que usan ofertas remotas. Actualmente, las ofertas remotas no se pueden aplicar en el **[!UICONTROL Compositor de experiencias visuales]** (VEC).
 
-1. Cree o edite una actividad en [!UICONTROL Compositor de experiencias basadas en formularios].
+1. Cree o edite una actividad en **[!UICONTROL Compositor de experiencias basadas en formularios]**.
 
    Consulte [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md) para obtener instrucciones detalladas paso a paso.
 
@@ -189,7 +189,7 @@ Las ofertas remotas se aplican con [[!UICONTROL Compositor de experiencias basad
 
    ![Cambiar diálogo de oferta de redireccionamiento con una oferta de redireccionamiento seleccionada y el botón Agregar](assets/remote_offer_3.png)
 
-1. Seleccione la oferta remota en el cuadro de diálogo **[!UICONTROL Cambiar oferta remota]** y, a continuación, haga clic en **[!UICONTROL Agregar]**.
+1. Select la oferta remota en el cuadro de diálogo **[!UICONTROL Cambiar oferta remota]** y, a continuación, haga clic en **[!UICONTROL Agregar]**.
 
 1. Termine de configurar la actividad.
 

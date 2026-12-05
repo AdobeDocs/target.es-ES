@@ -1,7 +1,7 @@
 ---
 keywords: implementar;implementación
-description: Obtenga información sobre cómo implementar Adobe [!DNL Target] en el sitio. Establezca la configuración global, el método de implementación (AEP Web SDK o at.js) y mucho más.
-title: ¿Cómo se implementa [!DNL Target] en mi sitio?
+description: Obtenga información sobre cómo implementar Adobe [!DNL Target] en un sitio, incluida la configuración global y el método de implementación (AEP Web SDK o at.js).
+title: Implementación
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -28,21 +28,27 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '186'
-ht-degree: 29%
+source-wordcount: '202'
+ht-degree: 11%
 ---
-# Implementación
+# Implementación {#implementation}
 
-Antes de empezar a usar [!DNL Adobe Target], debe implementarlo en su sitio, comprender algunos conceptos y términos básicos, familiarizarse con el funcionamiento de [!DNL Target] y con su integración con la infraestructura, y comprender cómo el sistema [!DNL Target] realiza el seguimiento de los visitantes.
+>[!BEGINSHADEBOX]
 
-Para obtener más información, vea los distintos temas en [Implementar Target](/help/main/c-implementing-target/implementing-target.md).
+**En esta página:** Aprenda a abrir la página **[!UICONTROL Implementación]** y a encontrar las instrucciones para implementar [!DNL Target] en un sitio.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] debe implementarse en el sitio para poder usarse. La implementación requiere una comprensión de algunos conceptos y términos básicos, de cómo funciona [!DNL Target] e se integra con la infraestructura, y de cómo el sistema [!DNL Target] realiza el seguimiento de los visitantes. Para obtener más información, vea los temas en [Implementar Target](/help/main/c-implementing-target/implementing-target.md).
 
 >[!NOTE]
 >
->Etiquetas en [!DNL Adobe Experience Platform] es el método preferido para implementar [!DNL Target]. Las etiquetas de [!DNL Adobe Experience Platform] son la siguiente generación de funcionalidades de administración de etiquetas de [!DNL Adobe]. Las etiquetas ofrecen a los clientes una forma sencilla de implementar y administrar todas las etiquetas de análisis, marketing y publicidad necesarias para potenciar las importantes experiencias del cliente. Para obtener más información, consulte [Implementar [!DNL Target] usando [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html?lang=es){target=_blank}.
+>Etiquetas en [!DNL Adobe Experience Platform] es el método preferido para implementar [!DNL Target]. Las etiquetas son la función de administración de etiquetas de próxima generación de [!DNL Adobe] y ofrecen a los clientes una alternativa sencilla para implementar y administrar las etiquetas de análisis, marketing y publicidad necesarias para potenciar las importantes experiencias del cliente. Para obtener más información, consulte [Implementar [!DNL Target] usando [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html?lang=es){target=_blank}.
 
-1. Para obtener acceso a la página [!UICONTROL Implementación], haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Implementación]**.
+1. Para obtener acceso a la página **[!UICONTROL Implementación]**, haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Implementación]**.
 
-1. Para obtener información aplicable a la configuración de esta página, consulte [Implementar Target sin un administrador de etiquetas](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=es){target=_blank}.
+   ![Página de informes](/help/main/administrating-target/assets/implementation.png)
+
+1. Para obtener información acerca de la configuración de esta página, consulte [Implementar Target sin un administrador de etiquetas](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=es){target=_blank}.

@@ -1,7 +1,7 @@
 ---
 keywords: recomendaciones;actividad de recomendaciones;criterios;algoritmo
 description: Obtenga información sobre cómo seleccionar los criterios (reglas que determinan qué productos o contenido recomendar) que se usarán en la actividad de Recommendations de Adobe [!DNL Target].
-title: ¿Cómo selecciono criterios para una actividad de Recommendations?
+title: ¿Cómo configuro los criterios de Select para una actividad de Recommendations?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User
@@ -16,14 +16,14 @@ feature_v2:
 subfeature_v2:
   - id: ed58f4a1-16eb-4c8c-b505-be9da766a9ec
     internal-label: Recommendations
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 62%
 ---
 # Seleccionar criterios
 
-Seleccione los [criterios](/help/main/c-recommendations/c-algorithms/algorithms.md) que usará en su actividad [!DNL Adobe Target Recommendations]. Los criterios son reglas que determinan qué productos se recomiendan en función de un conjunto predeterminado de comportamientos del visitante.
+Select los [criterios](/help/main/c-recommendations/c-algorithms/algorithms.md) que debe usar en su actividad [!DNL Adobe Target Recommendations]. Los criterios son reglas que determinan qué productos se recomiendan en función de un conjunto predeterminado de comportamientos del visitante.
 
 Puede probar distintos tipos de recomendaciones entre sí si agrega más de un criterio.
 
@@ -37,14 +37,14 @@ Si selecciona varios criterios, el tráfico se distribuye uniformemente entre lo
 
 **Para seleccionar criterios:**
 
-1. Mientras [crea una nueva recomendación](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity), en el cuadro de diálogo **[!UICONTROL Seleccionar criterios]**, busque y seleccione uno o más criterios.
+1. Mientras [crea una nueva recomendación](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity), en el cuadro de diálogo **[!UICONTROL Criterios de Select]**, busque y seleccione uno o varios criterios.
 
-   Puede usar el filtro [!UICONTROL Tipo de sector], el filtro [!UICONTROL Tipo de página] y la casilla de verificación [!UICONTROL Compatible] para filtrar la lista de criterios. Estas opciones le ayudan a encontrar los criterios deseados.
+   Puede usar el filtro **[!UICONTROL Tipo de sector]**, el filtro **[!UICONTROL Tipo de página]** y la casilla de verificación **[!UICONTROL Compatible]** para filtrar la lista de criterios. Estas opciones le ayudan a encontrar los criterios deseados.
 
    * **Tipo de sector:** el tipo de sector se usa para categorizar los criterios de [!DNL Recommendations]. Para cambiar el sector predeterminado, haz clic en **[!UICONTROL Recommendations]** > **[!UICONTROL Configuración]** y selecciona la configuración **[!UICONTROL Sector vertical]** que desees.
    * **Tipo de página:** el tipo de página sirve para categorizar las recomendaciones. También hay criterios integrados que se pueden elegir para cada tipo de página.
    * **Compatible:** muestra solo aquellos criterios en los que la página seleccionada pasa los datos necesarios. No todos los criterios se ejecutarán correctamente en cada página. La página o el mbox necesitan pasar `entity.id` o `entity.categoryId` para que las recomendaciones de la categoría actual o el elemento actual sean compatibles. En general, se recomienda mostrar solamente criterios compatibles. Sin embargo, si desea que haya disponibles criterios incompatibles para la actividad, desmarque la casilla de verificación **[!UICONTROL Compatible]**. Esta opción se puede deshabilitar o habilitar en la configuración: **[!UICONTROL Recommendations]** > **[!UICONTROL Configuración]**.
 
-1. Haga clic en **[!UICONTROL Siguiente]** para mostrar el cuadro de diálogo [Seleccionar diseño](/help/main/c-recommendations/c-design-overview/design-overview.md).
+1. Haga clic en **[!UICONTROL Siguiente]** para mostrar el cuadro de diálogo [Diseño de Select](/help/main/c-recommendations/c-design-overview/design-overview.md).
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-algo-select-rec.md}}

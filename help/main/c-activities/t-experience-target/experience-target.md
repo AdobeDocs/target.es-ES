@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -40,19 +40,19 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL Segmentación de experiencias] (XT) ofrece contenido a una audiencia específica en función de un conjunto de reglas y criterios definidos por expertos en marketing. Es útil para definir reglas, como [targeting geográfico](/help/main/c-target/c-audiences/c-target-rules/geo.md), que dirigen un contenido o experiencia determinados a una audiencia concreta. Se pueden definir varias reglas en una sola actividad para entregar distintas variaciones de contenido a distintas audiencias.
+**[!UICONTROL Segmentación de experiencias]** (XT) ofrece contenido a una audiencia específica en función de un conjunto de reglas y criterios definidos por expertos en marketing. Es útil para definir reglas, como [targeting geográfico](/help/main/c-target/c-audiences/c-target-rules/geo.md), que dirigen un contenido o experiencia determinados a una audiencia concreta. Se pueden definir varias reglas en una sola actividad para entregar distintas variaciones de contenido a distintas audiencias.
 
-Cuando los visitantes ven el sitio, [!UICONTROL Segmentación de experiencias] evalúa a esos visitantes para determinar si cumplen con los criterios establecidos. Si cumplen los criterios, entran en la actividad y se muestra la experiencia diseñada para la audiencia correspondiente.
+Cuando los visitantes ven el sitio, **[!UICONTROL Segmentación de experiencias]** evalúa a esos visitantes para determinar si cumplen con los criterios establecidos. Si cumplen los criterios, entran en la actividad y se muestra la experiencia diseñada para la audiencia correspondiente.
 
-[!UICONTROL Segmentación de experiencias] es un primer paso en el mundo de la personalización y a menudo comienza con las pruebas A/B. Un especialista en marketing realiza una prueba A/B y, al usar las audiencias de informes, detecta que cada experiencia estimula a una audiencia diferente. [!UICONTROL Segmentación de experiencias] permite al especialista en mercadotecnia usar esa detección y cambiar a la segmentación de contenido a largo plazo para los distintos segmentos de audiencia.
+**[!UICONTROL Segmentación de experiencias]** es un primer paso en el mundo de la personalización y a menudo comienza con las pruebas A/B. Un especialista en marketing realiza una prueba A/B y, al usar las audiencias de informes, detecta que cada experiencia estimula a una audiencia diferente. **[!UICONTROL Segmentación de experiencias]** permite al especialista en mercadotecnia usar esa detección y cambiar a la segmentación de contenido a largo plazo para los distintos segmentos de audiencia.
 
 ## Escenario: de pruebas A/B a segmentación de experiencias {#xt-scenario}
 
 Supongamos que su sitio web cuenta con equipos al aire libre. Los informes de prueba A/B indican que tiene tres experiencias que se relacionan con distintas audiencias. Para aplicar este descubrimiento, quiere mostrar una imagen distinta en la página principal para atraer a cada audiencia, según la ubicación o las aficiones de los visitantes. Desea mostrar una imagen de senderismo a visitantes de Nueva Jersey, una imagen de navegación deportiva a visitantes de Hawai y una tercera imagen para una audiencia a la que le gusta el ciclismo.
 
-Una actividad [!UICONTROL Segmentación de experiencias] le permite segmentar estas tres audiencias con una imagen distinta para cada una. El siguiente vídeo describe cómo llevar las pruebas A/B al siguiente nivel con [!UICONTROL Segmentación de experiencias]. Muestra cómo hacer lo siguiente:
+Una actividad **[!UICONTROL Segmentación de experiencias]** le permite segmentar estas tres audiencias con una imagen distinta para cada una. El siguiente vídeo describe cómo llevar las pruebas A/B al siguiente nivel con **[!UICONTROL Segmentación de experiencias]**. Muestra cómo hacer lo siguiente:
 
-* Configure una actividad [!UICONTROL Segmentación de experiencias] mediante el flujo de trabajo guiado de tres pasos.
+* Configure una actividad **[!UICONTROL Segmentación de experiencias]** mediante el flujo de trabajo guiado de tres pasos.
 * Ofrezca contenido específico de la ubicación a audiencias en diferentes áreas geográficas, creando experiencias dirigidas a ambos estados y una tercera experiencia dirigida a los aficionados del ciclismo.
 * Reordene las tres experiencias para asegurarse de que el contenido correcto se entrega a la audiencia correcta.
 

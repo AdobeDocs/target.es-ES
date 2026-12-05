@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1167'
 ht-degree: 10%
 ---
 # Crear una actividad [!UICONTROL de asignación automática] {#create-auto-allocate-activity}
@@ -44,7 +44,7 @@ Use el **[!UICONTROL Compositor de experiencias visuales]** (VEC) en [!DNL Adobe
 
 >[!NOTE]
 >
->Además de la actividad **[!UICONTROL Asignación automática]** **[!UICONTROL Prueba A/B]** (que se describe en este artículo), [!DNL Target] proporciona dos tipos adicionales de actividades de **[!UICONTROL Prueba A/B]**: **[!UICONTROL Manual (predeterminado)]** y **[!UICONTROL Segmentación automática]**. Consulte [Tipos de actividades de pruebas A/B](/help/main/c-activities/t-test-ab/test-ab.md#types) en *Información general sobre las pruebas A/B*.
+>Además de la actividad **[!UICONTROL Asignación automática]** **[!UICONTROL Prueba A/B]** (que se describe en este artículo), [!DNL Target] proporciona dos tipos adicionales de actividades de **[!UICONTROL Prueba A/B]**: **[!UICONTROL Manual (predeterminado)]** y **[!UICONTROL Segmentación automática]**. Consulte [Tipos de actividades de pruebas A/B](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 La actividad sigue el flujo de trabajo guiado de tres pasos del VEC:
 

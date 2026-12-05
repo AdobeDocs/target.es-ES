@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
@@ -32,7 +32,7 @@ ht-degree: 31%
 
 Cree audiencias en [!DNL Adobe Target] para segmentar dispositivos móviles en función de parámetros como dispositivo móvil, tipo de dispositivo, proveedor de dispositivo, dimensiones de pantalla y muchos más.
 
-Por ejemplo, es posible que desee mostrar contenido distinto a los usuarios que visitan la página con un teléfono del que mostraría si visitaran con un equipo. En ese caso, podría seleccionar la audiencia [!UICONTROL Móvil] y luego seleccionar la opción **[!UICONTROL Es un teléfono móvil]**. A continuación, puede agregar cualquier detalle específico que sea importante para usted, como el tipo de teléfono, el tamaño de la pantalla (en píxeles), etc.
+Por ejemplo, es posible que desee mostrar contenido distinto a los usuarios que visitan la página con un teléfono del que mostraría si visitaran con un equipo. En ese caso, podría seleccionar la audiencia **[!UICONTROL Móvil]** y luego seleccionar la opción **[!UICONTROL Es un teléfono móvil]**. A continuación, puede agregar cualquier detalle específico que sea importante para usted, como el tipo de teléfono, el tamaño de la pantalla (en píxeles), etc.
 
 El destino para móviles se ofrece a través de [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), un servicio de DotMobi. DeviceAtlas es una completa base de datos de dispositivos móviles creada a partir de datos compilados de numerosas fuentes, entre las que se incluyen fabricantes y operadores de red. Estos datos se verifican y se validan para crear una gran base de datos exacta de dispositivos móviles.
 
@@ -88,7 +88,7 @@ Tenga en cuenta la siguiente información al segmentar dispositivos móviles:
 
 ### Dispositivos de destino que ejecuten iOS 12.2 o posterior
 
-Debido a los nuevos cambios introducidos en iOS 12.2, la creación de una audiencia con reglas definidas por [!UICONTROL Nombre de marketing de dispositivo] y [!UICONTROL Modelo de dispositivo] que especifique modelos de iPhone se ve afectada. [!DNL Target] ya no puede segmentar usuarios que tengan iPhone con iOS 12.2 (o posterior) instalado. Sin embargo, si estos usuarios no tienen iOS 12.2 (o posterior), la segmentación del modelo iPhone seguirá funcionando correctamente.
+Debido a los nuevos cambios introducidos en iOS 12.2, la creación de una audiencia con reglas definidas por **[!UICONTROL Nombre de marketing de dispositivo]** y **[!UICONTROL Modelo de dispositivo]** que especifique modelos de iPhone se ve afectada. [!DNL Target] ya no puede segmentar usuarios que tengan iPhone con iOS 12.2 (o posterior) instalado. Sin embargo, si estos usuarios no tienen iOS 12.2 (o posterior), la segmentación del modelo iPhone seguirá funcionando correctamente.
 
 La actualización de iOS 12.2 (o posterior) no afecta a la identificación de los siguientes modelos, ya que estos modelos no son compatibles con la actualización a iOS 12.2: iPhone, iPhone 3G, iPhone 3GS, iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPad, iPad 2, iPad/Pantalla Retina, iPad Retina (4ª generación), iPod Touch 4 y iPod Touch 5.
 

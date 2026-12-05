@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '641'
 ht-degree: 9%
@@ -47,7 +47,7 @@ Para obtener una lista completa, consulte “Tipos de actividades compatibles”
 
 No use el mismo nombre de actividad para dos actividades de [espacios de trabajo](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) separados que usen informes de A4T.
 
-Aunque esto se admite cuando [!DNL Target] es la fuente de informes, no se admite el uso del mismo nombre de actividad para dos actividades cuando [!UICONTROL Analytics para Target] es la fuente de informes.
+Aunque esto se admite cuando [!DNL Target] es la fuente de informes, no se admite el uso del mismo nombre de actividad para dos actividades cuando **[!UICONTROL Analytics para Target]** es la fuente de informes.
 
 +++
 
@@ -102,7 +102,7 @@ Si los porcentajes no se ajustan a mitad de la actividad, siempre se envía al c
 
 +++ Métrica de análisis binomial con un segmento como objetivo de optimización en una actividad de asignación automática
 
-Una métrica [!DNL Analytics] con un segmento aplicado no se puede usar como objetivo de optimización en una actividad [!UICONTROL Asignación automática]. Como solución alternativa, defina un Evento personalizado que logre el mismo objetivo y utilícelo como métrica de objetivo de optimización.
+Una métrica [!DNL Analytics] con un segmento aplicado no se puede usar como objetivo de optimización en una actividad **[!UICONTROL Asignación automática]**. Como solución alternativa, defina un Evento personalizado que logre el mismo objetivo y utilícelo como métrica de objetivo de optimización.
 
 +++
 

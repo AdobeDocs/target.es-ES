@@ -1,7 +1,7 @@
 ---
 keywords: host;hosts;grupo de hosts;solución de problemas;prácticas recomendadas;ubox;redirecciones;redireccionamiento;lista blanca;lista de permitidos;lista negra;lista de bloqueados
-description: Aprenda a organizar sus sitios web y entornos de preproducción para facilitar la administración y la creación de informes separados en Adobe Target.
-title: ¿Qué son los hosts y cómo los utilizo?
+description: Aprenda a organizar los sitios web y los entornos de preproducción para facilitar la administración y la creación de informes separados en Adobe [!DNL Target].
+title: Hosts
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -36,75 +36,94 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '1097'
-ht-degree: 21%
+source-wordcount: '1016'
+ht-degree: 6%
 ---
-# Hosts
+# Hosts {#hosts}
 
-Organice sus sitios y entornos de preproducción para facilitar la administración y la creación de informes separados en [!DNL Adobe Target].
+>[!BEGINSHADEBOX]
 
-El objetivo primordial de la administración de hosts reside en garantizar que ningún contenido inactivo se muestre por error en los sitios web. La administración de hosts también le permite separar los datos del informe por [entorno](/help/main/administrating-target/environments.md).
+**En esta página:** Obtenga información sobre cómo [!DNL Target] reconoce los hosts, cómo administrarlos mediante ordenación, búsqueda, listas de permitidos y eliminación, y cómo solucionar problemas comunes de los hosts.
+
+>[!ENDSHADEBOX]
+
+Organice los sitios y entornos de preproducción para facilitar la administración y la creación de informes separados en [!DNL Adobe Target]. El objetivo primordial de la administración de hosts reside en garantizar que ningún contenido inactivo se muestre por error en los sitios web. La administración de hosts también separa los datos del informe en [entorno](/help/main/administrating-target/environments.md).
 
 Un host es cualquier dominio desde el que se realiza una solicitud [!DNL Target]. En un sitio web, normalmente es la propiedad `location.hostname` de la dirección URL que realiza la solicitud [!DNL Target].
 
-De manera predeterminada, [!DNL Target] no limita un host que puede realizar [!DNL Target] solicitudes y recibir [!DNL Target] respuestas. Cuando los nuevos hosts realizan solicitudes, funcionan automáticamente. Este proceso también permite realizar pruebas en dominios diferentes que no conoce o no puede anticipar. Si desea anular este comportamiento predeterminado, puede configurar una lista de permitidos o lista de bloqueados para limitar qué hosts funcionan con [!DNL Target].
+De manera predeterminada, [!DNL Target] no limita los hosts que pueden realizar [!DNL Target] solicitudes y recibir [!DNL Target] respuestas. Cuando los nuevos hosts realizan solicitudes, funcionan automáticamente. Este proceso también permite realizar pruebas en distintos dominios que son desconocidos o que no se pueden anticipar. Para invalidar este comportamiento predeterminado, configure una lista de permitidos o una lista de bloqueados de para limitar los hosts que funcionan con [!DNL Target].
 
 {{permissions-update}}
 
 Para administrar los hosts, haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Hosts]**.
 
-## Reconocer hosts {#concept_0D4B43E23AA9408F8B28A57ED754BF65}
-
-Para reconocer un host y agregarlo a la lista [!UICONTROL Hosts], se deben cumplir las siguientes condiciones:
-
-* Debe existir al menos una solicitud [!DNL Target] en el host
-* Una página del host debe tener lo siguiente:
-
-  * Una referencia precisa de at.js
-  * Una solicitud [!DNL Target] o una solicitud [!DNL Target] global generada automáticamente
-
-* La página con la solicitud [!DNL Target] debe verse en un explorador
-
-Una vez vista la página, el host se enumera en la lista [!UICONTROL Hosts], lo que le permite administrarlo en un entorno, y obtener una vista previa e iniciar actividades y pruebas.
+## Reconocer hosts {#recognizing-hosts}
 
 >[!NOTE]
 >
->Esto engloba todos los servidores de desarrollo personal.
+>No se puede eliminar el entorno **[!UICONTROL Production]** aunque se le haya cambiado el nombre. Se supone que este entorno es donde se sirven las actividades y pruebas finales activas. El entorno predeterminado no permite la visualización de campañas inactivas.
 
-Cuando un host se añada a la lista [!UICONTROL Hosts], compruebe si se reconoce.
+Para reconocer un host y agregarlo a la lista **[!UICONTROL Hosts]**, se deben cumplir las siguientes condiciones:
+
+* Debe existir al menos una solicitud [!DNL Target] en el host.
+* Una página del host debe tener una referencia at.js precisa y una solicitud [!DNL Target] o una solicitud [!DNL Target] global generada automáticamente.
+* La página con la solicitud [!DNL Target] debe verse en un explorador.
+
+Una vez vista la página, el host aparece en la lista **[!UICONTROL Hosts]**. Esto permite administrar el host en un entorno y previsualizar e iniciar actividades y pruebas. Esto engloba todos los servidores de desarrollo personal.
+
+Para asegurarse de que se reconoce un host después de agregarlo a la lista **[!UICONTROL Hosts]**:
 
 1. Haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Hosts]**.
-1. Si no está en la lista, actualice el navegador.
 
-   De manera predeterminada, un host recién reconocido se coloca en el entorno [!UICONTROL Production]. El entorno [!UICONTROL Production] es el entorno más seguro porque no permite que se vean actividades inactivas desde estos hosts.
+   ![Menú host](assets/hosts.png)
 
-1. (Condicional) Haga clic en el icono **[!UICONTROL Mover]** ( ![mover icono](/help/main/assets/icons/MoveTo.svg) ) para mover el host al entorno [!UICONTROL Desarrollo], [!UICONTROL Ensayo] u otro.
+1. Si el host no aparece en la lista, actualice el explorador.
 
->[!NOTE]
+   De manera predeterminada, un host recién reconocido se coloca en el entorno **[!UICONTROL Production]**. El entorno **[!UICONTROL Production]** es el entorno más seguro porque no permite que se vean actividades inactivas desde estos hosts.
+
+1. Si es necesario, haga clic en el icono **[!UICONTROL Mover]** ( ![mover icono](/help/main/assets/icons/MoveTo.svg) ) para mover el host al entorno **[!UICONTROL Desarrollo]**, **[!UICONTROL Ensayo]** u otro.
+
+1. Para ordenar la lista **[!UICONTROL Hosts]**, haga clic en el encabezado de cualquier columna (**[!UICONTROL Nombre]**, **[!UICONTROL Entorno]** o **[!UICONTROL Última solicitud]**) para ordenar la lista en orden ascendente o descendente.
+
+1. Para buscar en la lista **[!UICONTROL Hosts]**, escriba un término de búsqueda en el cuadro **[!UICONTROL Buscar hosts]**.
+
+1. En la lista **[!UICONTROL Hosts]**, haga clic en el icono **[!UICONTROL Eliminar]** ( ![Eliminar icono](/help/main/assets/icons/DeleteOutline.svg) ).
+
+1. Haga clic en **[!UICONTROL Eliminar]** para confirmar la acción.
+
+   >[!NOTE]
+   >
+   >El host vuelve a aparecer en la lista si alguien abre una página que contiene una solicitud [!DNL Target] en el host.
+
+## Creación de una lista de permitidos {#allowlist}
+
+Una lista de permitidos especifica los hosts (dominios) con autorización para enviar [!DNL Target] solicitudes a [!DNL Target]. Todos los demás hosts que generan solicitudes obtienen una respuesta de error de autorización comentada.
+
+De manera predeterminada, cualquier host que contenga una solicitud [!DNL Target] se registra con [!DNL Target] en el entorno **[!UICONTROL Production]** y tiene acceso a todas las actividades activas y aprobadas. Si no desea este método, utilice la lista de permitidos para registrar los hosts específicos que pueden realizar [!DNL Target] solicitudes y recibir contenido de [!DNL Target]. Todos los hosts seguirán mostrándose en la lista **[!UICONTROL Hosts]**, y los entornos aún podrán agrupar estos hosts y asignarles niveles diferentes, por ejemplo, si el host puede ver actividades activas e inactivas.
+
+>[!IMPORTANT]
 >
->No se puede eliminar el entorno [!UICONTROL Production] aunque se le cambie el nombre. Se da por hecho que en este entorno es donde se proporcionan las actividades y pruebas finales y activas. El entorno predeterminado no permite la visualización de campañas inactivas.
-
-## Ordenar o buscar en la lista Hosts {#section_068B23C9D8224EB78BC3B7C8580251B0}
-
-Para ordenar la lista [!UICONTROL Hosts], haga clic en el encabezado de cualquier columna ([!UICONTROL Nombre], [!UICONTROL Entorno] o [!UICONTROL Última solicitud]) para ordenar la lista en orden ascendente o descendente.
-
-Para buscar en la lista [!UICONTROL Hosts], escriba un término de búsqueda en el cuadro [!UICONTROL Buscar hosts].
-
-## Cree listas de permitidos que especifiquen hosts con autorización para enviar [!DNL Target] solicitudes a [!DNL Target]. {#allowlist}
-
-Puede crear una lista de permitidos que especifique los hosts (dominios) con autorización para enviar [!DNL Target] solicitudes a [!DNL Target]. Todos los demás hosts que generan solicitudes obtienen una respuesta de error de autorización comentada. De manera predeterminada, cualquier host que contenga una solicitud [!DNL Target] se registra con [!DNL Target] en el entorno [!UICONTROL Production] y tiene acceso a todas las actividades activas y aprobadas. Si no desea este método, puede usar la lista de permitidos para registrar hosts específicos que cumplan los requisitos para realizar [!DNL Target] solicitudes y recibir contenido de [!DNL Target]. Todos los hosts se seguirán mostrando en la lista [!UICONTROL Hosts], y se podrán seguir usando entornos para agrupar estos hosts y asignar niveles diferentes a cada uno, por ejemplo, si el host puede ver actividades activas o inactivas.
+>**Prácticas recomendadas de seguridad:** Cuando se usa la funcionalidad ubox de [!DNL Target], esta lista de permitidos también controla la lista de dominios a los que pueden navegar los [redirectores](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=es){target=_blank}. Agregue los dominios a los que desee redirigir cuando ubox forme parte de la implementación. Si no se especifica la lista de permitidos, [!DNL Adobe] no podrá comprobar las direcciones URL de redireccionamiento ni protegerse contra posibles redireccionamientos malintencionados.
+>
+>La lista de permitidos tiene prioridad sobre los entornos. Borre todos los hosts antes de utilizar la función de lista de permitidos, de modo que solo los hosts permitidos por la lista de permitidos aparezcan en la lista de hosts. Los hosts se pueden mover al entorno deseado.
 
 Para crear una lista de permitidos:
 
-1. En la lista [!UICONTROL Hosts], haga clic en **[!UICONTROL Autorizar hosts]**.
+1. En la lista **[!UICONTROL Hosts]**, haga clic en **[!UICONTROL Autorizar hosts]**.
+
+   ![Menú host](assets/host_create.png)
+
 1. Active la opción **[!UICONTROL Habilitar hosts autorizados para la entrega de contenido]**.
+
 1. Agregue los hosts que desee en el cuadro **[!UICONTROL El host contiene]**.
 
    Se pueden agregar varios hosts, cada uno en una línea.
 
-1. Agregue los hosts que desee en el cuadro **[!UICONTROL El host no contiene]**.
+   ![Menú host](assets/host_create_2.png)
+
+1. Para crear una lista de bloqueados de hosts (dominios) que no puede enviar [!DNL Target] solicitudes a [!DNL Target], agregue los hosts que desee en el cuadro **[!UICONTROL El host no contiene]**.
 
    Se pueden agregar varios hosts, cada uno en una línea.
 
@@ -112,49 +131,29 @@ Para crear una lista de permitidos:
 
 Si se realiza una solicitud [!DNL Target] en un host sin autorización, la llamada responde con `/* no display - unauthorized mbox host */`.
 
->[!IMPORTANT]
->
->**Prácticas recomendadas de seguridad**: Si usas la funcionalidad ubox de [!DNL Target], esta lista de permitidos también controla la lista de dominios a los que pueden navegar tus [redirectores](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=es){target=_blank}. Asegúrese de agregar los dominios a los que desee redirigir al utilizar ubox como parte de la implementación. Si no se especifica la lista de permitidos, [!DNL Adobe] no podrá comprobar las direcciones URL de redireccionamiento ni protegerse de posibles redireccionamientos malintencionados.
->
->La lista de permitidos tiene prioridad sobre los entornos. Borre todos los hosts antes de utilizar la función de lista de permitidos y, a continuación, en la lista de hosts solo aparecerán los hosts permitidos por la lista de permitidos. A continuación, puede mover los hosts al entorno que quiera.
-
-En ocasiones, aparecen dominios de otros sitios en los entornos. Si el dominio llama a at.js, aparecerá un dominio en la lista. Por ejemplo, si alguien copia una de sus páginas web en su servidor, ese dominio aparecerá en nuestro entorno. También es probable que vea dominios de motores de araña, sitios de traducción de idiomas o unidades de disco locales.
-
-En casos en los que `mboxHost` se pasa en una llamada API, la conversión se registra para el entorno que se pasa. Si no se pasa ningún entorno, el valor predeterminado del host de la llamada será [!UICONTROL Producción].
-
-También puede crear una lista de bloqueados de que especifique los hosts (dominios) que no pueden enviar [!DNL Target] solicitudes a [!DNL Target] agregando los hosts deseados en el cuadro [!UICONTROL El host no contiene].
+Cuando se pasa `mboxHost` en una llamada de API, la conversión se registra para el entorno que se pasa. Si no se pasa ningún entorno, el valor predeterminado del host de la llamada será **[!UICONTROL Producción]**.
 
 >[!NOTE]
 >
->La lista [!UICONTROL Hosts autorizados] se usa tanto para los hosts de [!DNL Target] como para los hosts de redirección predeterminados. Agregue todos los dominios existentes aprobados para utilizar [!DNL Adobe Target] JavaScript SDK (at.js) *Y* todos los dominios utilizados en las URL de redireccionamiento predeterminadas de ubox. Añada nuevos dominios similares a la lista de permitidos en el futuro.
+>La lista **[!UICONTROL Hosts autorizados]** se usa tanto para los hosts de [!DNL Target] como para los hosts de redirección predeterminados. Agregue todos los dominios existentes aprobados para utilizar [!DNL Adobe Target] JavaScript SDK (at.js) *y* todos los dominios utilizados en las URL de redireccionamiento predeterminadas de ubox. Añada nuevos dominios similares a la lista de permitidos en el futuro.
 
-## Eliminación de un host {#section_F56355BA4BC54B078A1A8179BC954632}
 
-Puede eliminar un host cuando ya no vaya a necesitarlo.
+## Solucionar problemas de hosts {#troubleshooting-hosts}
 
-1. En la lista [!UICONTROL Hosts], haga clic en el icono **[!UICONTROL Eliminar]** ( ![Eliminar icono](/help/main/assets/icons/DeleteOutline.svg) ).
-1. Haga clic en **[!UICONTROL Eliminar]** para confirmar la acción.
+Pruebe las siguientes sugerencias para la resolución de problemas cuando se produzcan problemas con los hosts:
 
->[!NOTE]
->
->El host vuelve a aparecer en la lista si alguien abre una página que contiene una solicitud [!DNL Target] en el host.
+* **El host no aparece en la lista de la cuenta.**
 
-## Resolución de problemas de hosts {#concept_B3D7583FA4BB480382CC7453529FE1B7}
+  * Actualice la página **[!UICONTROL Hosts]** en el explorador.
+  * Confirme que la solicitud [!DNL Target] es correcta, incluida la referencia de at.js.
+  * Intente navegar a una de las [!DNL Target] solicitudes en el host. Es posible que nunca se haya procesado ninguna solicitud [!DNL Target] del host en un explorador.
 
-Pruebe los siguientes consejos de resolución de problemas si tiene algún problema con los hosts:
+* **Los dominios aleatorios o desconocidos aparecen en la lista Hosts.**
 
-**El host no aparece en la lista de su cuenta.**
+  Un dominio aparece en la lista cuando se realiza una solicitud a [!DNL Target] desde el dominio, es decir, cuando el dominio llama a at.js. Por ejemplo, cuando alguien copia una página web en otro servidor, ese dominio aparece en la lista. También pueden aparecer dominios de motores de araña, sitios de traductores de idiomas o unidades de disco locales. Cuando el dominio de la lista no sea uno que utilice el equipo, haga clic en **[!UICONTROL Eliminar]** para eliminarlo.
 
-* Actualice la página [!UICONTROL Hosts] en el navegador.
-* Confirme que la solicitud [!DNL Target] es correcta, incluida la referencia de at.js.
-* Intente navegar a una de las [!DNL Target] solicitudes en el host. Es posible que nunca se haya procesado ninguna solicitud [!DNL Target] del host en un explorador.
+* **Una solicitud [!DNL Target] devuelve `/* no display - unauthorized mbox host */`.**
 
-**La lista [!UICONTROL Hosts] contiene dominios aleatorios o desconocidos.**
-
-Aparece un dominio en esta lista si se realiza una solicitud a [!DNL Target] desde el dominio. Con frecuencia, es posible ver dominios de motores de araña, sitios de traducción de idiomas o unidades de disco locales. En caso de que el dominio incluido en la lista no sea uno de los que el equipo usa, puede hacer clic en [!UICONTROL Eliminar] para eliminarlo.
-
-**Mi solicitud [!DNL Target] devuelve /&#42; sin visualización - host de mbox no autorizado &#42;/.**
-
-Si se realiza una solicitud [!DNL Target] en un host sin autorización, la solicitud responde con /&#42; sin visualización: host mbox sin autorización &#42;/.
+  Esta respuesta significa que la solicitud se realizó en un host no autorizado. Ver [Crear una lista de permitidos](#allowlist).
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-hosts.md}}

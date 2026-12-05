@@ -1,7 +1,7 @@
 ---
 keywords: kit de bienvenida;kit de bienvenida de target;intro;introducción;introducción a
 description: Utilice la plantilla de resultados de resumen ejecutivo para comunicar los éxitos obtenidos con las actividades de Adobe [!DNL Target].
-title: ¿Cómo puedo compartir los resultados de mis actividades de [!DNL Target] con mi organización?
+title: 'Capítulo 8: Comunicación de los resultados de las actividades'
 feature: Overview
 role: User
 level: Beginner
@@ -21,17 +21,35 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '221'
-ht-degree: 61%
+source-wordcount: '230'
+ht-degree: 10%
 ---
-# Capítulo 8: Comunicación de los resultados de las actividades
 
-Si ejecuta una actividad y obtiene resultados sorprendentes, debe compartir estos resultados con la organización. Tal vez acaba de conseguir más clientes, aumentar los ingresos, ahorrar dinero al reducir las llamadas al centro de llamadas o aumentar el valor de pedido promedio. Muestre a las partes interesadas lo que puede lograr para el negocio mediante la optimización y la personalización con [!DNL Target].
+# Capítulo 8: Comunicación de los resultados de las actividades {#welcome-kit-8}
 
-A la hora de comunicar estos resultados, resulta útil abordarlos como si estuvieran contando una historia. Haga que la historia resulte interesante y explique claramente qué es lo que se ha probado o personalizado y por qué, así como cuáles fueron los resultados. Utilice un lenguaje y una terminología fáciles de comprender para quienes vayan a revisar los resultados.
+>[!BEGINSHADEBOX]
 
-Hemos incluido una [plantilla de resultados de resumen ejecutivo](/help/main/assets/executive-summary.zip) en Microsoft PowerPoint. Modifique la plantilla con el esquema de colores y el logotipo de su organización y úsela para presentar los resultados de su primera actividad de prueba o personalización. Al igual que el planificador de actividades, se incluye con el kit de bienvenida como archivo independiente, pero también se ha añadido una imagen aquí, junto con un ejemplo del tipo de información que se debe incluir en cada área de la plantilla.
+**En esta página:** Aprenda a comunicar los resultados de una actividad a la organización mediante la plantilla de resultados de resumen ejecutivo.
+
+>[!ENDSHADEBOX]
+
+Los resultados de una actividad, especialmente los fuertes, deben compartirse con la organización. Podrían mostrar, por ejemplo:
+
+* Más clientes adquiridos
+* Mayores ingresos
+* Dinero ahorrado al reducir las llamadas al centro de llamadas
+* Un valor de pedido promedio más alto
+
+Compartir estos resultados muestra a las partes interesadas lo que se puede lograr para el negocio mediante la optimización y la personalización con [!DNL Target].
+
+A la hora de comunicar los resultados, ayuda abordar la tarea como contar una historia:
+
+* Haz que la historia sea interesante.
+* Explique claramente qué se ha probado o personalizado, por qué y cuáles fueron los resultados.
+* Utilice un lenguaje y una terminología que comprendan las personas que revisan los resultados.
+
+El kit de bienvenida incluye una [plantilla de resultados de resumen ejecutivo](/help/main/assets/executive-summary.zip) en Microsoft PowerPoint. Modifique la plantilla con el esquema de colores y el logotipo de la organización y úsela para presentar los resultados de una primera actividad de prueba o personalización. Al igual que el planificador de actividades, la plantilla se incluye con el kit de bienvenida como archivo independiente. La siguiente imagen muestra la plantilla, con un ejemplo del tipo de información que se va a incluir en cada área.
 
 ![Informe de resumen ejecutivo](/help/main/c-intro/assets/executive-summary-report.png)

@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 65%
@@ -64,7 +64,7 @@ Puede crear audiencias en [!DNL Adobe Target] basadas en los detalles de la red,
 1. (Opcional) Configure reglas adicionales para la audiencia.
 1. Haga clic en **[!UICONTROL Finalizado]**.
 
-La siguiente ilustración muestra una audiencia dirigida a visitantes que utilizan AT&amp;T con una velocidad de conexión de [!UICONTROL Móvil].
+La siguiente ilustración muestra una audiencia dirigida a visitantes que utilizan AT&amp;T con una velocidad de conexión de **[!UICONTROL Móvil]**.
 
 ![Objetivo de red](assets/target_network.png)
 

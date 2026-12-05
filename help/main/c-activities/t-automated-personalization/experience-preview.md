@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 39%
@@ -29,7 +29,7 @@ ht-degree: 39%
 
 >[!ENDSHADEBOX]
 
-Se pueden generar URL de vista previa de experiencias para actividades de [!DNL Target] [!UICONTROL Automated Personalization] a fin de ver el contenido de las experiencias directamente en el sitio antes de que la actividad esté activa para fines de vista previa y control de calidad. Las URL de vista previa de experiencias omiten la segmentación para forzar la visualización de una experiencia concreta.
+Se pueden generar URL de vista previa de experiencias para actividades de [!DNL Target] **[!UICONTROL Automated Personalization]** a fin de ver el contenido de las experiencias directamente en el sitio antes de que la actividad esté activa para fines de vista previa y control de calidad. Las URL de vista previa de experiencias omiten la segmentación para forzar la visualización de una experiencia concreta.
 
 >[!NOTE]
 >
@@ -45,8 +45,8 @@ Utilice las URL de vista previa de experiencias para compartir experiencias con 
 
 1. Revise y/o especifique sus URL.
 
-   * Si usa el [!UICONTROL Compositor de experiencias visuales] (VEC), la URL predeterminada que especificó para la actividad se ingresa automáticamente y se genera un vínculo para cada experiencia de su actividad. Puede cambiar esta URL y añadir otras si lo desea.
-   * Si usa el [!UICONTROL Compositor de experiencias basadas en formularios], no se ingresará automáticamente ninguna dirección URL predeterminada. Si no ha creado las URL de vista previa de la experiencia, haga clic en **Agregar nueva URL**. Debe especificar todas las URL que desea visualizar previamente, así como un nombre para cada una.
+   * Si usa el **[!UICONTROL Compositor de experiencias visuales]** (VEC), la URL predeterminada que especificó para la actividad se ingresa automáticamente y se genera un vínculo para cada experiencia de su actividad. Puede cambiar esta URL y añadir otras si lo desea.
+   * Si usa el **[!UICONTROL Compositor de experiencias basadas en formularios]**, no se ingresará automáticamente ninguna dirección URL predeterminada. Si no ha creado las URL de vista previa de la experiencia, haga clic en **Agregar nueva URL**. Debe especificar todas las URL que desea visualizar previamente, así como un nombre para cada una.
 
    Puede añadir varias direcciones URL, lo cual es útil cuando ejecuta una prueba de varias páginas o una prueba de plantilla y quiere previsualizar la actividad en más de una página.
 
@@ -86,7 +86,7 @@ Utilice las URL de vista previa de experiencias para compartir experiencias con 
 
 * Las funciones de previsualización para cualquier actividad guardada, siempre y cuando la página no haya cambiado.
 * La URL de vista previa de la experiencia está disponible tanto si la actividad está activa como si está inactiva.
-* No puede obtener una vista previa de una experiencia que se encuentra en [!UICONTROL Borrador].
+* No puede obtener una vista previa de una experiencia que se encuentra en **[!UICONTROL Borrador]**.
 * Los informes no se ven afectados por la visualización de URL de vista previa de experiencias.
 
 **Solución de problemas de URL de vista previa de experiencia**

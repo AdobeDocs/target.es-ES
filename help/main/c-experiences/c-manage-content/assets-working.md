@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
+source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
 workflow-type: tm+mt
 source-wordcount: '1028'
 ht-degree: 2%
@@ -31,11 +31,11 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Conozca qué tareas están disponibles en ofertas de código, ofertas de imágenes y carpetas en la biblioteca [!UICONTROL Ofertas] de [!DNL Adobe Target].
+**En esta página:** Conozca qué tareas están disponibles en ofertas de código, ofertas de imágenes y carpetas en la biblioteca **[!UICONTROL Ofertas]** de [!DNL Adobe Target].
 
 >[!ENDSHADEBOX]
 
-Las ofertas de código, las ofertas de imágenes y sus carpetas se administran en la biblioteca [!UICONTROL Ofertas] de [!DNL Adobe Target]. Las tareas disponibles incluyen anotar, copiar, eliminar, descargar, editar, compartir y ver propiedades.
+Las ofertas de código, las ofertas de imágenes y sus carpetas se administran en la biblioteca **[!UICONTROL Ofertas]** de [!DNL Adobe Target]. Las tareas disponibles incluyen anotar, copiar, eliminar, descargar, editar, compartir y ver propiedades.
 
 ## Acceso a la biblioteca de ofertas
 
@@ -43,9 +43,9 @@ La biblioteca permite acceder a todas las ofertas de código y a todas las ofert
 
 1. Haga clic en **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]** u **[!UICONTROL Ofertas de imágenes]**.
 
-   Para obtener información sobre cómo buscar en la biblioteca [!UICONTROL Ofertas], consulte [Buscar y filtrar contenido](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
+   Para obtener información sobre cómo buscar en la biblioteca **[!UICONTROL Ofertas]**, consulte [Buscar y filtrar contenido](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
 
-1. (Condicional) Para ofertas de imágenes, para alternar entre la [!UICONTROL Vista de tarjeta] y la [!UICONTROL Vista de lista], haga clic en el icono [!UICONTROL Vista de tarjeta] ( ![Icono de vista de tarjeta](/help/main/assets/icons/ViewCard.svg) ) o en el icono [!UICONTROL Vista de lista] ( ![Icono de vista de lista](/help/main/assets/icons/ViewList.svg) ) en la esquina superior derecha de la biblioteca.
+1. (Condicional) Para ofertas de imágenes, para alternar entre la **[!UICONTROL Vista de tarjeta]** y la **[!UICONTROL Vista de lista]**, haga clic en el icono **[!UICONTROL Vista de tarjeta]** ( ![Icono de vista de tarjeta](/help/main/assets/icons/ViewCard.svg) ) o en el icono **[!UICONTROL Vista de lista]** ( ![Icono de vista de lista](/help/main/assets/icons/ViewList.svg) ) en la esquina superior derecha de la biblioteca.
 
 Las acciones disponibles se describen en [Opciones de ofertas de código](#code-offers-options) y [Opciones de ofertas de imagen](#image-offers-options).
 
@@ -104,6 +104,6 @@ Cuando se eliminan ofertas y carpetas, se aplican los siguientes puntos. Para ve
 
 * Se puede eliminar una carpeta completa, con cualquier cantidad de recursos y subcarpetas dentro. Esta característica está disponible en la interfaz de usuario [!DNL Target] y en la interfaz de usuario [!DNL Adobe Experience Cloud Assets].
 * Cuando se elimina una carpeta con un gran número de imágenes, el proceso en segundo plano puede tardar varios minutos antes de que la interfaz de usuario se actualice y muestre el estado final. El tiempo depende del número de imágenes, no de su tamaño: una buena estimación es de diez minutos para 2.000 imágenes. Mientras tanto, se pueden continuar otros trabajos y se puede comprobar el estado final más tarde para verificar la eliminación.
-* Las carpetas que no estén vacías en la biblioteca [!UICONTROL Ofertas de imágenes] se pueden eliminar. Cuando no se hace referencia a ninguna imagen de la carpeta en una actividad, se elimina toda la carpeta y su contenido. Cuando se hace referencia a algunas imágenes de la carpeta en una actividad, se eliminan todas las imágenes sin referencia y se conservan las imágenes referenciadas y las carpetas que las contienen.
+* Las carpetas que no estén vacías en la biblioteca **[!UICONTROL Ofertas de imágenes]** se pueden eliminar. Cuando no se hace referencia a ninguna imagen de la carpeta en una actividad, se elimina toda la carpeta y su contenido. Cuando se hace referencia a algunas imágenes de la carpeta en una actividad, se eliminan todas las imágenes sin referencia y se conservan las imágenes referenciadas y las carpetas que las contienen.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

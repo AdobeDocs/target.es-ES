@@ -21,9 +21,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1347'
+source-wordcount: '1341'
 ht-degree: 55%
 ---
 # Atributos de entidad personalizados {#custom-entity-attributes}
@@ -71,7 +71,7 @@ Cuando un atributo personalizado se envía como matriz de JSON válida, se trata
 
 >[!NOTE]
 >
->Para cambiar un atributo de varios valores a otro que sea de un valor, tiene que eliminar el catálogo y cargar los datos de los productos corregidos. Al eliminar el catálogo, no se eliminan los datos históricos asociados con los identificadores de los productos. Consulte [Eliminar todos los artículos del sistema](/help/main/assets/adobe-recommendations-classic.pdf) en la documentación de *Adobe Recommendations Classic* para obtener más información.
+>Para cambiar un atributo de varios valores a otro que sea de un valor, tiene que eliminar el catálogo y cargar los datos de los productos corregidos. Al eliminar el catálogo, no se eliminan los datos históricos asociados con los identificadores de los productos. Vea [Eliminar todos los elementos del sistema](/help/main/assets/adobe-recommendations-classic.pdf) para obtener más información.
 
 **Restricciones**:
 

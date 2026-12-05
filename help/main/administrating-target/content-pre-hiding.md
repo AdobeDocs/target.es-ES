@@ -14,77 +14,71 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 97bd22453250c6025600854059d3d948781c4c63
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '594'
-ht-degree: 1%
+source-wordcount: '640'
+ht-degree: 0%
 ---
-# Ocultamiento previo del contenido para experiencias personalizadas
+# Ocultamiento previo del contenido para experiencias personalizadas {#content-pre-hiding}
 
-Cuando un visitante carga una página, el contenido predeterminado puede aparecer brevemente y luego reemplazarse por contenido personalizado de [!DNL Adobe Target]. Ese interruptor visible se llama a menudo **parpadeo** y es un problema común de experiencia para los programas de personalización.
+>[!BEGINSHADEBOX]
 
-Con la preocultación de contenido puede administrar el parpadeo ocultando solo las partes de la página que personalizan sus actividades durante la carga de la página, de modo que los clientes vean menos parpadeo y menos tiempo de pantalla vacío.
+**En esta página:** Descubra cómo la ocultación previa de contenido reduce el parpadeo y cómo habilitarlo para una cuenta y actividades individuales.
 
-Así es como funciona la preocultación de contenido, desde la cuenta predeterminada hasta la implementación de su página y las opciones por actividad.
+>[!ENDSHADEBOX]
 
-1. Habilite la ocultación previa de contenido para su cuenta a fin de establecer el valor predeterminado global. Está desactivado de forma predeterminada. [Más información](#content-pre-hiding-enable-account)
+Cuando un visitante carga una página, el contenido predeterminado puede aparecer brevemente y luego reemplazarse por contenido personalizado de [!DNL Adobe Target]. Este conmutador visible se denomina con frecuencia **parpadeo** y es un problema común de experiencia para los programas de personalización.
 
-1. Agregue la biblioteca de ocultamiento previo del contenido a `<head>` de todas las páginas donde ejecute actividades de personalización.
+La preocultación de contenido administra el parpadeo ocultando únicamente las partes de la página que las actividades personalizan durante la carga de la página, de modo que los clientes ven menos parpadeo y menos tiempo de pantalla vacío.
 
-1. [!DNL Target] crea un conjunto de reglas a partir de las actividades activas de [!UICONTROL Compositor de experiencias visuales] y [!UICONTROL Compositor de experiencias mejorado]. El conjunto de reglas enumera selectores y regiones que la entrega puede cambiar.
+## Funcionamiento de la preocultación de contenido
 
-   No se admiten las actividades de [!UICONTROL Compositor basado en formularios], el código personalizado y las experiencias de redireccionamiento.
+La preocultación de contenido funciona desde la cuenta predeterminada a través de la implementación de página y las opciones por actividad:
 
-1. La biblioteca recupera ese conjunto de reglas de la CDN de Adobe y oculta previamente los elementos coincidentes solo mientras el contenido personalizado aún se está cargando.
+1. La preocultación de contenido está habilitada para que la cuenta establezca el valor predeterminado global. Está desactivado de forma predeterminada. Para obtener más información, consulte [Habilitar la ocultación previa de contenido en la cuenta](#content-pre-hiding-enable-account).
+1. La biblioteca de ocultamiento previo del contenido se agrega a `<head>` de todas las páginas donde se ejecutan las actividades de personalización.
+1. [!DNL Target] crea un conjunto de reglas a partir de las actividades activas de **[!UICONTROL Compositor de experiencias visuales]** y **[!UICONTROL Compositor de experiencias mejorado]**. El conjunto de reglas enumera los selectores y las regiones que puede cambiar la entrega. No se admiten las actividades de **[!UICONTROL Compositor basado en formularios]**, código personalizado ni experiencias de redireccionamiento.
+1. La biblioteca recupera ese conjunto de reglas de la CDN de Adobe y preoculta los elementos coincidentes solo mientras se sigue cargando el contenido personalizado.
+1. En **[!UICONTROL Objetivos y configuración]**, la ocultación previa de **[!UICONTROL contenido]** se puede deshabilitar para actividades individuales, pero solo si está habilitada en el nivel de cuenta. Para obtener más información, consulte [Habilitar la ocultación previa de contenido para una actividad](#content-pre-hiding-activity).
 
-1. En **[!UICONTROL Objetivos y configuración]**, puede deshabilitar **[!UICONTROL ocultamiento previo de contenido]** para actividades individuales, pero solo si está habilitado en el nivel de cuenta. [Más información](#content-pre-hiding-activity)
-
-## Habilite la ocultación previa de contenido para su instancia {#content-pre-hiding-enable-account}
+## Habilitar la ocultación previa de contenido para la cuenta {#content-pre-hiding-enable-account}
 
 >[!IMPORTANT]
 >
->Para habilitar la ocultación previa de contenido para la instancia, debe ser **administrador**.
+>Solo un **administrador** puede habilitar la ocultación previa de contenido para la instancia.
 
-La preocultación de contenido está desactivada en la instancia hasta que se activa. Use **[!UICONTROL Administración]** > **[!UICONTROL Implementación]** para activar la función, establecer valores predeterminados y acceder a la descarga para su equipo de implementación.
+La preocultación de contenido está desactivada para la instancia hasta que está habilitada. Use **[!UICONTROL Administración]** > **[!UICONTROL Implementación]** para activar la característica, establecer los valores predeterminados y acceder a la descarga para el equipo de implementación.
 
 1. En [!DNL Target], haga clic en **[!UICONTROL Administración]** > **[!UICONTROL Implementación]**.
-
 1. En el menú **[!UICONTROL Ocultamiento previo del contenido]**, habilite la opción Ocultamiento previo del contenido.
 
    ![](assets/content-pre-hiding-1.png)
 
 1. Si es necesario, actualice el **[!UICONTROL tiempo de espera de ocultamiento previo]** en segundos.
-
-1. Haga clic en **[!UICONTROL Guardar]**. Esto aplicará la configuración de administración de parpadeo a la instancia.
-
-1. Una vez habilitado, haga clic en **[!UICONTROL Descargar]** y luego agregue el archivo a la página `<head>` para que se cargue antes de [!DNL at.js] o de [!DNL Web SDK]. Para obtener instrucciones de implementación completas, consulte [Contenido preocultado de SDK](https://experienceleague.adobe.com/es/docs/target-dev/developer/client-side/prehide-sdk).
+1. Haga clic en **[!UICONTROL Guardar]** para aplicar la configuración de administración de parpadeo a la instancia.
+1. Haga clic en **[!UICONTROL Descargar]** y, a continuación, agregue el archivo a la página `<head>` para que se cargue antes de [!DNL at.js] o de [!DNL Web SDK]. Para obtener instrucciones de implementación completas, consulte [Contenido preocultado de SDK](https://experienceleague.adobe.com/es/docs/target-dev/developer/client-side/prehide-sdk).
 
    ![](assets/content-pre-hiding-2.png)
 
-La instancia ahora utiliza la configuración de tiempo de espera y ocultamiento previo del contenido guardado como predeterminada para las actividades de inclusión.
+La instancia ahora utiliza la configuración de tiempo de espera y preocultación del contenido guardado como predeterminada para las actividades de inclusión.
 
-## Habilite la ocultación previa de contenido para su actividad {#content-pre-hiding-activity}
+## Habilitar la ocultación previa del contenido para una actividad {#content-pre-hiding-activity}
 
-Con la preocultación habilitada para tu instancia, elige si cada actividad la usa en **[!UICONTROL Objetivos y configuración]**. Las actividades para las que habilita la preocultación se incluyen en el comportamiento de destino cuando están activas.
+Con la preocultación habilitada para la instancia, cada actividad puede incluirse o excluirse en **[!UICONTROL Objetivos y configuración]**. Las actividades que tienen habilitada la preocultación se incluyen en el comportamiento de destino cuando están activas. A continuación, [!DNL Target] crea un conjunto de reglas ligeras a partir de las actividades activas creadas en el **[!UICONTROL Compositor de experiencias visuales]** (VEC), que describe los selectores y las áreas que la entrega puede cambiar.
 
-A continuación, [!DNL Target] crea un conjunto de reglas ligeras a partir de actividades activas creadas en el [!UICONTROL Compositor de experiencias visuales] (VEC), en las que se describen los selectores y las áreas que la entrega puede cambiar.
+Al crear o editar una actividad:
 
-Cuando crea o edita una actividad:
-
-1. Acceda a la actividad para la que desea activar la opción de ocultamiento previo.
-
-1. Acceda a la lista desplegable **[!UICONTROL Editar actividad]** y seleccione **[!UICONTROL Editar objetivos y configuración]**.
+1. Abra la actividad para habilitar la opción de ocultamiento previo para.
+1. Haga clic en el menú desplegable **[!UICONTROL Editar actividad]** y seleccione **[!UICONTROL Editar objetivos y configuración]**.
 
    ![](assets/content-pre-hiding-3.png)
 
-1. En el menú **[!UICONTROL Ocultamiento previo del contenido]**, active la opción **[!UICONTROL Habilitar ocultamiento previo del contenido]** para activar o desactivar esta actividad de ocultamiento previo.
+1. En el menú **[!UICONTROL Ocultamiento previo del contenido]**, active la opción **[!UICONTROL Habilitar ocultamiento previo del contenido]** para activar o desactivar la ocultación previa de la actividad.
 
    ![](assets/content-pre-hiding-4.png)
 
-1. Una vez finalizado, haga clic en **[!UICONTROL Guardar y cerrar]**.
+1. Haga clic en **[!UICONTROL Guardar y cerrar]**.
 
-Después de guardar y como las actividades se activan o desactivan, el conjunto de reglas se actualiza para que la ocultación previa permanezca alineada con lo que realmente se entrega, sin ediciones en el código de página para cada lanzamiento.
-
-En el lado del visitante, la biblioteca recupera ese conjunto de reglas de la CDN de Adobe en cada carga de página y preoculta los elementos coincidentes solo cuando es necesario hasta que el contenido personalizado está listo.
+Una vez guardada la actividad y a medida que las actividades se activan o desactivan, el conjunto de reglas se actualiza para que la preocultación permanezca alineada con lo que realmente se entrega, sin ediciones en el código de página para cada lanzamiento. En el lado del visitante, la biblioteca recupera el conjunto de reglas de la CDN de Adobe en cada carga de página y preoculta los elementos coincidentes solo cuando es necesario hasta que el contenido personalizado está listo.
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}

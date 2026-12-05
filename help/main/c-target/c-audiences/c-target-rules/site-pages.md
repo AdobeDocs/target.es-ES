@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '930'
 ht-degree: 19%
@@ -33,48 +33,48 @@ Puede segmentar visitantes mediante [!DNL Adobe Target] que tengan acceso a una 
 
    ![Público de páginas del sitio](assets/target_site_pages.png)
 
-1. Haga clic en la lista desplegable **[!UICONTROL Seleccionar]**, seleccione una de las siguientes opciones y, a continuación, configure la regla como desee.
+1. Haga clic en la lista desplegable **[!UICONTROL Select]**, seleccione una de las siguientes opciones y, a continuación, configure la regla como desee.
 
-   Las opciones y los evaluadores disponibles en las siguientes listas desplegables de la regla varían según la opción que elija. La siguiente ilustración muestra las opciones disponibles si elige [!UICONTROL Página actual]:
+   Las opciones y los evaluadores disponibles en las siguientes listas desplegables de la regla varían según la opción que elija. La siguiente ilustración muestra las opciones disponibles si elige **[!UICONTROL Página actual]**:
 
    ![Página actual](assets/current-page.png)
 
-   Las siguientes opciones están disponibles en la lista desplegable inicial al elegir [!UICONTROL Seleccionar].
+   Las siguientes opciones están disponibles en la lista desplegable inicial al elegir **[!UICONTROL Select]**.
 
    * **[!UICONTROL Página actual]:** Página que el usuario está viendo.
 
      Las siguientes opciones están disponibles en la segunda lista desplegable si elige esta opción:
 
-     * [!UICONTROL URL] (para obtener más información sobre cómo evalúa [!DNL Target] las URL, consulte [Preguntas frecuentes sobre objetivos y audiencias](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
-     * [!UICONTROL Dominio]
-     * [!UICONTROL Consulta]
-     * [!UICONTROL Subdominio]
-     * [!UICONTROL Dominio de nivel superior]
-     * [!UICONTROL Ruta]
-     * [!UICONTROL Fragmento almohadilla (#)]
+     * **[!UICONTROL URL]** (para obtener más información sobre cómo evalúa [!DNL Target] las URL, consulte [Preguntas frecuentes sobre objetivos y audiencias](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
+     * **[!UICONTROL Dominio]**
+     * **[!UICONTROL Consulta]**
+     * **[!UICONTROL Subdominio]**
+     * **[!UICONTROL Dominio de nivel superior]**
+     * **[!UICONTROL Ruta]**
+     * **[!UICONTROL Fragmento almohadilla (#)]**
 
    * **[!UICONTROL Página anterior]:** Página que el usuario vio antes de hacer clic en la página actual. El usuario debe hacer clic desde la página anterior hasta la página actual para que se realice el seguimiento de la página. La página anterior no se rastrea si el usuario escribe una nueva dirección URL en el explorador. El contenido real de la página depende del diseño del sitio. Por ejemplo, si la página actual muestra información sobre un producto específico, la página anterior podría ser una página de categoría en la que el visitante seleccione el artículo específico. Por ejemplo, una página que muestra varias cámaras de un tipo determinado, o puede ser la página de inicio que lleva a la página final.
 
      Las siguientes opciones están disponibles en la segunda lista desplegable si elige esta opción:
 
-     * [!UICONTROL URL] (para obtener más información sobre cómo Target evalúa las URL, consulte [Preguntas más frecuentes sobre objetivos y audiencias](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
-     * [!UICONTROL Dominio]
-     * [!UICONTROL Consulta]
-     * [!UICONTROL Subdominio]
-     * [!UICONTROL Dominio de nivel superior]
-     * [!UICONTROL Ruta]
+     * **[!UICONTROL URL]** (para obtener más información sobre cómo Target evalúa las URL, consulte [Preguntas más frecuentes sobre objetivos y audiencias](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
+     * **[!UICONTROL Dominio]**
+     * **[!UICONTROL Consulta]**
+     * **[!UICONTROL Subdominio]**
+     * **[!UICONTROL Dominio de nivel superior]**
+     * **[!UICONTROL Ruta]**
 
    * **[!UICONTROL Página de aterrizaje]:** La página de aterrizaje es la primera página que ve el visitante al acceder al sitio. Por ejemplo, si el visitante hace clic en un vínculo de Google que le lleva a la página de categorías, entonces la página de categorías es la página de aterrizaje. Si el vínculo lleva a la página principal, entonces ésta es la página de aterrizaje. Se recuerda la página de aterrizaje durante la sesión del visitante. Puede segmentar mucho más en el sitio según la página de aterrizaje del visitante correspondiente a la sesión.
 
      Las siguientes opciones están disponibles en la segunda lista desplegable si elige esta opción:
 
-     * [!UICONTROL URL] (para obtener más información sobre cómo Target evalúa las URL, consulte [Preguntas más frecuentes sobre objetivos y audiencias](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
-     * [!UICONTROL Dominio]
-     * [!UICONTROL Consulta]
-     * [!UICONTROL Subdominio]
-     * [!UICONTROL Dominio de nivel superior]
-     * [!UICONTROL Ruta]
-     * [!UICONTROL Fragmento almohadilla (#)]
+     * **[!UICONTROL URL]** (para obtener más información sobre cómo Target evalúa las URL, consulte [Preguntas más frecuentes sobre objetivos y audiencias](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
+     * **[!UICONTROL Dominio]**
+     * **[!UICONTROL Consulta]**
+     * **[!UICONTROL Subdominio]**
+     * **[!UICONTROL Dominio de nivel superior]**
+     * **[!UICONTROL Ruta]**
+     * **[!UICONTROL Fragmento almohadilla (#)]**
 
      >[!NOTE]
      >
@@ -84,37 +84,37 @@ Puede segmentar visitantes mediante [!DNL Adobe Target] que tengan acceso a una 
 
      Las siguientes opciones están disponibles en la segunda lista desplegable si elige esta opción:
 
-     * [!UICONTROL Aceptar]
-     * [!UICONTROL Accept-Charset]
-     * [!UICONTROL Aceptar-Codificación]
-     * [!UICONTROL Accept-Language]
-     * [!UICONTROL Autorización]
-     * [!UICONTROL Control de caché]
-     * [!UICONTROL Conexión]
-     * [!UICONTROL Longitud de contenido]
-     * [!UICONTROL Contenido-MDS]
-     * [!UICONTROL Tipo de contenido]
-     * [!UICONTROL Fecha]
-     * [!UICONTROL Esperar]
-     * [!UICONTROL De]
-     * [!UICONTROL Host]
-     * [!UICONTROL If-Match]
-     * [!UICONTROL Si-Modificado-Desde]
-     * [!UICONTROL Si-Ninguno-Coincide]
-     * [!UICONTROL Si-Intervalo]
-     * [!UICONTROL Si-No modificado-Desde]
-     * [!UICONTROL Reenvíos máximos]
-     * [!UICONTROL Pragma]
-     * [!UICONTROL Autorización de proxy]
-     * [!UICONTROL Intervalo]
-     * [!UICONTROL Referente]
-     * [!UICONTROL TE]
-     * [!UICONTROL Actualizar]
-     * [!UICONTROL User-Agent]
-     * [!UICONTROL Mediante]
-     * [!UICONTROL Advertencia]
+     * **[!UICONTROL Aceptar]**
+     * **[!UICONTROL Accept-Charset]**
+     * **[!UICONTROL Aceptar-Codificación]**
+     * **[!UICONTROL Accept-Language]**
+     * **[!UICONTROL Autorización]**
+     * **[!UICONTROL Control de caché]**
+     * **[!UICONTROL Conexión]**
+     * **[!UICONTROL Longitud de contenido]**
+     * **[!UICONTROL Contenido-MDS]**
+     * **[!UICONTROL Tipo de contenido]**
+     * **[!UICONTROL Fecha]**
+     * **[!UICONTROL Esperar]**
+     * **[!UICONTROL De]**
+     * **[!UICONTROL Host]**
+     * **[!UICONTROL If-Match]**
+     * **[!UICONTROL Si-Modificado-Desde]**
+     * **[!UICONTROL Si-Ninguno-Coincide]**
+     * **[!UICONTROL Si-Intervalo]**
+     * **[!UICONTROL Si-No modificado-Desde]**
+     * **[!UICONTROL Reenvíos máximos]**
+     * **[!UICONTROL Pragma]**
+     * **[!UICONTROL Autorización de proxy]**
+     * **[!UICONTROL Intervalo]**
+     * **[!UICONTROL Referente]**
+     * **[!UICONTROL TE]**
+     * **[!UICONTROL Actualizar]**
+     * **[!UICONTROL User-Agent]**
+     * **[!UICONTROL Mediante]**
+     * **[!UICONTROL Advertencia]**
 
-   Si elige [!UICONTROL Página actual], [!UICONTROL Página anterior] o [!UICONTROL Página de aterrizaje], las opciones [!UICONTROL Dominio] y [!UICONTROL Consulta] están disponibles. Tenga en cuenta lo siguiente al elegir estas opciones:
+   Si elige **[!UICONTROL Página actual]**, **[!UICONTROL Página anterior]** o **[!UICONTROL Página de aterrizaje]**, las opciones **[!UICONTROL Dominio]** y **[!UICONTROL Consulta]** están disponibles. Tenga en cuenta lo siguiente al elegir estas opciones:
 
    * **Dominio:** el dominio completo de la página. Al especificar un dominio, se recomienda utilizar “contains” (contiene). Por ejemplo, &quot;Dominio igual a facebook.com&quot; no acepta `m.facebook.com` ni `www.facebook.com`. &quot;El dominio contiene facebook.com&quot; acepta cualquier variante de facebook.com.
    * **Consulta:** El contenido de la dirección URL después del primer signo de interrogación (?).
@@ -128,7 +128,7 @@ También puede crear públicos de página del sitio empleando su propio “pará
 
 Utilice un:
 
-* Parámetro de consulta si la regla seleccionada por el usuario es [!UICONTROL Página actual], [!UICONTROL Página de aterrizaje] o [!UICONTROL Página anterior]
+* Parámetro de consulta si la regla seleccionada por el usuario es **[!UICONTROL Página actual]**, **[!UICONTROL Página de aterrizaje]** o **[!UICONTROL Página anterior]**
 * Header si la regla seleccionada por el usuario es un encabezado HTTP
 
 ## Resolución de problemas {#ts}

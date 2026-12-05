@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '251'
 ht-degree: 36%
@@ -35,13 +35,13 @@ Cree audiencias en [!DNL Adobe Target] para segmentar visitantes que cumplan par
 
    Los parámetros de perfil de visitante se pasan a través del mbox (perfil). Puede segmentar visitantes nuevos o recurrentes, o bien incluir todos los usuarios.
 
-   * [!UICONTROL Nuevo visitante]
-   * [!UICONTROL Visitante que regresa]
-   * [!UICONTROL En otras pruebas]
-   * [!UICONTROL No Está En Otras Pruebas]
-   * [!UICONTROL Primera página de la sesión]
-   * [!UICONTROL No es la primera página de la sesión]
-   * [!UICONTROL Afinidad de la categoría]
+   * **[!UICONTROL Nuevo visitante]**
+   * **[!UICONTROL Visitante que regresa]**
+   * **[!UICONTROL En otras pruebas]**
+   * **[!UICONTROL No Está En Otras Pruebas]**
+   * **[!UICONTROL Primera página de la sesión]**
+   * **[!UICONTROL No es la primera página de la sesión]**
+   * **[!UICONTROL Afinidad de la categoría]**
 
    Se crea un perfil de visitante en la memoria perimetral local para cada llamada a mbox con el nuevo `mboxPC`. Después de 30 minutos de inactividad, el perfil se guarda en la base de datos [!DNL Target] y es accesible desde otros perímetros.
 

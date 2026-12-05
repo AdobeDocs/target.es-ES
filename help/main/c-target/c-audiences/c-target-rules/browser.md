@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 35%
@@ -27,12 +27,12 @@ Puede segmentar usuarios que usen un navegador específico y opciones del navega
 
 Se pueden segmentar los siguientes navegadores:
 
-* [!UICONTROL Chrome]
-* [!UICONTROL Firefox]
-* [!UICONTROL Safari]
-* [!UICONTROL Internet Explorer]
-* [!UICONTROL Microsoft Edge]
-* [!UICONTROL Ópera]
+* **[!UICONTROL Chrome]**
+* **[!UICONTROL Firefox]**
+* **[!UICONTROL Safari]**
+* **[!UICONTROL Internet Explorer]**
+* **[!UICONTROL Microsoft Edge]**
+* **[!UICONTROL Ópera]**
 * [!DNL iPad]
 * [!DNL iPhone]
 
@@ -85,8 +85,8 @@ Dirija la actividad a un navegador o exclúyalo.
 
 Seleccione **[!UICONTROL Tipo]** y, a continuación, elija igual a o no es igual a.
 
-* [!UICONTROL Es igual a]: Oriente los exploradores seleccionados.
-* [!UICONTROL No es igual a]: excluir los exploradores seleccionados.
+* **[!UICONTROL Es igual a]**: Oriente los exploradores seleccionados.
+* **[!UICONTROL No es igual a]**: excluir los exploradores seleccionados.
 
 Seleccione uno o varios. Si hay varias opciones, se conectan con un parámetro O.
 
@@ -100,8 +100,8 @@ La inclusión o exclusión de idiomas de navegador puede proporcionar una segmen
 
 Seleccione **[!UICONTROL Idioma]** y, a continuación, elija igual a o no es igual a.
 
-* [!UICONTROL Es igual a]: Oriente los idiomas de explorador seleccionados.
-* [!UICONTROL No es igual a]: excluir los idiomas de explorador seleccionados.
+* **[!UICONTROL Es igual a]**: Oriente los idiomas de explorador seleccionados.
+* **[!UICONTROL No es igual a]**: excluir los idiomas de explorador seleccionados.
 
 Seleccione uno o varios. Si hay varias opciones, se conectan con un parámetro O.
 
@@ -125,12 +125,12 @@ Por ejemplo, si la página no aparece correctamente en [!DNL Internet Explorer] 
 
 Seleccione **[!UICONTROL Versión]** y, a continuación, elija un operador:
 
-* [!UICONTROL Es igual a]
-* [!UICONTROL No es igual a]
-* [!UICONTROL Es mayor que]
+* **[!UICONTROL Es igual a]**
+* **[!UICONTROL No es igual a]**
+* **[!UICONTROL Es mayor que]**
 * Es mayor que o igual a
-* [!UICONTROL &#x200B; es menor que &#x200B;]
-* [!UICONTROL Es menor o igual que]
+* **[!UICONTROL es menor que]**
+* **[!UICONTROL Es menor o igual que]**
 
 Escriba el nombre de la versión. En el campo de texto solo se pueden introducir versiones principales. Es decir, la versión especificada incluye las versiones secundarias de la principal. Por ejemplo, si especifica la versión 10, también se incluyen los visitantes de la versión 10.1.
 
@@ -161,29 +161,29 @@ Las audiencias de JavaScript son audiencias heredadas que utilizan expresiones [
 
 Se pueden utilizar los siguientes ajustes a partir de ahora:
 
-* **Para coincidencias de explorador[!DNL Apple]**: [!UICONTROL Móvil] > [!UICONTROL Proveedor de dispositivo] [!UICONTROL coincide] [!DNL Apple]
+* **Para coincidencias de explorador[!DNL Apple]**: **[!UICONTROL Móvil]** > **[!UICONTROL Proveedor de dispositivo]** **[!UICONTROL coincide]** [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **Para que el explorador coincida con la tableta**: [!UICONTROL Móvil] > [!UICONTROL es una tableta] > [!UICONTROL true]
+* **Para que el explorador coincida con la tableta**: **[!UICONTROL Móvil]** > **[!UICONTROL es una tableta]** > **[!UICONTROL true]**
 
   ![móvil es tableta](/help/main/r-release-notes/assets/is-tablet.png)
 
-* **Para las coincidencias de explorador con iPad**: [!UICONTROL Móvil] > [!UICONTROL Nombre de marketing de dispositivo] [!UICONTROL coincide] [!DNL iPad] con un contenedor Y con [!UICONTROL Móvil] > [!UICONTROL Es una tableta] es [!DNL true]
+* **Para las coincidencias de explorador con iPad**: **[!UICONTROL Móvil]** > **[!UICONTROL Nombre de marketing de dispositivo]** **[!UICONTROL coincide]** [!DNL iPad] con un contenedor Y con **[!UICONTROL Móvil]** > **[!UICONTROL Es una tableta]** es [!DNL true]
 
   ![iPad](/help/main/r-release-notes/assets/ipad.png)
 
-* **Para las coincidencias de explorador con iPhone**: [!UICONTROL Móvil] > [!UICONTROL Nombre de marketing de dispositivo] [!UICONTROL coincide] [!DNL iPhone] con un contenedor Y con [!UICONTROL Móvil] > [!UICONTROL Es un teléfono móvil] es [!DNL true]
+* **Para las coincidencias de explorador con iPhone**: **[!UICONTROL Móvil]** > **[!UICONTROL Nombre de marketing de dispositivo]** **[!UICONTROL coincide]** [!DNL iPhone] con un contenedor Y con **[!UICONTROL Móvil]** > **[!UICONTROL Es un teléfono móvil]** es [!DNL true]
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
 Existen muchas otras configuraciones posibles que se pueden utilizar, por ejemplo, cuando se niegan condiciones. Algunos ejemplos de condiciones negadas podrían tener el siguiente aspecto:
 
-* **Para el explorador no coincide con iPhone**: [!UICONTROL Móvil] > [!UICONTROL Proveedor de dispositivo] [!UICONTROL no coincide] [!UICONTROL Apple] con un contenedor O con [!UICONTROL Móvil] > [!UICONTROL Es un teléfono móvil] [!UICONTROL falso]
+* **Para el explorador no coincide con iPhone**: **[!UICONTROL Móvil]** > **[!UICONTROL Proveedor de dispositivo]** **[!UICONTROL no coincide]** **[!UICONTROL Apple]** con un contenedor O con **[!UICONTROL Móvil]** > **[!UICONTROL Es un teléfono móvil]** **[!UICONTROL falso]**
 
   ![No es un teléfono móvil](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **Para el explorador no coincide con iPad**: [!UICONTROL Móvil] > [!UICONTROL Proveedor de dispositivo] [!UICONTROL no coincide] [!UICONTROL Apple] con un contenedor O con [!UICONTROL Móvil] > [!UICONTROL Es una tableta] que es [!UICONTROL falsa].
+* **Para el explorador no coincide con iPad**: **[!UICONTROL Móvil]** > **[!UICONTROL Proveedor de dispositivo]** **[!UICONTROL no coincide]** **[!UICONTROL Apple]** con un contenedor O con **[!UICONTROL Móvil]** > **[!UICONTROL Es una tableta]** que es **[!UICONTROL falsa]**.
 
   ![No es tablet](/help/main/r-release-notes/assets/tablet-false.png)
 

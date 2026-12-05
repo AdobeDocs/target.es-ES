@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -68,13 +68,13 @@ La siguiente tabla muestra qué tipo de caso de uso de personalización (próxim
 
 | Implementación | Soluciones | Caso de uso habilitado |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) y [!DNL Target] | Personalización de próxima sesión |
-| [!UICONTROL at.js] | [!DNL RTCDP] (Premium o Ultimate) y [!DNL Target] | Personalización de próxima sesión |
-| [!UICONTROL at.js] | [!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target] | Personalización de próxima sesión |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) y [!DNL Target] | Personalización de próxima sesión |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (Premium o Ultimate) y [!DNL Target] | Personalización de próxima sesión |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target] | Personalización de próxima sesión |
 | [!DNL Adobe Experience Platform Web SDK] ni [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (cualquier SKU) y [!DNL Target] | <ul><li>Personalización de próxima sesión</li><li>Personalización de la misma página mediante Edge</li><li>Gobernanza aplicada al compartir segmentos</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] ni [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target] | <ul><li>Personalización de próxima sesión<ul><li>[!DNL AAM] segmentos</li><li>Segmentos de terceros a través de [!DNL AAM]</li></ul></li><li>Personalización de la misma página mediante Edge<ul><li>[!DNL RTCDP] segmentos</li><li>Gobernanza aplicada al compartir segmentos</li></ul></li></ul> |
-| Mezcla de [!UICONTROL at.js] y [!DNL Platform Web SDK] | [!DNL RTCDP] (cualquier SKU) y [!DNL Target] | <ul><li>Personalización de próxima sesión<ul><li>Para todas las páginas con [!UICONTROL at.js]</li></ul></li><li>Personalización de la misma página<ul><li>Para todas las páginas con [!DNL Platform Web SDK]</li></ul></li></ul> |
-| Mezcla de [!UICONTROL at.js] y [!DNL Platform Web SDK] | [!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target] | <ul><li>Personalización de próxima sesión<ul><li>Para todas las páginas con [!UICONTROL at.js]</li><li>[!DNL AAM] segmentos</li><li>Segmentos de terceros a través de [!DNL AAM]</li></ul></li></ul> |
+| Mezcla de **[!UICONTROL at.js]** y [!DNL Platform Web SDK] | [!DNL RTCDP] (cualquier SKU) y [!DNL Target] | <ul><li>Personalización de próxima sesión<ul><li>Para todas las páginas con **[!UICONTROL at.js]**</li></ul></li><li>Personalización de la misma página<ul><li>Para todas las páginas con [!DNL Platform Web SDK]</li></ul></li></ul> |
+| Mezcla de **[!UICONTROL at.js]** y [!DNL Platform Web SDK] | [!DNL RTCDP] (cualquier SKU), [!DNL AAM] y [!DNL Target] | <ul><li>Personalización de próxima sesión<ul><li>Para todas las páginas con **[!UICONTROL at.js]**</li><li>[!DNL AAM] segmentos</li><li>Segmentos de terceros a través de [!DNL AAM]</li></ul></li></ul> |
 
 ## Tiempo de evaluación de segmentos {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ La tabla siguiente muestra el tiempo de evaluación de segmentos para eventos qu
 | Escenario | Segmento de Edge (evaluación de milisegundos) | Segmento de streaming (evaluación por minuto) | Evaluación de segmentos por lotes |
 | --- | --- | --- | --- |
 | Eventos/datos de SDK de [!DNL Adobe Experience Platform] | Sí | Sí | N/A |
-| Eventos de [!UICONTROL at.js] | No | Sí | N/A |
+| Eventos de **[!UICONTROL at.js]** | No | Sí | N/A |
 | Eventos de SDK de [!DNL Target Mobile] | No | Sí | N/A |
 | Eventos de carga por lotes | No | No | Sí |
 | Eventos de datos sin conexión (flujo) | No | Sí | Sí |
@@ -118,9 +118,9 @@ Un experto en marketing en línea desea que el perfil unificado de AEP comparta 
 
 Se crea una oferta JSON que comparte atributos de AEP/Unified Profile con [!DNL Target] de la siguiente manera:
 
-1. Al [crear una oferta JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md), en la lista **[!UICONTROL Seleccionar un nombre de zona protegida de perfil]**, seleccione la zona protegida que desee.
+1. Mientras [crea una oferta JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md), en la lista **[!UICONTROL Select, un nombre de zona protegida de perfil]**, seleccione la zona protegida que desee.
 
-1. En la lista **[!UICONTROL Seleccionar un atributo de perfil]**, seleccione los atributos que desee.
+1. En la lista **[!UICONTROL Select un atributo de perfil]**, seleccione los atributos que desee.
 
 1. (Opcional) En la lista **[!UICONTROL Insertar un valor predeterminado]**, seleccione los valores que desee.
 

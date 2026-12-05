@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,7 +33,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Después de usar el [!UICONTROL Importador de clasificaciones] para descargar clasificaciones, el valor `post_tnt_action` puede coincidir con un nombre de actividad. Esta página explica cómo y describe el formato de la cadena TNT.
+Después de usar el **[!UICONTROL Importador de clasificaciones]** para descargar clasificaciones, el valor `post_tnt_action` puede coincidir con un nombre de actividad. Esta página explica cómo y describe el formato de la cadena TNT.
 
 ## Descargar las clasificaciones
 
@@ -50,7 +50,7 @@ El formato de la cadena TNT depende del tipo de actividad.
 | Prueba **[!UICONTROL A/B estándar]** y **[!UICONTROL Segmentación de experiencias]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL Asignación automática]** y **[!UICONTROL Segmentación automática]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-Los valores `targettype` y `algorithmId` son identificadores internos utilizados por las actividades [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática].
+Los valores `targettype` y `algorithmId` son identificadores internos utilizados por las actividades **[!UICONTROL Asignación automática]** y **[!UICONTROL Segmentación automática]**.
 
 El valor `event` es uno de los siguientes:
 

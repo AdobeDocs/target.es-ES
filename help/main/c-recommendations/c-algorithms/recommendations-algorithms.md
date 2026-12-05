@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -102,7 +102,7 @@ Los pasos son los siguientes:
   * **Cálculo de similitud de elementos**: El paso de cálculo principal. [!DNL Target] calcula la similitud de la relación de probabilidad logarítmica entre todos los pares de elementos candidatos y clasifica los pares por esta puntuación.
   * **Filtro sin conexión**: se aplican todos los filtros dinámicos aplicables (por ejemplo, exclusiones de categoría dinámica). Las recomendaciones precalculadas se almacenan en la caché global, listas para usarse.
 
-* **Servicio de modelos**: Las recomendaciones se entregan desde la [red global &quot;Edge&quot;](/help/main/c-intro/how-target-works.md#concept_0AE2ED8E9DE64288A8B30FCBF1040934) de [!DNL Target]. Cuando se realiza una solicitud de mbox a [!DNL Target] y se determina que el contenido de las recomendaciones debe entregarse a la página, la [clave de elemento](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys) que necesita el algoritmo se analiza desde la solicitud o se busca desde el perfil del visitante. [!DNL Target] usa esta clave para recuperar las recomendaciones calculadas en los pasos anteriores, aplica más filtros dinámicos y, a continuación, procesa el [diseño](/help/main/c-recommendations/c-design-overview/create-design.md) apropiado.
+* **Servicio de modelos**: Las recomendaciones se entregan desde la [red global &quot;Edge&quot;](/help/main/c-intro/how-target-works.md#edge-network) de [!DNL Target]. Cuando se realiza una solicitud de mbox a [!DNL Target] y se determina que el contenido de las recomendaciones debe entregarse a la página, la [clave de elemento](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys) que necesita el algoritmo se analiza desde la solicitud o se busca desde el perfil del visitante. [!DNL Target] usa esta clave para recuperar las recomendaciones calculadas en los pasos anteriores, aplica más filtros dinámicos y, a continuación, procesa el [diseño](/help/main/c-recommendations/c-design-overview/create-design.md) apropiado.
 
 ## Similitud de contenido
 

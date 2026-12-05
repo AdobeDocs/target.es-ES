@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%
@@ -64,7 +64,7 @@ Si su empresa utiliza el VEC de forma exclusiva, se puede devolver contenido de 
 
 ## [!UICONTROL Compositor de experiencias basadas en formularios] y VEC {#section_4620253E1CE942DD830724C7822B175F}
 
-Si su empresa usa [!UICONTROL el Compositor de experiencias basadas en formularios] *y* el VEC, se puede entregar el contenido de varias actividades de [!UICONTROL Compositor de experiencias basadas en formularios] y VEC. Anteriormente, solo se podía entregar una actividad del flujo de trabajo basado en formularios. Ya no hay límite en el número de actividades basadas en formularios que se pueden entregar.
+Si su empresa usa **[!UICONTROL el Compositor de experiencias basadas en formularios]** *y* el VEC, se puede entregar el contenido de varias actividades de **[!UICONTROL Compositor de experiencias basadas en formularios]** y VEC. Anteriormente, solo se podía entregar una actividad del flujo de trabajo basado en formularios. Ya no hay límite en el número de actividades basadas en formularios que se pueden entregar.
 
 La actividad que se ofrece queda determinada según el siguiente flujo de decisiones:
 
@@ -74,7 +74,7 @@ La actividad que se ofrece queda determinada según el siguiente flujo de decisi
 
    {{visitor-matching}}
 
-1. [!DNL Target] comprueba cuál de las actividades coincidentes tiene la prioridad más alta y si esa actividad se creó en el [!UICONTROL Compositor de experiencias basadas en formularios] o en el VEC.
+1. [!DNL Target] comprueba cuál de las actividades coincidentes tiene la prioridad más alta y si esa actividad se creó en el **[!UICONTROL Compositor de experiencias basadas en formularios]** o en el VEC.
 1. Si una actividad basada en formularios tiene la prioridad más alta, se devuelve su contenido junto con el contenido de todas las actividades del VEC coincidentes.
 1. Si una actividad de VEC tiene la prioridad más alta, se devuelve el contenido de todas las actividades de VEC coincidentes, pero no se devuelve ningún contenido de actividad basado en formularios.
 1. Los resultados de todas las actividades que se ejecutan en la página se contabilizan y se reflejan en los informes.

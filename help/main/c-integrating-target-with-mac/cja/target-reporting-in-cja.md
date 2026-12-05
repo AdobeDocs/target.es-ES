@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3cce74b6ae449bda324bab63fe06889b44df3417
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 10%
@@ -69,7 +69,7 @@ Deben cumplirse los siguientes requisitos antes de que [!DNL Customer Journey An
 | Requisito | Detalles |
 |---|---|
 | Acceso | Tanto el usuario como la compañía deben tener acceso a [!DNL Customer Journey Analytics] y a [!DNL Target]. Para obtener acceso a cualquiera de las soluciones, póngase en contacto con el administrador de la organización o con el representante de cuentas. |
-| [!DNL Target] rol | Se requiere el rol de **[!UICONTROL Aprobador]** o **[!UICONTROL Editor]** en [!DNL Target] para crear actividades [!DNL Target] con informes de [!DNL Customer Journey Analytics]. Para obtener una cuenta de [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), consulte [Especificar funciones y permisos](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Para obtener una cuenta de [Target Premium](/help/main/c-intro/intro.md#premium), consulte [Roles y permisos](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions). |
+| [!DNL Target] rol | Se requiere el rol de **[!UICONTROL Aprobador]** o **[!UICONTROL Editor]** en [!DNL Target] para crear actividades [!DNL Target] con informes de [!DNL Customer Journey Analytics]. Para obtener una cuenta de [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), consulte [Especificar funciones y permisos](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Para obtener una cuenta de [Target Premium](/help/main/c-intro/intro.md#premium), consulte [Roles y permisos](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms). |
 | [!DNL Adobe Experience Platform] rol | El usuario debe ser parte de un rol en [!DNL Adobe Experience Platform] para configurar una actividad [!DNL Target] con [!DNL Customer Journey Analytics] como origen de informes. Para obtener más información, consulte [Agregar un rol en [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/es/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank} |
 | Implementación | El método de implementación preferido es tener [[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/es/docs/experience-platform){target=_blank} y [!DNL Target] implementados mediante [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/es/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}. |
 
@@ -123,7 +123,7 @@ La creación de una actividad de [!DNL Target] que use [!DNL Customer Journey An
    >
    >La fuente de creación de informes no se puede cambiar después de iniciada la actividad de [!DNL Target].
 
-1. Seleccione la zona protegida [!DNL Adobe Experience Platform] que coincida con los datos utilizados para los informes de [!DNL Customer Journey Analytics]. La lista desplegable muestra solo los entornos limitados a los que el usuario tiene acceso. Si faltan una o más zonas protegidas accesibles en la lista, compruebe el acceso a la zona protegida. Póngase en contacto con el [Servicio de atención al cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) si el problema persiste.
+1. Select usa la zona protegida [!DNL Adobe Experience Platform] que coincide con los datos utilizados para los informes de [!DNL Customer Journey Analytics]. La lista desplegable muestra solo los entornos limitados a los que el usuario tiene acceso. Si faltan una o más zonas protegidas accesibles en la lista, compruebe el acceso a la zona protegida. Póngase en contacto con el [Servicio de atención al cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) si el problema persiste.
 
    ![Seleccione la opción de zona protegida](/help/main/c-integrating-target-with-mac/cja/assets/sandbox.png)
 

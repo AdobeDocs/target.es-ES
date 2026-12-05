@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -27,11 +27,11 @@ ht-degree: 22%
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Aprenda a ver, editar, eliminar y agregar modificaciones en el panel **[!UICONTROL Modificaciones]** del [!UICONTROL Compositor de experiencias visuales] (VEC) y a utilizar código personalizado.
+**En esta página:** Aprenda a ver, editar, eliminar y agregar modificaciones en el panel **[!UICONTROL Modificaciones]** del **[!UICONTROL Compositor de experiencias visuales]** (VEC) y a utilizar código personalizado.
 
 >[!ENDSHADEBOX]
 
-El panel **[!UICONTROL Modificaciones]** de [!DNL Adobe Target] muestra todos los cambios realizados en la página en el [!UICONTROL Compositor de experiencias visuales] (VEC), y permite realizar cambios adicionales al hacer clic en cada elemento de la página y [seleccionar una acción](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Cada cambio aparece como una acción o elemento independiente en la lista **[!UICONTROL Modificaciones]**. Las modificaciones también se pueden agregar directamente, de los siguientes tipos: Selector de CSS, Mbox y Código personalizado.
+El panel **[!UICONTROL Modificaciones]** de [!DNL Adobe Target] muestra todos los cambios realizados en la página en el **[!UICONTROL Compositor de experiencias visuales]** (VEC), y permite realizar cambios adicionales al hacer clic en cada elemento de la página y [seleccionar una acción](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Cada cambio aparece como una acción o elemento independiente en la lista **[!UICONTROL Modificaciones]**. Las modificaciones también se pueden agregar directamente, de los siguientes tipos: Selector de CSS, Mbox y Código personalizado.
 
 ## Información general sobre modificaciones {#modifications-overview}
 

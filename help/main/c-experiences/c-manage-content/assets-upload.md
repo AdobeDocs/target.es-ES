@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 0%
@@ -28,11 +28,11 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Aprenda a cargar imágenes en la biblioteca de [!UICONTROL Ofertas de imágenes] de [!DNL Adobe Target] para usarlas como ofertas de imágenes en actividades y a eliminar ofertas de imágenes o carpetas que ya no sean necesarias.
+**En esta página:** Aprenda a cargar imágenes en la biblioteca de **[!UICONTROL Ofertas de imágenes]** de [!DNL Adobe Target] para usarlas como ofertas de imágenes en actividades y a eliminar ofertas de imágenes o carpetas que ya no sean necesarias.
 
 >[!ENDSHADEBOX]
 
-Las imágenes cargadas a la biblioteca [!UICONTROL Ofertas de imágenes] se convierten en ofertas de imágenes que las actividades pueden utilizar. Las ofertas de imágenes que ya no necesitan actividades se pueden eliminar.
+Las imágenes cargadas a la biblioteca **[!UICONTROL Ofertas de imágenes]** se convierten en ofertas de imágenes que las actividades pueden utilizar. Las ofertas de imágenes que ya no necesitan actividades se pueden eliminar.
 
 ## Añadir ofertas de imágenes a la lista
 
@@ -47,11 +47,11 @@ Al cargar una imagen, se añade a la biblioteca como una oferta de imagen. Para 
 
 Al eliminar, se elimina una oferta de imagen o una carpeta de la biblioteca. Para eliminar una oferta de imagen o una carpeta:
 
-1. (Condicional) Para alternar entre [!UICONTROL Vista de tarjeta] y [!UICONTROL Vista de lista], haga clic en el icono [!UICONTROL Vista de tarjeta] ( ![Icono de vista de tarjeta](/help/main/assets/icons/ViewCard.svg) ) o en el icono [!UICONTROL Vista de lista] ( ![Icono de vista de lista](/help/main/assets/icons/ViewList.svg) ) en la esquina superior derecha de la biblioteca de contenido.
-1. Seleccione la oferta de imagen o la carpeta:
+1. (Condicional) Para alternar entre **[!UICONTROL Vista de tarjeta]** y **[!UICONTROL Vista de lista]**, haga clic en el icono **[!UICONTROL Vista de tarjeta]** ( ![Icono de vista de tarjeta](/help/main/assets/icons/ViewCard.svg) ) o en el icono **[!UICONTROL Vista de lista]** ( ![Icono de vista de lista](/help/main/assets/icons/ViewList.svg) ) en la esquina superior derecha de la biblioteca de contenido.
+1. Select la oferta de imagen o la carpeta:
 
-   * En la [!UICONTROL vista de tarjeta], pase el ratón sobre la carpeta o la oferta de la imagen y, a continuación, haga clic en el icono **[!UICONTROL Seleccionar]** ( ![Icono Seleccionar](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
-   * En la [!UICONTROL vista de lista], haga clic en la miniatura situada en la parte izquierda de la lista.
+   * En la **[!UICONTROL vista de tarjeta]**, pase el ratón sobre la carpeta o la oferta de la imagen y, a continuación, haga clic en el icono **[!UICONTROL Select]** ( ![icono de Select](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
+   * En la **[!UICONTROL vista de lista]**, haga clic en la miniatura situada en la parte izquierda de la lista.
 
 1. Haga clic en el icono **[!UICONTROL Eliminar]** ( ![Eliminar icono](/help/main/assets/icons/DeleteOutline.svg) ).
 

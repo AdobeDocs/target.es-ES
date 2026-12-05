@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '735'
 ht-degree: 5%
 ---
 # Introducción a [!UICONTROL Criterios] {#get-started-criteria}
@@ -61,7 +61,7 @@ El tipo de algoritmo seleccionado determina los algoritmos disponibles. En la ta
 
 | Tipo de algoritmo | Cuándo usar | Algoritmos disponibles |
 | --- | --- | --- |
-| **[!UICONTROL Basado en el carro de compras]** | Haga recomendaciones basadas en el contenido del carro de compras del usuario. | <ul><li>**[!UICONTROL Las Personas Que Vieron Esto, También Vieron]**</li><li>**[!UICONTROL Otras Personas Que Vieron Esto, También Compraron]**</li><li>**[!UICONTROL Otras Personas Que Compraron Esto, También Compraron]**</li></ul>Para obtener más información, consulte [Basado en el carro de compras](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based) en *Basar la recomendación en una clave de recomendación*. |
+| **[!UICONTROL Basado en el carro de compras]** | Haga recomendaciones basadas en el contenido del carro de compras del usuario. | <ul><li>**[!UICONTROL Las Personas Que Vieron Esto, También Vieron]**</li><li>**[!UICONTROL Otras Personas Que Vieron Esto, También Compraron]**</li><li>**[!UICONTROL Otras Personas Que Compraron Esto, También Compraron]**</li></ul>Para obtener más información, consulte [Basado en el carro de compras](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based). |
 | **[!UICONTROL Basado en popularidad]** | Haga recomendaciones basadas en la popularidad general de un elemento en todo el sitio o en la popularidad de elementos dentro de la categoría, marca, género, etc. favoritas o más vistas del usuario. | <ul><li>**[!UICONTROL Más visitados en todo el sitio]**</li><li>**[!UICONTROL Más visitados por categoría]**</li><li>**[!UICONTROL Más visitados por atributo de artículo]**</li><li>**[!UICONTROL Más visitados por atributo de perfil]**</li><li>**[!UICONTROL Principales vendedores en todo el sitio]**</li><li>**[!UICONTROL Principales vendedores por categoría]**</li><li>**[!UICONTROL Principales vendedores por atributo de artículo]**</li><li>**[!UICONTROL Principales vendedores por atributo de perfil]**</li><li>**[!UICONTROL Métrica superior por Analytics]**</li></ul> |
 | **[!UICONTROL Basado en elementos]** | Haga recomendaciones basadas en artículos que sean similares a un artículo que el usuario esté viendo en este momento o que haya visto recientemente. | <ul><li>**[!UICONTROL Las Personas Que Vieron Esto, Vieron Aquello]**</li><li>**[!UICONTROL Otras Personas Que Vieron Esto, Compraron Aquello]**</li><li>**[!UICONTROL Otras Personas Que Compraron Esto, Compraron Aquello]**</li><li>**[!UICONTROL Elementos con atributos similares]**</li></ul> |
 | **[!UICONTROL Basado en usuario]** | Haga recomendaciones basadas en el comportamiento del usuario. | <ul><li>**[!UICONTROL Artículos vistos recientemente]**</li><li>**[!UICONTROL Recomendado para usted]**</li></ul> |
@@ -83,9 +83,9 @@ Las recomendaciones también se pueden basar en el valor de un atributo de perfi
 
 1. En la sección [Algoritmo recomendado](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#rec-algo), seleccione **[!UICONTROL Basado en elementos]** de la lista **[!UICONTROL Tipo de algoritmo]**.
 
-1. Seleccione **[!UICONTROL Las personas que vieron esto, vieron aquello]** de la lista **[!UICONTROL Algoritmo]**.
+1. Las **[!UICONTROL personas que vieron esto, vieron aquello]** desde la lista de **[!UICONTROL Algoritmo]**.
 
-1. Seleccione el atributo de perfil personalizado de la lista **[!UICONTROL Clave de recomendación]** (por ejemplo, **[!UICONTROL Última visualización agregada a la lista de observación]**).
+1. Select cambió el atributo de perfil personalizado de la lista **[!UICONTROL Clave de recomendación]** (por ejemplo, **[!UICONTROL Última visualización agregada a la lista de observación]**).
 
    >[!NOTE]
    >

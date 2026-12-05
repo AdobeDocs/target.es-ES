@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%
@@ -32,13 +32,13 @@ ht-degree: 43%
 
 Elija una métrica de éxito que permita al usuario entrar en la audiencia de informes en [!DNL Adobe Target].
 
-Para todas las actividades, la lista desplegable [!UICONTROL Aplicado a] le permite aplicar una audiencia a una métrica de éxito, de modo que pueda ver los números del informe una vez que se alcance la métrica y en acciones posteriores.
+Para todas las actividades, la lista desplegable **[!UICONTROL Aplicado a]** le permite aplicar una audiencia a una métrica de éxito, de modo que pueda ver los números del informe una vez que se alcance la métrica y en acciones posteriores.
 
 ![imagen de métrica de éxito](assets/success_metric.png)
 
 Por ejemplo, supongamos que ha creado una actividad para todos los visitantes que entran en su página de inicio y alcanzan la página de conversión, pero que también desea obtener más datos sobre los visitantes que añadieron más de 50 $ al carro antes de la conversión.
 
-La lista desplegable [!UICONTROL Aplicado en] proporciona potencialmente tres categorías:
+La lista desplegable **[!UICONTROL Aplicado en]** proporciona potencialmente tres categorías:
 
 * Visitantes de la actividad
 * Solo los visitantes que alcanzan un determinado paso en la actividad
@@ -48,7 +48,7 @@ O, dicho de otro modo, puede especificar que un visitante debe haber alcanzado u
 
 >[!NOTE]
 >
->[Las métricas de éxito](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) solo están disponibles si las ha configurado para su actividad. Si no ha definido métricas de éxito, solo verá dos opciones en la lista desplegable: [!UICONTROL Entrada de campaña] y [!UICONTROL Conversión].
+>[Las métricas de éxito](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) solo están disponibles si las ha configurado para su actividad. Si no ha definido métricas de éxito, solo verá dos opciones en la lista desplegable: **[!UICONTROL Entrada de campaña]** y **[!UICONTROL Conversión]**.
 
 
 ## Consideraciones
@@ -57,11 +57,11 @@ Tenga en cuenta la siguiente información al aplicar una audiencia de informes a
 
 * Solo las métricas de éxito que comiencen desde la a la que se aplica la audiencia mostrarán los datos de informes segmentados por la audiencia
 * Las métricas de éxito anteriores a aquellas a las que se aplica la audiencia no se segmentarán con la audiencia y mostrarán todos los datos del visitante
-* Las métricas se consideran basadas en su orden en la definición de la actividad, siendo el [!UICONTROL Objetivo principal] el último.
+* Las métricas se consideran basadas en su orden en la definición de la actividad, siendo el **[!UICONTROL Objetivo principal]** el último.
 
 ## Ver segmentación en informes
 
-Para ver la segmentación en los informes, seleccione la audiencia que desee en la lista desplegable [!UICONTROL Audiencia] del informe de la actividad.
+Para ver la segmentación en los informes, seleccione la audiencia que desee en la lista desplegable **[!UICONTROL Audiencia]** del informe de la actividad.
 
 ![imagen desplegable de reporting_audience_dropdown](assets/reporting_audience_dropdown.png)
 

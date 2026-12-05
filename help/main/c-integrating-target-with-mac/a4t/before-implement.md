@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '929'
+source-wordcount: '924'
 ht-degree: 8%
 ---
 # Antes de implementar Analytics for Target (A4T) con at.js {#before-implement-a4t}
@@ -56,7 +56,7 @@ Al habilitar [!DNL Adobe Analytics] como origen de informes para [!DNL Adobe Tar
 
 >[!NOTE]
 >
->Esta página solo se aplica a las implementaciones de at.js. Para obtener información sobre la implementación de [!UICONTROL Analytics for Target] (A4T) con [!DNL Adobe Experience Platform Web SDK], consulte el registro de [Adobe Analytics for Target (A4T) en Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=es){target=_blank}.
+>Esta página solo se aplica a las implementaciones de at.js. Para obtener información sobre la implementación de **[!UICONTROL Analytics for Target]** (A4T) con [!DNL Adobe Experience Platform Web SDK], consulte el registro de [Adobe Analytics for Target (A4T) en Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=es){target=_blank}.
 
 ## Requisitos de implementación {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -88,15 +88,15 @@ Configurar [!DNL Analytics] como el origen de informes de [!DNL Target] incluye 
 
 ### Audiencias compartidas {#shared-audiences}
 
-El formulario de aprovisionamiento incluye la opción **[!UICONTROL Audiencias compartidas]** en &quot;[!UICONTROL Para qué capacidades solicita el aprovisionamiento]?&quot;. Tenga en cuenta la siguiente información antes de rellenar el formulario.
+El formulario de aprovisionamiento incluye la opción **[!UICONTROL Audiencias compartidas]** en &quot;**[!UICONTROL Para qué capacidades solicita el aprovisionamiento]**?&quot;. Tenga en cuenta la siguiente información antes de rellenar el formulario.
 
 ![Formulario de solicitud](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
 
-Al solicitar **[!UICONTROL audiencias compartidas]**, [!UICONTROL Target] y [!UICONTROL Adobe Audience Manager] (AAM) pueden compartir información, en este caso audiencias.
+Al solicitar **[!UICONTROL audiencias compartidas]**, **[!UICONTROL Target]** y **[!UICONTROL Adobe Audience Manager]** (AAM) pueden compartir información, en este caso audiencias.
 
 >[!IMPORTANT]
 >
->Esta integración entre [!UICONTROL Target] y AAM conlleva costos adicionales. Se factura cada llamada de [!UICONTROL Target] en AAM.
+>Esta integración entre **[!UICONTROL Target]** y AAM conlleva costos adicionales. Se factura cada llamada de **[!UICONTROL Target]** en AAM.
 
 ## Cambios en la recopilación de datos {#data-collection-changes}
 
@@ -133,6 +133,6 @@ Cuando [solucione problemas](/help/main/c-integrating-target-with-mac/a4t/c-a4t-
 
 Cuando at.js, [!DNL Experience Cloud Visitor ID Service] y appMeasurement.js están en la página, [!DNL Analytics] y [!DNL Target] unen correctamente los eventos en el backend para fines de informes y análisis, siempre y cuando se incluya el ID suplementario correcto desde la página. No se necesitan operaciones adicionales para que A4T funcione correctamente.
 
-En algunos casos, es posible que desee tener más control sobre cuándo y cómo se envían los datos de análisis relacionados con [!DNL Target] a [!DNL Analytics]. Por ejemplo, se puede usar una herramienta de análisis interna con fines internos, mientras que los datos también se deben enviar a [!DNL Analytics] a través de esa herramienta para que otros miembros de la organización puedan seguir usando [!DNL Analytics] como fuente de informes visual. Para obtener más información, consulte el paso que hace referencia a at.js en todas las páginas del sitio en [Pasos de implementación para at.js](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277) en *Implementación de Analytics para Target*.
+En algunos casos, es posible que desee tener más control sobre cuándo y cómo se envían los datos de análisis relacionados con [!DNL Target] a [!DNL Analytics]. Por ejemplo, se puede usar una herramienta de análisis interna con fines internos, mientras que los datos también se deben enviar a [!DNL Analytics] a través de esa herramienta para que otros miembros de la organización puedan seguir usando [!DNL Analytics] como fuente de informes visual. Para obtener más información, consulte el paso que hace referencia a at.js en todas las páginas del sitio en [Pasos de implementación para at.js](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277).
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

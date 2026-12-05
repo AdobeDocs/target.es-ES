@@ -31,10 +31,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1677'
-ht-degree: 55%
+source-wordcount: '1675'
+ht-degree: 54%
 ---
 # Resolución de problemas de la entrega de contenido {#content-trouble}
 
@@ -58,7 +58,7 @@ Debe tener uno de los siguientes permisos de usuario para generar un token de au
 
 * Al menos **[!UICONTROL Editor]** permiso (o **[!UICONTROL Aprobador]**)
 
-  Para obtener más información para los clientes de [!DNL Target Standard], consulte [Especificar funciones y permisos](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions) en *Usuarios*. Para obtener más información para los clientes de [!DNL Target Premium], consulte [Configuración de permisos de Enterprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
+  Para obtener más información para los clientes de [!DNL Target Standard], consulte [Especificar funciones y permisos](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Para obtener más información para los clientes de [!DNL Target Premium], consulte [Configuración de permisos de Enterprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
 
 * Función de administrador en el nivel de espacio de trabajo/perfil de producto
 
@@ -197,7 +197,7 @@ at.js no activa [!DNL Target] solicitudes si utiliza un doctype no válido. at.j
 
 La **[!UICONTROL URL de actividad]** determina la página que califica a los visitantes para la actividad y presenta las experiencias de actividad a los usuarios. Cuando se le solicita durante la creación de la actividad escribir la dirección URL completa no siempre garantiza que el contenido se envíe en esa página del sitio, especialmente con las direcciones URL que contienen parámetros de cadena de consulta.
 
-De manera predeterminada, [!UICONTROL Compositor de experiencias visuales] (VEC) abre la página que se ha especificado en [Configuración del Compositor de experiencias visuales](/help/main/administrating-target/visual-experience-composer-set-up.md). También puede especificar una página diferente durante la creación de la actividad.
+De manera predeterminada, **[!UICONTROL Compositor de experiencias visuales]** (VEC) abre la página que se ha especificado en [Configuración del Compositor de experiencias visuales](/help/main/administrating-target/visual-experience-composer-set-up.md). También puede especificar una página diferente durante la creación de la actividad.
 
 Para mostrar una página diferente después de que se abra el VEC, haga clic en **[!UICONTROL Configurar icono de engranaje]** > seleccione **[!UICONTROL Entrega de página]** > y luego especifique la URL deseada en el campo **[!UICONTROL URL de actividad]**.
 

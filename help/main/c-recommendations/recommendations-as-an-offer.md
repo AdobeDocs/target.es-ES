@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -29,11 +29,11 @@ ht-degree: 12%
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Obtenga información sobre cómo agregar, editar y eliminar una recomendación como oferta en [!UICONTROL Prueba A/B] y [!UICONTROL Segmentación de experiencias] (XT) actividades.
+**En esta página:** Obtenga información sobre cómo agregar, editar y eliminar una recomendación como oferta en **[!UICONTROL Prueba A/B]** y **[!UICONTROL Segmentación de experiencias]** (XT) actividades.
 
 >[!ENDSHADEBOX]
 
-Además de las actividades de [!UICONTROL Recommendations], las recomendaciones se pueden incluir dentro de la [!UICONTROL prueba A/B] (incluidas las actividades de [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática]) y las actividades de [!UICONTROL Segmentación de experiencias] (XT). Esto permite lo siguiente:
+Además de las actividades de **[!UICONTROL Recommendations]**, las recomendaciones se pueden incluir dentro de la **[!UICONTROL prueba A/B]** (incluidas las actividades de **[!UICONTROL Asignación automática]** y **[!UICONTROL Segmentación automática]**) y las actividades de **[!UICONTROL Segmentación de experiencias]** (XT). Esto permite lo siguiente:
 
 * Recomendaciones de prueba y segmentación y contenido que no sea de recomendación dentro de la misma actividad.
 * Experimente con la colocación de recomendaciones en la página, incluido el orden de varias recomendaciones.
@@ -42,7 +42,7 @@ Además de las actividades de [!UICONTROL Recommendations], las recomendaciones 
 
 ## Adición de una recomendación como oferta {#add-recs-offer}
 
-Se agrega una recomendación como oferta mientras se crea una experiencia con el [!UICONTROL Compositor de experiencias visuales] (VEC) en una actividad [!UICONTROL prueba A/B] o XT.
+Se agrega una recomendación como oferta mientras se crea una experiencia con el **[!UICONTROL Compositor de experiencias visuales]** (VEC) en una actividad **[!UICONTROL prueba A/B]** o XT.
 
 1. Inicie el flujo de trabajo guiado de tres pasos del VEC para crear una actividad [Prueba A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) o [Segmentación de experiencias](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md) (XT).
 
@@ -58,11 +58,11 @@ Se agrega una recomendación como oferta mientras se crea una experiencia con el
 
    * En el carril **[!UICONTROL Componentes]**, seleccione **[!UICONTROL Recomendación]** en **[!UICONTROL Dinámica]**, pase el ratón sobre un elemento existente de la página y, a continuación, haga clic en **[!UICONTROL Insertar antes]** o **[!UICONTROL Insertar después]** para colocar la recomendación antes o después de ese elemento.
 
-1. Acceda al menú **[!UICONTROL Mostrar propiedades]** y haga clic en **[!UICONTROL Seleccionar una recomendación]**.
+1. Acceda al menú **[!UICONTROL Mostrar propiedades]** y haga clic en **[!UICONTROL Select a recommendation]**.
 
-1. Seleccione los [criterios](/help/main/c-recommendations/c-algorithms/algorithms.md) que desee y haga clic en **[!UICONTROL Siguiente]**.
+1. Select cumplió [los criterios](/help/main/c-recommendations/c-algorithms/algorithms.md) deseados y después hizo clic en **[!UICONTROL Siguiente]**.
 
-1. Seleccione el [diseño](/help/main/c-recommendations/c-design-overview/design-overview.md) que desee y haga clic en **[!UICONTROL Siguiente]**.
+1. Select cambió el [diseño](/help/main/c-recommendations/c-design-overview/design-overview.md) deseado y después hizo clic en **[!UICONTROL Siguiente]**.
 
 1. En el cuadro de diálogo **[!UICONTROL Opciones]**, especifique lo siguiente:
 
@@ -71,7 +71,7 @@ Se agrega una recomendación como oferta mientras se crea una experiencia con el
 
 1. Haga clic en **[!UICONTROL Guardar]**.
 
-1. Termine de configurar la actividad [!UICONTROL Prueba A/B] o XT con el flujo de trabajo guiado de tres pasos.
+1. Termine de configurar la actividad **[!UICONTROL Prueba A/B]** o XT con el flujo de trabajo guiado de tres pasos.
 
 ## Edición de una oferta de Recommendations {#edit-recs-offer}
 
@@ -81,7 +81,7 @@ Los criterios, el diseño, la colección y las promociones de una oferta de Reco
 
    ![Panel de recomendación con los criterios, el diseño y los nombres de colección y el botón Agregar promoción de la oferta seleccionada](assets/create_reco_7.png)
 
-1. Seleccione una de las siguientes opciones:
+1. Select tiene una de las siguientes opciones:
 
    * [Cambiar criterios](/help/main/c-recommendations/c-algorithms/algorithms.md)
    * [Cambiar diseño](/help/main/c-recommendations/c-design-overview/design-overview.md)
@@ -100,7 +100,7 @@ Haga clic en la oferta que desea eliminar y, a continuación, haga clic en el ic
 
 ## Visualización del estado de una oferta de Recommendations {#status}
 
-El estado de la oferta de recomendaciones (algoritmo) se muestra en la parte inferior de la página **[!UICONTROL Información general]** para [!UICONTROL Prueba A/B] y las actividades XT que contienen ofertas de recomendaciones. El estado es uno de los siguientes:
+El estado de la oferta de recomendaciones (algoritmo) se muestra en la parte inferior de la página **[!UICONTROL Información general]** para **[!UICONTROL Prueba A/B]** y las actividades XT que contienen ofertas de recomendaciones. El estado es uno de los siguientes:
 
 * **[!UICONTROL Resultados preparados]**
 * **[!UICONTROL Resultados no preparados]**

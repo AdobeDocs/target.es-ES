@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -51,11 +51,11 @@ El direccionamiento de URL de audiencia busca una coincidencia de URL exacta. Si
 
 Más allá de la segmentación de audiencia en la dirección URL, también puede especificar valores específicos que se pueden incluir en la consulta.
 
-Los objetivos de URL de audiencia y de URL agregados mediante [!UICONTROL Reglas de plantilla] se evalúan como objetivos de URL (consulte Direccionamiento de URL a continuación).
+Los objetivos de URL de audiencia y de URL agregados mediante **[!UICONTROL Reglas de plantilla]** se evalúan como objetivos de URL (consulte Direccionamiento de URL a continuación).
 
 ### Segmentación de URL {#url-targeting}
 
-Para aplicar el direccionamiento de URL, al crear una audiencia, haga clic en arrastrar **[!UICONTROL Páginas del sitio]** y suéltela en el panel [!UICONTROL Crear audiencias], haga clic en **[!UICONTROL Páginas del sitio]**, seleccione una opción de la primera lista desplegable ([!UICONTROL Página actual], [!UICONTROL Página anterior] o [!UICONTROL Página de aterrizaje]), seleccione [!UICONTROL URL] de la segunda lista desplegable, especifique un evaluador y luego especifique la URL que desee.
+Para aplicar el direccionamiento de URL, al crear una audiencia, haga clic en arrastrar **[!UICONTROL Páginas del sitio]** y suéltela en el panel **[!UICONTROL Crear audiencias]**, haga clic en **[!UICONTROL Páginas del sitio]**, seleccione una opción de la primera lista desplegable (**[!UICONTROL Página actual]**, **[!UICONTROL Página anterior]** o **[!UICONTROL Página de aterrizaje]**), seleccione **[!UICONTROL URL]** de la segunda lista desplegable, especifique un evaluador y luego especifique la URL que desee.
 
 ![Páginas del sitio > Página actual > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -92,7 +92,7 @@ De manera predeterminada, el tráfico se divide a partes iguales entre las exper
 
 ## ¿Qué experiencia se muestra si un usuario cumple los criterios de una actividad que contiene varias experiencias con varias audiencias aptas? {#section_94A60B11212D48FD8AB0803C6C7E7253}
 
-El usuario cumple los criterios de la primera experiencia o audiencia que se muestra en la página de [!UICONTROL Target] de la actividad.
+El usuario cumple los criterios de la primera experiencia o audiencia que se muestra en la página de **[!UICONTROL Target]** de la actividad.
 
 Por ejemplo, supongamos que la experiencia/audiencia incluye Windows como Experiencia A, iOS como Experiencia B y California como Experiencia C. Un usuario de California que utiliza un dispositivo Windows cumple los requisitos para la Experiencia A (audiencia de Windows) y la Experiencia C (audiencia de California). Este usuario vería la Experiencia A porque aparece en la lista anterior por encima de Experiencia C en la página de Target.
 
@@ -108,7 +108,7 @@ Algunos públicos destinatarios están predefinidos, como “Nuevos visitantes�
 
 ## ¿Por qué no se muestran todos los parámetros de perfil en la interfaz de usuario de [!DNL Target]? {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target] tiene un límite de 50 atributos de perfil únicos por llamada de mbox. Si necesita pasar más de 50 atributos de perfil a [!DNL Target], puede hacerlo por medio del método de API [!UICONTROL Profile Update]. Para obtener más información, consulte [Profile Update](https://developers.adobetarget.com/api/#authentication-tokens) en la documentación de la API de Adobe Target.
+[!DNL Target] tiene un límite de 50 atributos de perfil únicos por llamada de mbox. Si necesita pasar más de 50 atributos de perfil a [!DNL Target], puede hacerlo por medio del método de API **[!UICONTROL Profile Update]**. Para obtener más información, consulte [Profile Update](https://developers.adobetarget.com/api/#authentication-tokens) en la documentación de la API de Adobe Target.
 
 ## ¿Por qué los visitantes ven experiencias para una actividad AP que no deberían ver? {#section_41CECEAE0881446A8D9F3B016857914B}
 

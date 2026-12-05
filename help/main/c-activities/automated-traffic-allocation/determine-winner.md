@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1357'
+source-wordcount: '1347'
 ht-degree: 3%
 ---
 # Interpretar [!UICONTROL informes de asignación automática] {#interpret-auto-allocate-reports}
@@ -106,7 +106,7 @@ Cualquiera de las siguientes razones describe por qué el 0% se muestra en la co
 
 Los distintivos &quot;Ningún ganador aún&quot; y &quot;Ganador&quot; aparecen en la ventana emergente de información de la actividad en la lista **[!UICONTROL Actividades]**. No aparecen en el panel **[!UICONTROL A4T]** de [!DNL Analysis Workspace] ni cuando ve el mismo informe en [!DNL Target]. Si un informe de [!DNL Target] de una actividad de A4T **[!UICONTROL Asignación automática]** muestra un distintivo de &quot;estrella&quot; ganadora, ignórelo.
 
-Para obtener más información sobre esta y otras limitaciones y notas, consulte [Asignación automática](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) en *Compatibilidad de A4T con [!UICONTROL Asignación automática] y [!UICONTROL Segmentación automática] actividades*.
+Para obtener más información sobre esta y otras limitaciones y notas, consulte [Asignación automática](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa).
 
 +++
 

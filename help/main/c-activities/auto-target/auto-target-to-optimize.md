@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -148,7 +148,7 @@ Puede [seleccionar una experiencia específica para usarla como control](/help/m
 
 Considere la opción de **[!UICONTROL segmentación automática]** en lugar de **[!UICONTROL Automated Personalization]** cuando quiera definir toda la experiencia, usar el conjunto completo de características de **[!UICONTROL Compositor de experiencias visuales]** (VEC) o hacer cambios estructurales en su página.
 
-| | [!UICONTROL Segmentación automática] | [!UICONTROL Personalización automatizada] |
+| | **[!UICONTROL Segmentación automática]** | **[!UICONTROL Personalización automatizada]** |
 |---|---|---|
 | **Definición de experiencia** | Puede definir toda la experiencia, que puede contener varios cambios. | Las ofertas individuales se combinan automáticamente para formar una experiencia. |
 | **[!UICONTROL Características del Compositor de experiencias visuales]** | **[!UICONTROL Segmentación automática]** está integrada en el flujo de trabajo de la actividad A/B, por lo que se beneficia del VEC más maduro y completo. También puede usar [vínculos de control de calidad](/help/main/c-activities/c-activity-qa/activity-qa.md). | No se admiten el editor de código personalizado, las audiencias de experiencias múltiples y otras funciones. |
