@@ -432,7 +432,7 @@ En el siguiente vídeo se explica cómo utilizar tokens de respuesta y eventos p
 
 La interfaz de usuario del menú [!DNL Target] **[!UICONTROL Administración]** (anteriormente **[!UICONTROL Configuración]**) se ha rediseñado para proporcionar un rendimiento mejorado, reducir el tiempo de mantenimiento necesario al lanzar nuevas características y mejorar la experiencia del usuario en todo el producto. La información del vídeo es correcta, pero las opciones están en ubicaciones ligeramente diferentes. El vídeo menciona `option.name` y `option.id`, que han sido reemplazados con `offer.name` y `offer.id`, respectivamente.
 
->[!VIDEO](https://video.tv.adobe.com/v/23253/)
+>[!VIDEO](https://video.tv.adobe.com/v/33709?captions=spa)
 
 +++
 

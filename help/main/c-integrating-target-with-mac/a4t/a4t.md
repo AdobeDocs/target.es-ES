@@ -136,7 +136,7 @@ En este vídeo se explica cómo usar [!DNL Analytics] como fuente de informes en
 * Cómo funciona A4T
 * Los requisitos previos de A4T
 
->[!VIDEO](https://video.tv.adobe.com/v/17384)
+>[!VIDEO](https://video.tv.adobe.com/v/3421724?captions=spa)
 
 ### Integración de Analytics/Adobe Target (A4T) (40:33) ![Distintivo de tutorial](/help/main/assets/tutorial.png)
 

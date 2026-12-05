@@ -198,6 +198,6 @@ En el siguiente vídeo, se describen los tipos de actividades disponibles en [!D
 * Select utiliza el tipo de actividad adecuado para lograr sus objetivos.
 * Describa el flujo de trabajo guiado de tres pasos que se aplica a todos los tipos de actividades.
 
->[!VIDEO](https://video.tv.adobe.com/v/17386)
+>[!VIDEO](https://video.tv.adobe.com/v/30103?captions=spa)
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

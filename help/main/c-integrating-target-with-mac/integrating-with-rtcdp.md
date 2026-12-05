@@ -147,7 +147,7 @@ Este vídeo muestra cómo personalizar la siguiente visita con [!DNL Real-Time C
 
 Para obtener más información, consulte [Personalización de próxima visita con Real-Time CDP y Adobe Target](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=es){target=_blank}.
 
->[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/342976?captions=spa&quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ Para obtener más información, consulte [Personalización de próxima visita co
 
 Este vídeo muestra cómo configurar el destino [!DNL Adobe Target] en [!DNL Real-Time Customer Data Platform] para que comience a enviar segmentos y atributos de perfil de [!DNL Real-Time CDP] a [!DNL Target].
 
->[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3449796/?captions=spa&learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ Este vídeo muestra cómo configurar el destino [!DNL Adobe Target] en [!DNL Rea
 
 Este vídeo muestra cómo activar segmentos y atributos de perfil de [!DNL Adobe Real-Time Customer Data Platform] a [!DNL Adobe Target] para mostrar contenido personalizado en tiempo real en sitios web, aplicaciones móviles y otras propiedades digitales.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3447358/?captions=spa&learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ Este vídeo muestra cómo activar segmentos y atributos de perfil de [!DNL Adobe
 
 Este vídeo muestra cómo usar [!DNL Real-Time Customer Data Platform] segmentos en [!DNL Adobe Target] para ofrecer experiencias personalizadas en sitios web y aplicaciones móviles.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3446830/?captions=spa&learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ Este vídeo muestra cómo usar [!DNL Real-Time Customer Data Platform] segmentos
 
 Este vídeo muestra cómo usar atributos de perfil [!DNL Adobe Real-Time Customer Data Platform] en [!DNL Adobe Target] para ofrecer experiencias personalizadas en sitios web y aplicaciones móviles.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3451896/?captions=spa&learn=on)
 
 +++
 

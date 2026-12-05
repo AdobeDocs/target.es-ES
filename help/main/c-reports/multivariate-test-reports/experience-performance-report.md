@@ -62,6 +62,6 @@ Vea los cinco mejores y los cinco peores para determinar el éxito de sus experi
 
 En este vídeo se muestra cómo crear una prueba multivariable mediante el flujo de trabajo guiado de tres pasos de [!DNL Target]. El informe **[!UICONTROL Rendimiento de la experiencia]** se describe a partir del minuto 8:20.
 
->[!VIDEO](https://video.tv.adobe.com/v/17395)
+>[!VIDEO](https://video.tv.adobe.com/v/29713?captions=spa)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

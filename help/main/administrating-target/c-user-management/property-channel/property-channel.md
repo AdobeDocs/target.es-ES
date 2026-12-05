@@ -306,7 +306,7 @@ Objetivos de aprendizaje:
 * Los conceptos de Propiedades y Espacios de trabajo, y cómo funcionan estos límites y agrupaciones para permitir el control sobre los niveles de acceso de los usuarios
 * Diferentes ejemplos de propiedades que debe tener en cuenta una organización
 
->[!VIDEO](https://video.tv.adobe.com/v/19042/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421736?captions=spa)
 
 +++
 

@@ -182,7 +182,7 @@ Para obtener más información, consulte [AEM 6.5: eliminación de clientlibs de
 
 El siguiente vídeo muestra cómo configurar y utilizar **[!UICONTROL Fragmentos de experiencias]**:
 
->[!VIDEO](https://video.tv.adobe.com/v/22383)
+>[!VIDEO](https://video.tv.adobe.com/v/38084?captions=spa)
 
 >[!NOTE]
 >

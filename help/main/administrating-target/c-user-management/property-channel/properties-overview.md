@@ -211,7 +211,7 @@ Este vídeo explica cómo se crean espacios de trabajo:
   * Agregación de propiedades a espacios de trabajo
 * Explicación de los espacios de trabajo predeterminados
 
->[!VIDEO](https://video.tv.adobe.com/v/19463/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421730?captions=spa)
 
 +++
 
