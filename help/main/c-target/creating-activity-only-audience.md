@@ -81,6 +81,6 @@ Tenga en cuenta la siguiente información cuando trabaje con audiencias solo de 
 * Las audiencias solo de actividad no admiten reglas de exclusión. Las siguientes alternativas permiten el uso de reglas de exclusión:
 
   * [Cree y use una audiencia de biblioteca](/help/main/c-target/c-audiences/create-audience.md) en lugar de una audiencia solo de actividad.
-  * [Combine varias ](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) audiencias de biblioteca (hasta 20) en una audiencia solo de actividad. Al combinar audiencias, se pueden utilizar reglas de inclusión y exclusión en audiencias de biblioteca individuales incluso cuando la audiencia combinada se guarda como una audiencia solo de actividad.
+  * [Combine varias &#x200B;](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) audiencias de biblioteca (hasta 20) en una audiencia solo de actividad. Al combinar audiencias, se pueden utilizar reglas de inclusión y exclusión en audiencias de biblioteca individuales incluso cuando la audiencia combinada se guarda como una audiencia solo de actividad.
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}
