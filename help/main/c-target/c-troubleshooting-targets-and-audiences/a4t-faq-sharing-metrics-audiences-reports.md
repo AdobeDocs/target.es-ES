@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 0c265c27dbce4051d3973fd5cfc9125523a523e5
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 8%
+source-wordcount: '254'
+ht-degree: 7%
 ---
 # Uso compartido de métricas, audiencias e informes: preguntas más frecuentes sobre A4T {#a4t-faq-sharing-metrics-audiences-reports}
 
@@ -37,7 +37,7 @@ ht-degree: 8%
 
 >[!ENDSHADEBOX]
 
-Esta página responde a las preguntas más frecuentes sobre el uso compartido de métricas, audiencias e informes cuando [!DNL Adobe Analytics] se usa como fuente de informes para [!DNL Adobe Target] (A4T).
+Analytics for [!DNL Target] (A4T) habilita los informes de [!DNL Adobe Analytics] para [!DNL Adobe Target] actividades. Las siguientes respuestas explican cómo compartir las métricas, las audiencias (segmentos) y los informes de dichas actividades con otros usuarios.
 
 +++ Depuración de informes para diferentes grupos de usuarios
 
@@ -54,3 +54,5 @@ Cuando se utilicen métricas y segmentos especiales con una prueba, considere la
 Para obtener más información, vea [Compartir segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=es) y [Compartir métricas calculadas](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=es).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-a4t-faq-sharing-metrics-audiences-reports.md}}

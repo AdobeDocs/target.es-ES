@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -217,25 +217,25 @@ Existen dos opciones:
 
 +++ ¿Puedo crear un segmento de audiencia en una actividad que sea específica para la actividad? Esta audiencia no debe crearse en la Biblioteca de audiencias porque no hay reutilización.
 
-La [función de audiencia solo de actividad](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) define audiencias que son locales para la actividad.
+La [función de audiencia solo de actividad](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) define audiencias que son locales para la actividad.
 
 +++
 
 +++ ¿Cómo puedo orientarme a los usuarios según su ubicación?
 
-[Audiencias geográficas](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) usuarios de destino según la ubicación. La página también describe los niveles de precisión de esta función.
+[Audiencias geográficas](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo) usuarios de destino según la ubicación. La página también describe los niveles de precisión de esta función.
 
 +++
 
 +++ ¿Puedo orientar a los usuarios según algunos de los atributos de la página de la sesión?
 
-La mejor manera es usar mboxes y [audiencias personalizadas](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B) para ofrecer la experiencia correcta.
+La mejor manera es usar mboxes y [audiencias personalizadas](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters) para ofrecer la experiencia correcta.
 
 +++
 
 +++ ¿Puedo entregar experiencias basadas en los atributos de los visitantes en múltiples visitas? ¿Puedo dividir aleatoriamente el tráfico en dos grupos?
 
-La característica [Scripts de perfil](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2) es una forma eficaz de personalizar experiencias, aunque requiere escribir código.
+La característica [Scripts de perfil](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts) es una forma eficaz de personalizar experiencias, aunque requiere escribir código.
 
 +++
 
@@ -403,7 +403,7 @@ La característica [Tokens de respuesta](/help/main/administrating-target/respon
 
 +++ ¿Cómo puedo saber el estado de disponibilidad de [!DNL Target]?
 
-La [página de estado del sistema Adobe](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) muestra el estado de [!DNL Adobe] productos y [!DNL Experience Cloud] soluciones, entre ellas [!DNL Target]. La página ayuda a determinar si un problema se debe a actualizaciones del sistema o a mantenimiento rutinario.
+La [página de estado del sistema Adobe](/help/main/r-release-notes/system-status-updates.md) muestra el estado de [!DNL Adobe] productos y [!DNL Experience Cloud] soluciones, entre ellas [!DNL Target]. La página ayuda a determinar si un problema se debe a actualizaciones del sistema o a mantenimiento rutinario.
 
 +++
 

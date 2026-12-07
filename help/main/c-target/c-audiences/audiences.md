@@ -22,37 +22,43 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1031'
-ht-degree: 22%
+source-wordcount: '1022'
+ht-degree: 10%
 ---
-# Introducción a la creación de audiencias
+# Introducción a la lista Audiencias {#get-started-audiences-list}
 
-Las audiencias de [!DNL Adobe Target] determinan quién ve el contenido y las experiencias en una actividad segmentada.
+>[!BEGINSHADEBOX]
 
-Las audiencias se utilizan siempre que está disponible la determinación de objetivos. Al segmentar una actividad, tiene las siguientes opciones:
+**En esta página:** Aprenda cómo funcionan las audiencias en [!DNL Adobe Target], cómo usar la lista de **[!UICONTROL Audiencias]** y cómo ver las definiciones y el uso de las audiencias.
 
-* Select proporciona una audiencia reutilizable de la lista **[!UICONTROL Audiencias]**
-* [Cree una audiencia específica de actividad](/help/main/c-target/creating-activity-only-audience.md) y asígnele un objetivo
-* [Combinar varias audiencias](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) para crear una audiencia ad hoc
+>[!ENDSHADEBOX]
 
-También puede usar datos de audiencia recopilados por [!DNL Adobe Analytics] para personalización y segmentación en tiempo real en [!DNL Target] y otras [!DNL Adobe Experience Cloud] aplicaciones. Ver [Audiencias de Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=es).
+Las audiencias de [!DNL Adobe Target] determinan quién ve el contenido y las experiencias en una actividad segmentada. Las audiencias se utilizan siempre que está disponible la determinación de objetivos. Al segmentar una actividad, están disponibles las siguientes opciones:
+
+* Select usa una audiencia reutilizable de la lista **[!UICONTROL Audiencias]**.
+* [Cree una audiencia específica de actividad](/help/main/c-target/creating-activity-only-audience.md) y asígnele un objetivo.
+* [Combine varias audiencias](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) para crear una audiencia ad-hoc.
+
+Los datos de audiencia recopilados por [!DNL Adobe Analytics] también se pueden usar para personalización y segmentación en tiempo real en [!DNL Target] y otras [!DNL Adobe Experience Cloud] aplicaciones. Para obtener más información, consulte [Audiencias de Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=es).
 
 Hay dos tipos de audiencias en [!DNL Target]:
 
-* **Audiencias de destino:** Se usa para entregar contenido diferente a distintos tipos de visitantes.
-* **Audiencias de informes:** Se usa para determinar cómo responden los distintos tipos de visitantes al mismo contenido y así poder analizar los resultados de las pruebas.
+* **Audiencias de destino**: Envíe contenido diferente a distintos tipos de visitantes.
+* **Audiencias de informes**: Determine cómo responden los distintos tipos de visitantes al mismo contenido para que se puedan analizar los resultados de las pruebas.
 
-  En [!DNL Target], los públicos de informes solo se pueden configurar si se usa [!DNL Target] como fuente de informes. Si usa [Adobe Analytics como fuente de informes](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), debe configurar las audiencias de informes en [!DNL Analytics].
+En [!DNL Target], las audiencias de informes solo se pueden configurar si [!DNL Target] es el origen de informes. Si [Adobe Analytics es la fuente de informes](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), las audiencias de informes deben configurarse en [!DNL Analytics].
 
-## Usar la lista [!UICONTROL Audiencias] {#use-list}
+Los parámetros de perfil personalizados y `user.` parámetros también se pueden segmentar. Al crear una audiencia, arrastre los atributos que desee utilizar para segmentar la actividad en la ventana del generador de audiencias. Si el atributo deseado no se muestra, significa que un mbox no ha activado el atributo. Encontrará otros parámetros personalizados disponibles de mbox en la lista desplegable **[!UICONTROL Parámetros personalizados]**.
 
-Para acceder a la lista **[!UICONTROL Audiencias]**, haga clic en **[!UICONTROL Audiencias]** en la barra de menús superior:
+## Usar la lista Audiencias {#use-list}
+
+Para obtener acceso a la lista **[!UICONTROL Audiencias]**, haga clic en **[!UICONTROL Audiencias]** en la barra de menú superior.
 
 ![[!UICONTROL Lista de audiencias]](assets/audiences_list.png)
 
-La lista **[!UICONTROL Audiencias]** contiene las audiencias que puede usar en sus actividades. Utilice la lista **[!UICONTROL Audiencias]** para crear, editar, duplicar, copiar o combinar audiencias. Se puede editar cualquier audiencia, incluidas las creadas mediante la API [!DNL Adobe Target] o el [[!DNL Adobe Target] servidor MCP](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md). La lista también muestra la fuente en la que se creó la audiencia:
+La lista **[!UICONTROL Audiencias]** contiene las audiencias que se pueden usar en las actividades. Utilícela para crear, editar, duplicar, copiar o combinar audiencias. Se puede editar cualquier audiencia, incluidas las creadas con la API [!DNL Adobe Target] o el [[!DNL Adobe Target] servidor MCP](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md). La lista también muestra la fuente en la que se creó la audiencia:
 
 * [!DNL Adobe Target]
 * API [!DNL Adobe Target]
@@ -71,41 +77,41 @@ La lista **[!UICONTROL Audiencias]** contiene las audiencias que puede usar en s
 
 No se puede cambiar el nombre de las audiencias predefinidas como **[!UICONTROL Nuevos visitantes]** y **[!UICONTROL Visitantes que regresan]**.
 
-Al trabajar con audiencias que se crearon originalmente en [!DNL Experience Cloud] o [!DNL Adobe Experience Platform], [!DNL Target] le alerta si hace referencia a una audiencia en [!DNL Target] actividades que se eliminaron posteriormente en [!DNL Experience Cloud] o [!DNL Adobe Experience Platform].
+Al trabajar con audiencias que se crearon originalmente en [!DNL Experience Cloud] o [!DNL Adobe Experience Platform], [!DNL Target] muestra una alerta si una actividad hace referencia a una audiencia que se ha eliminado en [!DNL Experience Cloud] o [!DNL Adobe Experience Platform]:
 
-* Si se eliminó una audiencia en [!DNL Experience Cloud] o [!DNL Adobe Experience Platform], aparece un icono de advertencia en la lista **[!UICONTROL Audiencia]** y en el selector de audiencias. La información del objeto en la interfaz de usuario [!DNL Target] también indica que la audiencia se eliminó en [!DNL Experience Cloud] o [!DNL Adobe Experience Platform].
-* Si intenta combinar varias audiencias con una audiencia eliminada, o si intenta guardar una actividad que hace referencia a una audiencia eliminada, aparecerá un mensaje de advertencia.
+* Se muestra un icono de advertencia en la lista **[!UICONTROL Audiencia]** y en el selector de audiencias. La información del objeto en la interfaz de usuario [!DNL Target] también indica que la audiencia se eliminó en [!DNL Experience Cloud] o [!DNL Adobe Experience Platform].
+* Se muestra un mensaje de advertencia al intentar combinar varias audiencias con una audiencia eliminada o al guardar una actividad que haga referencia a una audiencia eliminada.
 
-También puede segmentar parámetros de perfil personalizados y parámetros de `user.`. Al crear una audiencia, arrastre los atributos que desee utilizar para segmentar la actividad en la ventana del generador de audiencias. Si el atributo deseado no se muestra, significa que un mbox no ha activado el atributo. Encontrará otros parámetros personalizados disponibles de mbox en la lista desplegable **[!UICONTROL Parámetros personalizados]**.
+## Buscar audiencias en la lista {#find}
 
-Utilice el botón **[!UICONTROL Filtros]** para filtrar la lista de **[!UICONTROL Audiencias]** por origen: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud] y [!DNL Adobe Experience Platform].
+Utilice las siguientes opciones para localizar una audiencia en la lista **[!UICONTROL Audiencias]**:
 
-Opción ![Filtros en la lista [!UICONTROL Audiencias]](assets/filters.png)
+* **Filtro:** Utilice el botón **[!UICONTROL Filtros]** para filtrar la lista por origen: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud] y [!DNL Adobe Experience Platform].
 
-Use el cuadro **[!UICONTROL Buscar audiencias]** para buscar en la lista **[!UICONTROL Audiencias]**. Puede buscar cualquier parte del nombre de una audiencia, o bien encerrar entre comillas una cadena específica.
+  Opción ![Filtros en la lista [!UICONTROL Audiencias]](assets/filters.png)
 
-Puede ordenar la lista **[!UICONTROL Audiencias]** por nombre o por la fecha de la última modificación. Para ordenar por nombre o fecha, haga clic en el encabezado de columna y, a continuación, seleccione si quiere mostrar las audiencias en orden ascendente o descendente.
+* **Buscar:** Utilice el cuadro **[!UICONTROL Buscar audiencias]** para buscar en la lista. Busque cualquier parte de un nombre de audiencia o escriba una cadena específica entre comillas.
+* **Ordenar:** Haga clic en el encabezado de columna para ordenar la lista por nombre de audiencia o por la fecha de la última modificación y, a continuación, seleccione en orden ascendente o descendente.
 
 ## Usar Compañero de trabajo de la lista Audiencias {#coworker}
 
-Si tiene acceso a [!DNL Coworker] con su organización, la lista [!UICONTROL Audiencias] proporciona un menú **[!UICONTROL Preguntar al compañero]** junto a cada audiencia creada en [!DNL Target]. El menú no está disponible para audiencias importadas, audiencias solo de actividad o el selector de audiencias de una actividad.
+Si su organización tiene acceso a [!DNL Coworker], la lista **[!UICONTROL Audiencias]** proporciona un menú **[!UICONTROL Preguntar al compañero]** junto a cada audiencia creada en [!DNL Target]. El menú no está disponible para audiencias importadas, audiencias solo de actividad o el selector de audiencias de una actividad.
 
 ![Menú de compañeros para la lista de audiencias](assets/audience_coworker.png){zoomable="yes"}
 
 Elija uno de los siguientes elementos para abrir [!DNL Coworker] con una pregunta acerca de esa audiencia:
 
 * **[!UICONTROL Explicar las reglas de esta audiencia]**: Pida a [!DNL Coworker] que explique las reglas de la audiencia en lenguaje sencillo.
-* **[!UICONTROL Crear una copia mejorada]**: Pida a [!DNL Coworker] que cree una audiencia nueva basada en la seleccionada, con mejoras sugeridas. Este elemento solo está disponible si puede editar y duplicar audiencias.
+* **[!UICONTROL Crear una copia mejorada]**: Pida a [!DNL Coworker] que cree una audiencia nueva basada en la seleccionada, con mejoras sugeridas. Este elemento solo está disponible si las audiencias se pueden editar y duplicar.
 * **[!UICONTROL Buscar audiencias duplicadas o superpuestas]**: Pida a [!DNL Coworker] que compare las reglas de la audiencia con las demás audiencias de la biblioteca y que recomiende si desea combinarlas, conservarlas o eliminarlas.
 * **[!UICONTROL Comprobar dónde se usa esta audiencia]**: Pida a [!DNL Coworker] que enumere las actividades que usan la audiencia y que marque las actividades activas que afectaría un cambio en la audiencia.
 * **[!UICONTROL Pregunta a tu compañero sobre esta audiencia]**: abre [!DNL Coworker] con la audiencia como contexto y haz tu propia pregunta.
 
-
-Para obtener más información sobre las aptitudes disponibles, consulte [Aptitudes de colaborador para Adobe Target](/help/main/c-intro/coworker-skills.md).
+Para obtener más información, consulte [Aptitudes de colaborador para Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ## Ver definiciones de audiencia {#section_11B9C4A777E14D36BA1E925021945780}
 
-Puede ver los detalles de definición de audiencia en una tarjeta emergente en varios lugares de la interfaz de usuario de [!DNL Target] sin necesidad de abrir la audiencia. Esta funcionalidad se aplica a las audiencias creadas en [!DNL Target Standard/Premium] y a las audiencias importadas desde [!DNL Target Classic] o creadas mediante API.
+Los detalles de definición de audiencia se pueden ver en una tarjeta emergente en varios lugares de la interfaz de usuario de [!DNL Target] sin necesidad de abrir la audiencia. Esta funcionalidad se aplica a las audiencias creadas en [!DNL Target Standard/Premium] y a las audiencias importadas desde [!DNL Target Classic] o creadas con la API.
 
 Por ejemplo, para acceder a la siguiente definición de audiencia, haga clic en el icono **[!UICONTROL Ver detalles]** de la audiencia que desee:
 
@@ -115,13 +121,11 @@ Para acceder a la siguiente definición de audiencia, haga clic en el icono **[!
 
 ![Actividades > Definición de público](assets/view-details-activity-overview.png)
 
-La tarjeta de definición de audiencia muestra el tipo, la fuente y los atributos de la audiencia. Haga clic en **[!UICONTROL Ver detalles completos]** para ver otras actividades que hagan referencia a esa audiencia, si corresponde. Si está viendo una tarjeta de definición de audiencia desde la página **[!UICONTROL Información general]** de una actividad, haga clic en **[!UICONTROL Uso de audiencia]**.
+La tarjeta de definición de audiencia muestra el tipo, el origen y los atributos de la audiencia. Haga clic en **[!UICONTROL Ver detalles completos]** para ver otras actividades que hagan referencia a esa audiencia, si corresponde. En la página **[!UICONTROL Información general]** de una actividad, haz clic en **[!UICONTROL Uso de audiencias]**.
 
-La información de uso de la audiencia puede ayudarle a evitar un impacto accidental en otras actividades al editar audiencias. La información incluye **[!UICONTROL Actividades activas]**, **[!UICONTROL Actividades inactivas]**, **[!UICONTROL Actividades archivadas]** y **[!UICONTROL Actividades de sincronización]**. Esta característica está disponible para todas las audiencias (audiencias de biblioteca y [audiencias solo de actividad](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
+La información de uso de la audiencia ayuda a evitar un impacto accidental en otras actividades al editar audiencias. La información incluye **[!UICONTROL Actividades activas]**, **[!UICONTROL Actividades inactivas]**, **[!UICONTROL Actividades archivadas]** y **[!UICONTROL Actividades de sincronización]**. Esta característica está disponible para todas las audiencias (audiencias de biblioteca y [audiencias solo de actividad](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)).
 
 Si una audiencia está [combinada con otra audiencia](/help/main/c-target/combining-multiple-audiences.md) y la audiencia combinada se usa para crear una actividad, la información de uso de ambas audiencias enumera esa actividad recién creada.
-
-![imagen audience_definition_list_usage](assets/audience_definition_list_usage.png)
 
 <!--
 The following audience definition card is for an audience imported from the Adobe Experience Cloud. In this instance, the audience was imported from Adobe Audience Manager (AAM).
@@ -144,13 +148,13 @@ Keep the following points in mind as you work with imported audiences:
 
 ## Uso de públicos de [!DNL Adobe Experience Platform] {#aep}
 
-Usar audiencias creadas en [!DNL Adobe Experience Platform] proporciona datos de clientes más completos que conducen a una personalización más impactante.
+Las audiencias creadas en [!DNL Adobe Experience Platform] proporcionan datos de clientes más completos que conducen a una personalización más impactante. Para obtener más información, consulte [Usar audiencias de [!DNL Adobe Experience Platform]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#aep).
 
-Para obtener más información, consulte [Usar audiencias de [!DNL Adobe Experience Platform]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#aep).
+## Vídeo de formación {#training-video}
 
-## Vídeo de formación: Uso de audiencias ![Distintivo de tutorial](/help/main/assets/tutorial.png)
++++ Usar audiencias
 
-Este vídeo contiene información sobre el uso de las audiencias.
+Este vídeo incluye información sobre el uso de audiencias:
 
 * Explicar el término “público”
 * Explicar las dos formas de usar audiencias para la optimización
@@ -159,5 +163,7 @@ Este vídeo contiene información sobre el uso de las audiencias.
 * Usar audiencias para la creación pasiva de informes en una actividad
 
 >[!VIDEO](https://video.tv.adobe.com/v/30132?captions=spa)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

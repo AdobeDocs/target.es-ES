@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 15%
@@ -103,7 +103,7 @@ La barra de herramientas del informe permite elegir qué muestra el informe y c�
 | 1 | **[!UICONTROL Ajustes preestablecidos]** | Select muestra un ajuste preestablecido guardado en la lista desplegable. Consulte [Crear y administrar ajustes preestablecidos](#create-and-manage-presets). |
 | 2 | **[!UICONTROL Más opciones]** ( ![icono Más opciones](/help/main/assets/icons/MoreSmallListVert.svg) ) | Acceda a las opciones **[!UICONTROL Guardar como nuevo]** y **[!UICONTROL Eliminar]**. |
 | 3 | **[!UICONTROL Métrica de informes]** | Select tiene una [métrica de éxito](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) diferente o varias métricas que se mostrarán en el gráfico. De forma predeterminada, la métrica principal es la que se determina en la configuración de métricas de éxito al crear la actividad. Si cambia la configuración y vuelve a guardar la actividad, se actualiza la métrica principal para los informes. Para obtener más información acerca de cómo seleccionar varias métricas, vea [Ver varias métricas en un informe](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics). |
-| 4 | **[!UICONTROL Público]** | Cambie la audiencia mostrada en el informe. Para obtener más información, consulte [Audiences](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522). |
+| 4 | **[!UICONTROL Público]** | Cambie la audiencia mostrada en el informe. Para obtener más información, consulte [Audiences](/help/main/c-target/target.md#get-started-audiences). |
 | 5 | **[!UICONTROL Intervalo de fecha preestablecido]** | Elija un intervalo de fecha preestablecido. Consulte [Intervalo de fecha](#date-range). |
 | 6 | **[!UICONTROL Fecha inicial]** | Muestra la fecha de inicio del intervalo de fechas actual del informe. |
 | 7 | **[!UICONTROL Fecha de finalización]** | Muestra la fecha de finalización del intervalo de fechas actual del informe. Haga clic en el icono **[!UICONTROL Calendario]** (![Icono de calendario](/help/main/assets/icons/Calendar.svg) ) para seleccionar las nuevas fechas de **[!UICONTROL Inicio]** y **[!UICONTROL Finalización]**. |

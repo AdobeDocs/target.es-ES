@@ -27,20 +27,28 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '699'
-ht-degree: 59%
+source-wordcount: '743'
+ht-degree: 42%
 ---
-# Glosario de perfiles y variables
+# Glosario de perfiles y variables {#profile-variable-glossary}
 
-Esta página contiene una lista de perfiles, variables y parámetros que son útiles en los scripts de perfil.
+>[!BEGINSHADEBOX]
 
-## Perfiles integrados {#section_2B694370003C4F8E8E29E0B2F6E52045}
+**En esta página:** Busque los perfiles, variables y parámetros integrados que son útiles en los scripts de perfil de [!DNL Adobe Target].
+
+>[!ENDSHADEBOX]
+
+Esta página enumera perfiles, variables y parámetros que son útiles en los scripts de perfil.
+
+## Perfiles integrados {#built-in-profiles}
+
+### Perfiles de usuario {#user-profiles}
 
 | Perfil | Notas |
 |--- |--- |
-| user.activeActivities<br>user.activeCampaigns | Devuelven el ID de campaña de todas las campañas o actividades en las que se encuentra el usuario aunque este no haya interactuado con la campaña o actividad en cuestión durante la sesión actual. |
+| user.activeActivities<br>user.activeCampaigns | Devuelve el ID de campaña de todas las campañas o actividades en las que se encuentra el usuario aunque este no haya interactuado con la campaña o actividad en cuestión durante la sesión actual. |
 | user.pcId |  |
 | user.sessionId |  |
 | user.categoryAffinity |  |
@@ -50,8 +58,14 @@ Esta página contiene una lista de perfiles, variables y parámetros que son út
 | user.daysSinceLastVisit |  |
 | user.browser | El agente de usuario |
 | user.browserType | Devuelve el tipo de explorador, por ejemplo, safari, chrome, etc. |
+| user.parameter | Atributos de perfil persistentes creados desde scripts de perfil. También hace referencia a perfiles del &quot;sistema&quot; como la geolocalización, el recuento de visitas, etc. |
+
+### Solicitar perfiles de encabezado {#header-profiles}
+
+| Perfil | Notas |
+|--- |--- |
 | user.header | Todos los perfiles `user.header` están integrados en los datos de encabezado de las peticiones de mbox |
-| user.header(&#39;x-forwarded-for&#39;) | La dirección IP pública de la conexión de red en que se encuentra el visitante.<br>Puedes verlo de varias formas, por ejemplo [whatismyip.com](https://www.whatismyip.com/). La dirección IP no es la dirección NAT (dirección interna), que empieza por 10., 192.168. o 172.<br>Nota: user.header(&#39;x-cluster-client-ip&#39;) ha quedado obsoleta. |
+| user.header(&#39;x-forwarded-for&#39;) | La dirección IP pública de la conexión de red en que se encuentra el visitante.<br>Esta dirección se puede obtener de varias formas, por ejemplo [whatismyip.com](https://www.whatismyip.com/). La dirección IP no es la dirección NAT (dirección interna), que empieza por 10., 192.168. o 172.<br>Nota: user.header(&#39;x-cluster-client-ip&#39;) ha quedado obsoleta. |
 | user.header(&#39;host&#39;) | Nombre de host del visitante |
 | user.header(&#39;cookie&#39;) | Datos de cookies del visitante |
 | user.header(&#39;user-agent&#39;) | Agente de usuario del navegador del visitante |
@@ -60,13 +74,22 @@ Esta página contiene una lista de perfiles, variables y parámetros que son út
 | user.header(&#39;accept&#39;) | Idioma del visitante y codificación de caracteres |
 | user.header(&#39;connection&#39;) | Conexión del servidor. Por ejemplo: keep-live |
 | user.header(&#39;referrer&#39;) | Dirección URL del sitio web de la página actual del visitante. No funciona con Internet Explorer. |
-| user.getLocal(&#39;param_name&#39;); | Recupere el valor que ha establecido mediante `user.setLocal`. |
-| user.setLocal(&#39;param_name&#39;,&#39;value&#39;) | Cree valores de perfil persistentes dentro de un script de perfil. Estos valores persisten del mismo modo que un script de perfil, pero solo tiene acceso a ellos dentro del script en el que se configuró. |
+
+### Métodos {#methods}
+
+| Método | Notas |
+|--- |--- |
+| user.getLocal(&#39;param_name&#39;); | Recupere el valor establecido mediante `user.setLocal`. |
+| user.setLocal(&#39;param_name&#39;,&#39;value&#39;) | Cree valores de perfil persistentes dentro de un script de perfil. Estos valores persisten del mismo modo que un script de perfil, pero solo se puede acceder a ellos dentro del script en el que se establecieron. |
 | user.get(&#39;param_name&#39;) |  |
-| user.parameter | Atributos de perfil persistentes creados desde scripts de perfil. También hace referencia a perfiles del &quot;sistema&quot; como la geolocalización, el recuento de visitas, etc. |
 | profile.get(&#39;param_name&#39;) | La forma correcta de obtener un parámetro de perfil para utilizarlo en un script de perfil es el método profile.get(&#39;param_name&#39;). |
 | profile.param(&#39;param_name&#39;); |  |
 | profile.parameter(&#39;parameter_name&#39;); | Los parámetros de mbox que se vuelven persistentes debido a su prefijo perfil.   |
+
+### Otros perfiles {#other-profiles}
+
+| Perfil | Notas |
+|--- |--- |
 | profile.browserTime | La hora local del navegador del visitante. Para la hora del sistema, cree un nuevo objeto de fecha en la secuencia de comandos del perfil |
 | profile.averageDaysBetweenVisits |  |
 | profile.sessionCount |  |
@@ -74,7 +97,7 @@ Esta página contiene una lista de perfiles, variables y parámetros que son út
 | profile.mobile.isMobilePhone | El dispositivo del visitante es un teléfono móvil.<P>**NOTA**: este perfil reemplaza el explorador heredado obsoleto en la categoría de audiencia de iPhone. Consulte [Explorador](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts) para obtener más información. |
 | parameter= | Término genérico para los valores adicionales que se transmiten con un mbox, normalmente con el formato de pares de nombre-valor. No es persistente a menos que así se defina con `profile.parameter` o `user.parameter`. |
 
-## Variables URL {#section_8F25958273164EBAA6DC659302993FD3}
+## Variables de URL {#url-variables}
 
 | `landing` | `referrer` | `page` |
 |---|---|---|
@@ -84,7 +107,9 @@ Esta página contiene una lista de perfiles, variables y parámetros que son út
 | `landing.param` | `referrer.param` | `page.param` |
 | `landing.query` | `referrer.query` | `page.query` |
 
-## Perfiles de operador de telefonía móvil y ubicación geográfica {#section_08441DA42E7346918FBB345818854997}
+## Perfiles de operadores geográficos y móviles {#geo-profiles}
+
+Los siguientes perfiles están disponibles. Para obtener más información, consulte [Información geográfica](/help/main/c-target/c-audiences/c-target-rules/geo.md#profile-scripts-tokens).
 
 * `profile.geolocation.country`
 * `profile.geolocation.state`
@@ -98,7 +123,7 @@ Esta página contiene una lista de perfiles, variables y parámetros que son út
 * `profile.geolocation.latitude`
 * `profile.geolocation.longitude`
 
-## Variables de mbox {#section_C42F0D33BD8044BE812FA0B7905CC0ED}
+## Variables de mbox {#mbox-variables}
 
 | Variable | Notas |
 |--- |--- |
@@ -106,12 +131,16 @@ Esta página contiene una lista de perfiles, variables y parámetros que son út
 | mbox.param(&#39;param_name&#39;) |  |
 | Parámetros que se transfieren automáticamente en todas las peticiones<ul><li>mbox.param(&#39;browserHeight&#39;)</li><li>mbox.param(&#39;browserTimeOffset&#39;)</li><li>mbox.param(&#39;browserWidth&#39;)</li><li>mbox.param(&#39;colorDepth&#39;)</li><li>mbox.param(&#39;mboxXDomain&#39;)</li><li>mbox.param(&#39;mboxTime&#39;)</li><li>mbox.param(&#39;screenHeight&#39;)</li><li>mbox.param(&#39;screenWidth&#39;)</li></ul> |  |
 | Parámetros transferidos con mboxes de pedidos:<ul><li>mbox.param(&#39;orderId&#39;)</li><li>mbox.param(&#39;orderTotal&#39;)</li><li>mbox.param(&#39;productPurchasedId&#39;)</li></ul> |  |
-| mbox3rdPartyId | Un parámetro de mbox para sincronizar un ID de cliente con el mboxPCID de Target. Un ID de cliente es un ID que su empresa usa para rastrear los visitantes, como pueden ser un ID de administración de la relación con los clientes, un ID de pertenencia u otro similar. Este identificador se puede usar para agregar información a través de las API del perfil y los [Atributos del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=es){target=_blank}. |
+| mbox3rdPartyId | Un parámetro de mbox para sincronizar un ID de cliente con el mboxPCID de Target. Un ID de cliente es un ID que utiliza una empresa para rastrear visitantes, como un ID de CRM, un ID de pertenencia o algo similar. Este identificador se puede usar para agregar información a través de las API del perfil y los [Atributos del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=es){target=_blank}. |
 | mboxPageValue | En cada llamada de mbox, la página se asigna a un valor. |
 | mboxDebug | Solo se utiliza para información de depuración. Se añade a la dirección URL de la página donde at.js lo busca. |
-| mboxOverride.browserIp | Establece una ubicación geográfica diferente a la real para que pueda probar el aspecto que tendría algo en otra ubicación.<br>**Nota:** Si usa parámetros mboxOverride, sólo debe usarse al probar la actividad y no en la producción. El uso de cualquier parámetro mboxOverride puede provocar discrepancias en los informes al usar [Analytics para Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). Utilice el [modo de control de calidad de la actividad](/help/main/c-activities/c-activity-qa/activity-qa.md) durante las pruebas para asegurarse de que la actividad funciona del modo esperado antes de insertarla en su entorno activo. |
+| mboxOverride.browserIp | Establece una ubicación geográfica diferente a la real para probar el aspecto que tendría algo en otra ubicación. Consulte la nota siguiente. |
 
-## Atributos del cliente {#section_62B4821EB6564FF4A14159A837AD4EDB}
+>[!NOTE]
+>
+>El uso de `mboxOverride` parámetros debe realizarse solamente mientras se prueba la actividad y no en la producción. El uso de cualquier parámetro `mboxOverride` puede provocar discrepancias en los informes al usar [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). Use [Modo de control de calidad de la actividad](/help/main/c-activities/c-activity-qa/activity-qa.md) durante las pruebas para asegurarse de que la actividad funciona según lo esperado antes de insertarla en el entorno en vivo.
+
+## Atributos del cliente {#customer-attributes}
 
 Se puede hacer referencia a los atributos del cliente en las secuencias de comandos de perfil con el formato `crs.get('<Datasource Name>.<Attribute name>')`.
 

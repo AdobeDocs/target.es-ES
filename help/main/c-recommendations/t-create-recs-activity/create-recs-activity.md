@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 3%
@@ -47,7 +47,7 @@ La dirección URL de actividad y la ubicación definen la página y el área de 
 
    ![Página de todas las actividades con el menú Crear actividad abierto y la opción de recomendaciones resaltada](../assets/create_reco_1.png)
 
-1. Seleccione **[!UICONTROL Visual]**, si es necesario.
+1. Select **[!UICONTROL Visual]**, si es necesario.
 
    Para usar **[!UICONTROL Compositor de experiencias basadas en formularios]** en su lugar, seleccione **[!UICONTROL Formulario]**. Consulte [Compositor de experiencias basadas en formularios](/help/main/c-experiences/form-experience-composer.md). Para ver una comparación de los compositores, incluido el VEC de **[!UICONTROL aplicación de una sola página]**, consulte [Experiencias y ofertas](/help/main/c-experiences/experiences.md). Para ver los problemas de VEC, consulte [Solución de problemas del Compositor de experiencias visuales](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md).
 
@@ -87,17 +87,17 @@ La dirección URL de actividad y la ubicación definen la página y el área de 
    The page type determines which criteria are suggested in the next section.
 -->
 
-1. Acceda al menú **[!UICONTROL Mostrar propiedades]** y haga clic en **[!UICONTROL Seleccionar una recomendación]**.
+1. Acceda al menú **[!UICONTROL Mostrar propiedades]** y haga clic en **[!UICONTROL Select a recommendation]**.
 
-   ![Panel de recomendaciones del Compositor de experiencias visuales con el botón Seleccionar una recomendación](../assets/create_reco_3.png)
+   ![Panel de recomendaciones del Compositor de experiencias visuales con el botón de recomendaciones de Select](../assets/create_reco_3.png)
 
-## Selección de los criterios {#select-criteria}
+## Select los criterios {#select-criteria}
 
 Los criterios determinan qué artículos se recomiendan y cómo se eligen para cada visitante.
 
-1. Seleccione la casilla de uno o más [criterios](/help/main/c-recommendations/c-algorithms/algorithms.md).
+1. Select marcó la casilla de uno o más [criterios](/help/main/c-recommendations/c-algorithms/algorithms.md).
 
-   ![Cuadro de diálogo Seleccionar criterios con el campo de búsqueda, el icono de filtro, el botón Crear criterios y la lista de criterios con un criterio seleccionado](../assets/create_reco_4.png)
+   ![Cuadro de diálogo Criterios de Select con el campo de búsqueda, el icono de filtro, el botón Crear criterios y la lista de criterios con un criterio seleccionado](../assets/create_reco_4.png)
 
    Cuando se seleccionan varios criterios, el tráfico se divide a partes iguales entre ellos y los porcentajes no se pueden cambiar para cada criterio. Por ejemplo, si se seleccionan dos criterios y la actividad muestra el contenido predeterminado al 20 % de los participantes, el 40 % de los participantes verá las recomendaciones de cada criterio.
 
@@ -113,13 +113,13 @@ Los criterios determinan qué artículos se recomiendan y cómo se eligen para c
 
 1. Haga clic en **[!UICONTROL Siguiente]**.
 
-## Seleccione el diseño y las promociones {#select-design}
+## Select el diseño y las promociones {#select-design}
 
 Un diseño es una plantilla que determina el aspecto de las recomendaciones en la ubicación seleccionada, y una colección determina qué elementos pueden aparecer. Las promociones se pueden añadir de forma opcional a las recomendaciones.
 
 1. Seleccionar un [diseño](/help/main/c-recommendations/c-design-overview/design-overview.md).
 
-   ![Seleccione el cuadro de diálogo Diseño con el botón Crear diseño y la lista de diseños con el diseño 2 x 4 seleccionado](../assets/create_reco_5.png)
+   ![Cuadro de diálogo Diseño de Select con el botón Crear diseño y la lista de diseños con el diseño 2 x 4 seleccionado](../assets/create_reco_5.png)
 
    * Para usar diseños existentes, selecciona la casilla de uno o más diseños y luego haz clic en **[!UICONTROL Siguiente]**. Solo se puede seleccionar un diseño cuando se han seleccionado varios criterios.
    * Para crear un diseño personalizado, haga clic en **[!UICONTROL Crear diseño]** e introduzca el nombre y el código del nuevo diseño. Haga clic en **[!UICONTROL Siguiente]**, seleccione o cargue una imagen y, a continuación, haga clic en **[!UICONTROL Listo]** > **[!UICONTROL Listo]**.
@@ -152,7 +152,7 @@ Revisar las recomendaciones y el flujo de actividad antes de guardar ayuda a con
 
    El diagrama de flujo cubre la audiencia de la actividad, las experiencias y las métricas de éxito. Desde el diagrama se pueden realizar los siguientes cambios:
 
-   * **Audiencia**: todos los visitantes ven las recomendaciones de forma predeterminada, pero se puede seleccionar una audiencia existente. Como alternativa a la creación de una audiencia nueva, se puede crear una [audiencia solo de actividad](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483), o se pueden combinar [múltiples audiencias](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77), para generar una audiencia ad-hoc.
+   * **Audiencia**: todos los visitantes ven las recomendaciones de forma predeterminada, pero se puede seleccionar una audiencia existente. Como alternativa a la creación de una audiencia nueva, se puede crear una [audiencia solo de actividad](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience), o se pueden combinar [múltiples audiencias](/help/main/c-target/combining-multiple-audiences.md#combine), para generar una audiencia ad-hoc.
    * **Criterios**: vea los criterios o cambie la colección (junto a la etiqueta **[!UICONTROL Criterios]**).
    * **Grupo de control**: cambie el porcentaje de participantes que ven la experiencia de control. En una actividad [!DNL Recommendations], el grupo de control ve la página sin ninguna recomendación.
    * **Diseño**: vea el código de diseño o cambie o quite el diseño.

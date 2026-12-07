@@ -18,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '926'
 ht-degree: 16%
@@ -119,7 +119,7 @@ Elija los visitantes que entran en la prueba y revise el resumen de la prueba.
 
       Para crear una audiencia que combine varias audiencias, haga clic en **[!UICONTROL Combinar audiencias]**. Para obtener más información, consulte [Combinar varias audiencias](/help/main/c-target/combining-multiple-audiences.md).
 
-      Para crear una audiencia nueva que no esté ya en la **[!UICONTROL Biblioteca de audiencias]**, haga clic en **[!UICONTROL Crear audiencia]**. En [flujo de trabajo create-audience](/help/main/c-target/c-audiences/audiences.md), elija una de las siguientes opciones:
+      Para crear una audiencia nueva que no esté ya en la **[!UICONTROL Biblioteca de audiencias]**, haga clic en **[!UICONTROL Crear audiencia]**. En [flujo de trabajo create-audience](/help/main/c-target/c-audiences/create-audience.md), elija una de las siguientes opciones:
 
       * **[!UICONTROL Biblioteca de audiencias]**: cree una audiencia bajo demanda que se guarde en la **[!UICONTROL Biblioteca de audiencias]** y pueda reutilizarse en otras actividades.
       * **[!UICONTROL Solo esta actividad]**: crea una [audiencia específica de la actividad](/help/main/c-target/creating-activity-only-audience.md) que no se guardó en la **[!UICONTROL Biblioteca de audiencias]** y que solo se puede usar en la actividad actual.

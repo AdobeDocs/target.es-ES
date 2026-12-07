@@ -16,78 +16,79 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '508'
-ht-degree: 39%
+source-wordcount: '572'
+ht-degree: 11%
 ---
-# Parámetros personalizados
+# Parámetros personalizados {#custom-parameters}
 
-Los parámetros personalizados son parámetros de mbox en [!DNL Adobe Target]. Si pasa algún parámetro de mbox a mboxes, o usa la función `targetPageParams`, ese parámetro aparecerá aquí para su uso en audiencias.
+>[!BEGINSHADEBOX]
 
-Para obtener más información, consulte [Pasar parámetros a un mbox global](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=es){target=_blank}.
+**En esta página:** Aprenda a crear una audiencia basada en parámetros personalizados pasados a [!DNL Adobe Target] y qué debe tener en cuenta al segmentarlos.
 
-Al crear un público personalizado basado en un parámetro de mbox, `mboxParameter` ya no le pide que especifique un valor para `mboxName`. El nombre del mbox es ahora opcional. Este cambio le permite usar parámetros de varios mboxes o hacer referencia a un parámetro que aún no se haya registrado en el perímetro.
+>[!ENDSHADEBOX]
+
+Los parámetros personalizados son parámetros de mbox en [!DNL Adobe Target]. Cualquier parámetro de mbox que se pase a mboxes o que se pase con la función `targetPageParams` aparecerá en la categoría **[!UICONTROL Personalizado]** para su uso en audiencias. Para obtener más información, consulte [Pasar parámetros a un mbox global](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=es){target=_blank}.
+
+Al crear una audiencia personalizada basada en un parámetro de mbox, `mboxParameter` ya no solicita `mboxName`. El nombre del mbox es ahora opcional. Este cambio permite usar parámetros de varios mboxes o hacer referencia a un parámetro que aún no se haya registrado en el perímetro.
+
+## Crear una audiencia basada en un parámetro personalizado {#create}
+
+Cree la audiencia para segmentar visitantes en función del valor de un parámetro de mbox, independientemente de qué mbox lo pase.
 
 1. En la interfaz [!DNL Target], haga clic en **[!UICONTROL Audiencias]** > **[!UICONTROL Crear audiencia]**.
+
 1. Asigne un nombre a la audiencia y añada una descripción opcional.
-1. Arrastre y suelte **[!UICONTROL Custom]** en el Generador de audiencias.
 
-   Para seleccionar el parámetro deseado:
+1. Arrastre y suelte **[!UICONTROL Custom]** en el panel del generador de audiencias y, a continuación, seleccione el parámetro que desee de una de las siguientes maneras:
 
-   * Al crear una audiencia, seleccione un nombre de parámetro en la lista, empiece a escribir los primeros caracteres del nombre de parámetro deseado o escriba el nombre completo del parámetro deseado.
-   * Si recuerda el nombre del mbox, pero no el nombre del parámetro, use la lista desplegable **[!UICONTROL Filtrar por]** para filtrar por un mbox conocido que pase el parámetro deseado.
+   * Select un nombre de parámetro de la lista, empiece a escribir los primeros caracteres del nombre del parámetro o escriba el nombre completo del parámetro.
+   * Si el nombre del mbox es conocido pero no el nombre del parámetro, usa la lista desplegable **[!UICONTROL Filtrar por]** para filtrar por un mbox conocido que pase el parámetro deseado.
 
-   Con ninguno de estos métodos existe vínculo entre el mbox y el parámetro. La audiencia funciona según el parámetro en todos los mboxes que pasan dicho parámetro.
+   Con cualquiera de los métodos de selección, no hay ningún vínculo entre el mbox y el parámetro. La audiencia funciona según el parámetro en todos los mboxes que pasan dicho parámetro. Si se edita una audiencia existente, los criterios de filtrado se muestran con el nombre de mbox proporcionado durante la creación.
 
    >[!NOTE]
    >
-   >El mbox que seleccione en la lista desplegable **[!UICONTROL Filtrar por]** no se guardará al crear la actividad. Esta opción le permite filtrar los parámetros en función del mbox seleccionado.
-
-   Si edita una audiencia existente, el criterio de filtrado se muestra con el nombre de mbox que se suministró durante la creación.
+   >El mbox seleccionado de la lista desplegable **[!UICONTROL Filtrar por]** no se guardará al crear la actividad. Esta opción solo filtra los parámetros basados en el mbox seleccionado.
 
 1. Elija un evaluador:
 
-   * Contiene (sin distinción de mayúsculas y minúsculas)
-   * No contiene (sin distinción de mayúsculas y minúsculas)
-   * Es igual a
-   * No es igual a
-   * Es mayor que
-   * Es mayor que o igual a
-   * Es menor que
-   * Es menor que o igual a
-   * El parámetro está presente
-   * El parámetro no está presente
-   * El valor del parámetro está presente
-   * El valor del parámetro no está presente
-   * El parámetro o valor no está presente
-   * Empiece por
-   * Finaliza con
+   * Para comparar valores: Contiene (sin distinción de mayúsculas y minúsculas), No contiene (sin distinción de mayúsculas y minúsculas), Es igual a, No es igual a, Es mayor que, Es mayor o igual que, Es menor que, Es menor o igual que, Comienza con, Finaliza con.
+   * Para comprobar si existe un parámetro o su valor: el parámetro está presente, el parámetro no está presente, el valor del parámetro está presente, el valor del parámetro no está presente, el parámetro o el valor no está presente.
 
    ![Público de parámetros personalizados](assets/custom.png)
 
-1. Introduzca cada valor en una línea nueva
+1. Introduzca cada valor en una línea nueva.
+
 1. (Opcional) Configure reglas adicionales para la audiencia.
+
 1. Haga clic en **[!UICONTROL Finalizado]**.
 
-La tarjeta emergente de detalles de [definición de la audiencia](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) muestra el nombre del parámetro en la sección **[!UICONTROL Reglas]**. No hay ninguna referencia al mbox utilizado para el filtrado.
+## Tarjeta de definición de audiencia {#definition-card}
+
+La tarjeta emergente de detalles de [definición](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) de la audiencia muestra el nombre del parámetro en la sección **[!UICONTROL Reglas]**. No hay ninguna referencia al mbox utilizado para el filtrado.
 
 >[!NOTE]
 >
->Para audiencias personalizadas creadas antes de la versión 18.5.1 de [!DNL Target] (22 de mayo de 2018), los nombres de mbox no se muestran en la tarjeta emergente de definición de la audiencia. Vuelva a guardar la audiencia personalizada para obtener el nombre de mbox que se mostrará en la tarjeta.
+>Para audiencias personalizadas creadas antes de la versión 18.5.1 de [!DNL Target] (22 de mayo de 2018), los nombres de mbox no se muestran en la tarjeta emergente de definición de la audiencia. Vuelva a guardar la audiencia personalizada para mostrar el nombre del mbox en la tarjeta.
 
 ## Consideraciones {#considerations}
 
 * Los públicos y actividades se evalúan para un mbox específico. Por ejemplo, si el mbox global pasa un determinado parámetro pero el mbox regional no, la actividad o la audiencia orientada a ese parámetro no será calificada para el mbox regional.
 * La segmentación no se evalúa en parámetros de mbox internos como mboxPC, mboxSession, mbox3rdPartyId, mboxMCSDID, mboxMCAVID, mboxMCGVID, mboxCount, mboxId y mboxVersion.
 
-## Vídeo de formación: Creación de audiencias ![Distintivo de tutorial](/help/main/assets/tutorial.png)
+## Vídeo de formación {#training-video}
 
-Este vídeo contiene información sobre el uso de las categorías de audiencias.
++++ Crear audiencias
+
+Este vídeo incluye información sobre el uso de categorías de audiencia:
 
 * Crear públicos
 * Definir categorías de audiencias
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}
