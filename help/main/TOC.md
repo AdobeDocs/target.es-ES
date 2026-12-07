@@ -3,9 +3,9 @@ user-guide-title: Guía para profesionales de Adobe Target Business
 breadcrumb-title: Guía de Target
 user-guide-description: Descubra cómo personalizar las experiencias de los clientes en sitios web, aplicaciones y canales sociales para aumentar los ingresos.
 feature-set: Target
-source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1324'
+source-wordcount: '1321'
 ht-degree: 70%
 ---
 
@@ -189,7 +189,7 @@ ht-degree: 70%
 + Públicos {#audiences}
   + [Introducción a los públicos](c-target/target.md)
   + Crear públicos {#create-audiences}
-    + [Introducción a la creación de audiencias](c-target/c-audiences/audiences.md)
+    + [Introducción a la lista Audiencias](c-target/c-audiences/audiences.md)
     + [Crear públicos en Target](c-target/c-audiences/create-audience.md)
     + Categorías para públicos {#categories-audiences}
       + [Introducción a las categorías para audiencias](c-target/c-audiences/c-target-rules/target-rules.md)
@@ -218,8 +218,7 @@ ht-degree: 70%
     + [Atributos del cliente](c-target/c-visitor-profile/working-with-customer-attributes.md)
     + [Sincronización de perfiles en tiempo real para mbox3rdPartyId](c-target/c-visitor-profile/3rd-party-id.md)
     + [Glosario de perfiles y variables](c-target/c-visitor-profile/variables-profiles-parameters-methods.md)
-  + Preguntas más frecuentes sobre públicos y segmentación {#faq-audiences}
-    + [Preguntas más frecuentes sobre públicos y segmentación](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+  + [Preguntas más frecuentes sobre públicos y segmentación](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
 + Experiencias y ofertas {#experiences}
   + [Introducción a experiencias y ofertas](c-experiences/experiences.md)
   + Compositor de experiencias visuales (VEC) {#vec}
@@ -332,4 +331,4 @@ ht-degree: 70%
   + [Límites](r-troubleshooting-target/target-limits.md)
 + API de Target {#apis}
   + [Introducción a los SDK y las API de Adobe Target](/help/main/api/api-overview.md)
-+ [Recursos e información de contacto &#x200B;](cmp-resources-and-contact-information.md)
++ [Recursos e información de contacto ](cmp-resources-and-contact-information.md)

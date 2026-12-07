@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -54,7 +54,7 @@ Empiece por el cuadro de diálogo de creación de actividades para abrir el **[!
 
    La opción **[!UICONTROL Elegir Workspace]** es una característica de [[!DNL Target Premium]](/help/main/c-intro/intro.md#premium) y podría no mostrarse con una licencia de [!DNL Target Standard].
 
-1. Seleccione una propiedad.
+1. Select una propiedad.
 
 1. Haga clic en **[!UICONTROL Crear]**.
 
@@ -68,9 +68,9 @@ Cada actividad necesita un nombre, al menos una ubicación y las audiencias que 
 
    {{activity-name-rules}}
 
-1. En el menú desplegable **[!UICONTROL Seleccionar ubicación]**, seleccione una ubicación de la lista de ubicaciones disponibles.
+1. En el menú desplegable **[!UICONTROL Ubicación de Select]**, seleccione una ubicación de la lista de ubicaciones disponibles.
 
-   También se puede introducir una ubicación que no aparezca en la lista, por ejemplo, cuando el mbox aún no se ha creado ni visualizado en una página. Introduzca el nombre de la ubicación con cuidado: si la ortografía o el uso de mayúsculas difieren de la llamada de mbox, la actividad no se entregará. Se guardará una ubicación introducida manualmente en la lista de ubicaciones de esa actividad, de modo que se pueda seleccionar de nuevo en la lista desplegable **[!UICONTROL Seleccionar ubicación]**.
+   También se puede introducir una ubicación que no aparezca en la lista, por ejemplo, cuando el mbox aún no se ha creado ni visualizado en una página. Introduzca el nombre de la ubicación con cuidado: si la ortografía o el uso de mayúsculas difieren de la llamada de mbox, la actividad no se entregará. Se guardará una ubicación introducida manualmente en la lista de ubicaciones de esa actividad, de modo que se pueda seleccionar de nuevo en la lista desplegable **[!UICONTROL Ubicación de Select]**.
 
    >[!NOTE]
    >
@@ -78,9 +78,9 @@ Cada actividad necesita un nombre, al menos una ubicación y las audiencias que 
 
    ![](assets/form_2.png)
 
-1. Haga clic en **[!UICONTROL Agregar refinamientos de audiencia]**, seleccione una o más [audiencias](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522) y luego haga clic en **[!UICONTROL Listo]**.
+1. Haga clic en **[!UICONTROL Agregar refinamientos de audiencia]**, seleccione una o más [audiencias](/help/main/c-target/target.md#get-started-audiences) y luego haga clic en **[!UICONTROL Listo]**.
 
-   En **[!UICONTROL Compositor de experiencias basadas en formularios]**, se han reemplazado los refinamientos por la funcionalidad completa de la audiencia. Los refinamientos de las actividades existentes se migraron a [audiencias solo de actividad](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
+   En **[!UICONTROL Compositor de experiencias basadas en formularios]**, se han reemplazado los refinamientos por la funcionalidad completa de la audiencia. Los refinamientos de las actividades existentes se migraron a [audiencias solo de actividad](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience).
 
 ## Añadir contenido a una ubicación {#add-content}
 
@@ -88,7 +88,7 @@ En el menú avanzado ( ![icono de menú avanzado](/help/main/assets/icons/MoreSm
 
 ![](assets/form_3.png)
 
-### Seleccionar contenido existente
+### Contenido existente de Select
 
 Utilice estas opciones para entregar contenido que ya existe en [!DNL Target].
 
@@ -97,7 +97,7 @@ Utilice estas opciones para entregar contenido que ya existe en [!DNL Target].
 * **[!UICONTROL Cambiar oferta de imagen]**: seleccione una imagen que esté guardada en la biblioteca de contenido [!DNL Target]. Para añadir un vínculo a la imagen (pulsación, destino, página de aterrizaje, etc.):
 
   1. Haga clic en **[!UICONTROL Cambiar oferta de imagen]**.
-  1. Seleccione la imagen y haga clic en **[!UICONTROL Editar vínculos]**.
+  1. Select la imagen y luego haga clic en **[!UICONTROL Editar vínculos]**.
   1. Escriba la dirección URL o seleccione la página del sitio y haga clic en **[!UICONTROL Actualizar]**.
 
 * **[!UICONTROL Cambiar fragmento de experiencia]**: seleccione un fragmento de experiencia. Ver [Fragmentos de experiencias](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
@@ -128,7 +128,7 @@ Utilice estas opciones para crear una nueva oferta de código para la ubicación
 
 ### Añadir una recomendación o una decisión de oferta
 
-* **[!UICONTROL Agregar recomendación]**: disponible para las actividades de **[!UICONTROL Recommendations]**. Seleccione el tipo de página y, a continuación, siga los pasos de la interfaz. La tarjeta de criterios seleccionada también incluye un vínculo directo para editar dichos criterios. Consulte [Crear una actividad de Recommendations](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity).
+* **[!UICONTROL Agregar recomendación]**: disponible para las actividades de **[!UICONTROL Recommendations]**. Select el tipo de página y, a continuación, siga los pasos de la interfaz. La tarjeta de criterios seleccionada también incluye un vínculo directo para editar dichos criterios. Consulte [Crear una actividad de Recommendations](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity).
 * **[!UICONTROL Agregar decisión de oferta]**: disponible en la página **[!UICONTROL Segmentación]** del flujo de trabajo guiado de tres pasos, solo para actividades manuales de **[!UICONTROL Prueba A/B]** y **[!UICONTROL Segmentación de experiencias]** (XT). Agrega una oferta creada en [!DNL Adobe Journey Optimizer] a la actividad para ofrecer la mejor oferta dinámica y experiencia con Offer Decisioning. Ver [Usar decisiones de oferta](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md).
 
 ## Completar la actividad
@@ -151,6 +151,6 @@ Este vídeo muestra los siguientes temas:
 * Sepa cuándo usar **[!UICONTROL Compositor de experiencias basadas en formularios]** en lugar de **[!UICONTROL Compositor de experiencias visuales]**.
 * Use refinamientos para segmentar una ubicación.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507883?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

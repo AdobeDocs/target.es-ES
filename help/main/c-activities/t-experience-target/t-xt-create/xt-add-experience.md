@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '900'
 ht-degree: 16%
@@ -46,7 +46,7 @@ Mientras [crea una actividad **[!UICONTROL de segmentación de experiencias]**](
 
 ![Público de todos los visitantes](/help/main/c-activities/t-experience-target/t-xt-create/assets/all-visitors-new.png)
 
-1. Seleccione los elementos que desee cambiar y realice los cambios necesarios. Los cambios que realice ahora se aplican a la **[!UICONTROL experiencia A]**.
+1. Select especifica los elementos que desea cambiar y realiza los cambios necesarios. Los cambios que realice ahora se aplican a la **[!UICONTROL experiencia A]**.
 
    Al pasar el ratón por encima de los elementos de la página, estos se resaltan. Los elementos resaltados se pueden modificar con el VEC. Para obtener una lista de las acciones que se pueden realizar en un elemento para cambiar la experiencia, consulte [Opciones del Compositor de experiencias visuales](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
 
@@ -60,7 +60,7 @@ Mientras [crea una actividad **[!UICONTROL de segmentación de experiencias]**](
 
    +++ Más información sobre las audiencias
 
-   La biblioteca de públicos contiene los públicos que se han definido anteriormente, entre los que se incluyen algunos públicos comunes predefinidos como parte de [!DNL Target]. Puede seleccionar un público de la biblioteca o [crear un público nuevo](/help/main/c-target/c-audiences/audiences.md).
+   La biblioteca de públicos contiene los públicos que se han definido anteriormente, entre los que se incluyen algunos públicos comunes predefinidos como parte de [!DNL Target]. Puede seleccionar un público de la biblioteca o [crear un público nuevo](/help/main/c-target/c-audiences/create-audience.md).
 
    Además de seleccionar una audiencia existente, puede combinar varias audiencias para crear audiencias combinadas bajo demanda en lugar de crear una nueva. Para obtener más información, consulte [Combinar varios públicos](/help/main/c-target/combining-multiple-audiences.md).
 
@@ -70,11 +70,11 @@ Mientras [crea una actividad **[!UICONTROL de segmentación de experiencias]**](
 
    +++
 
-1. Seleccione una o más audiencias para segmentar con la experiencia y luego haga clic en **[!UICONTROL Asignar audiencia]**.
+1. Select asigna una o más audiencias a las que se dirigirá con la experiencia y, a continuación, hace clic en **[!UICONTROL Asignar audiencia]**.
 
    **[!UICONTROL La experiencia B]** ahora se muestra en la ilustración anterior y esta experiencia está dirigida a la audiencia apropiada.
 
-1. Seleccione los elementos que desee cambiar para esta experiencia y realice los cambios necesarios, tal como se explica en el paso 1.
+1. Select especifica los elementos que desea cambiar para esta experiencia y realice los cambios necesarios, tal como se explica en el paso 1.
 
 1. Repita los pasos anteriores para crear más experiencias segmentadas, según sea necesario.
 

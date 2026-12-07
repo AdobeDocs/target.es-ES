@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '2627'
 ht-degree: 14%
@@ -78,7 +78,7 @@ Las impresiones de actividad se cuentan con precisión en [!DNL Analysis Workspa
 
 1. En la interfaz de usuario [!DNL Target], haga clic en **[!UICONTROL Ver en Analytics]**.
 
-1. Agregue la columna **[!UICONTROL Impresiones de actividad]** al informe [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=es){target=_blank}.
+1. Agregue la columna **[!UICONTROL Impresiones de actividad]** al informe [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank}.
 
 1. En la columna **[!UICONTROL Impresiones de actividad]**, haga clic en el icono **[!UICONTROL Engranaje]**.
 
@@ -113,7 +113,7 @@ Para obtener más información, consulte [Cómo configurar informes de A4T en An
 
 [!DNL Reports & Analytics] aplica un modelo de atribución del mismo contacto a las &quot;impresiones de actividad&quot; y a las &quot;conversiones de actividad&quot;, mientras que [!DNL Analysis Workspace] muestra las métricas sin procesar, que pueden aparecer infladas debido a la persistencia de la dimensión [!DNL Target].
 
-Para evaluar las métricas precisas de **[!UICONTROL Impresiones de actividad]** y **[!UICONTROL Conversiones de actividad]** en [!DNL Analysis Workspace], asegúrese de que ambas métricas tengan aplicado el modelo de atribución **[!UICONTROL Mismo contacto]**. Los modelos se pueden aplicar haciendo clic en el engranaje de configuración de columna, habilitando **[!UICONTROL Modelos de atribución no predeterminados]** y, a continuación, seleccionando **[!UICONTROL Mismo contacto]**. Para obtener más información sobre la atribución, consulte [Información general de Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=es).
+Para evaluar las métricas precisas de **[!UICONTROL Impresiones de actividad]** y **[!UICONTROL Conversiones de actividad]** en [!DNL Analysis Workspace], asegúrese de que ambas métricas tengan aplicado el modelo de atribución **[!UICONTROL Mismo contacto]**. Los modelos se pueden aplicar haciendo clic en el engranaje de configuración de columna, habilitando **[!UICONTROL Modelos de atribución no predeterminados]** y, a continuación, seleccionando **[!UICONTROL Mismo contacto]**. Para obtener más información sobre la atribución, consulte [Información general de Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html).
 
 +++
 
@@ -140,7 +140,7 @@ El tiempo que la variable [!DNL Target] persiste se puede reducir a una sesión.
 Se puede contar el mismo visitante en varias experiencias en [!DNL Analytics] por los siguientes motivos:
 
 * El perfil [!DNL Target] expiró pero la cookie [!DNL Analytics] sigue ahí. En este caso, [!DNL Target] vuelve a evaluar al usuario, pero [!DNL Analytics] considera que el visitante es la misma persona.
-* Si el visitante usa `mbox3rdPartyId`, cuando el visitante anónimo se combina con el perfil de ID de terceros, [!DNL Target] podría poner al visitante en una experiencia diferente para emparejarlo con el ID de terceros. Para obtener más información, consulte [Sincronización de perfiles en tiempo real para mbox con ID de terceros](/help/main/c-target/c-visitor-profile/3rd-party-id.md#concept_BF4113593F614987B1D3E359AE1C5732).
+* Si el visitante usa `mbox3rdPartyId`, cuando el visitante anónimo se combina con el perfil de ID de terceros, [!DNL Target] podría poner al visitante en una experiencia diferente para emparejarlo con el ID de terceros. Para obtener más información, consulte [Sincronización de perfiles en tiempo real para mbox con ID de terceros](/help/main/c-target/c-visitor-profile/3rd-party-id.md#real-time-profile-syncing).
 * [!DNL Analytics] podría rastrear diferentes dispositivos como si fuera el mismo visitante de forma distinta a como lo hace [!DNL Target] con esos dispositivos: la configuración del ID de terceros en [!DNL Target] es diferente a la de [!DNL Analytics].
 
 +++
@@ -200,7 +200,7 @@ El usuario regresa el 1 de abril, ve otras cinco páginas y realiza una compra. 
 
 Ambas experiencias se vieron antes de la conversión, por lo que ambas reciben &quot;crédito&quot; por el pedido. Sin embargo, solo se realizó un pedido en el sistema, y el total refleja eso. Para los informes de [!DNL Target], no se compara una actividad de [!DNL Target] con otra actividad para ver cuál tiene más éxito, por lo que no importa que todas las actividades que el usuario haya visto obtengan crédito. Se comparan los resultados de dos elementos dentro de la misma actividad. Un usuario no puede ver diferentes experiencias en la misma actividad, por lo que la contaminación cruzada del crédito de pedidos no es motivo de preocupación.
 
-Para obtener más información, consulte [Variables de conversión (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=es).
+Para obtener más información, consulte [Variables de conversión (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html).
 
 +++
 

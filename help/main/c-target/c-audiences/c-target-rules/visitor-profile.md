@@ -1,7 +1,7 @@
 ---
 keywords: perfil del visitante;segmentar el perfil del visitante;
 description: Aprenda a crear audiencias en [!DNL Adobe Target] para segmentar visitantes que cumplan parámetros de perfil específicos como visitante nuevo o recurrente, afinidad de la categoría, etc.
-title: ¿Puedo Segmentar Visitantes Que Cumplan Parámetros De Perfil Específicos?
+title: Perfil del visitante
 feature: Audiences
 role: User
 level: Beginner, Intermediate
@@ -16,24 +16,30 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 36%
+source-wordcount: '285'
+ht-degree: 16%
 ---
-# Perfil del visitante
+# Perfil del visitante {#visitor-profile}
 
-Cree audiencias en [!DNL Adobe Target] para segmentar visitantes que cumplan parámetros de perfil específicos.
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear audiencias dirigidas a visitantes que cumplen parámetros de perfil específicos.
+
+>[!ENDSHADEBOX]
+
+La categoría [!UICONTROL Perfil del visitante] del generador de audiencias en [!DNL Adobe Target] se dirige a visitantes que cumplen parámetros de perfil específicos, como visitante nuevo o recurrente, afinidad de categoría, etc. Los parámetros de perfil de visitante se pasan a través del mbox (perfil).
 
 1. En la interfaz [!DNL Target], haga clic en **[!UICONTROL Audiencias]** > **[!UICONTROL Crear audiencia]**.
+
 1. Asigne un nombre a la audiencia y añada una descripción opcional.
+
 1. Arrastre y suelte **[!UICONTROL Perfil del visitante]** en el panel del generador de audiencias.
 
-1. Haga clic en **[!UICONTROL Seleccionar]** y, a continuación, elija una de estas opciones:
+   ![Categoría de perfil del visitante en el generador de audiencias](assets/target_visitor_profile.png)
 
-   ![imagen target_visitor_profile](assets/target_visitor_profile.png)
-
-   Los parámetros de perfil de visitante se pasan a través del mbox (perfil). Puede segmentar visitantes nuevos o recurrentes, o bien incluir todos los usuarios.
+1. Haga clic en **[!UICONTROL Select]** y, a continuación, seleccione una de las siguientes opciones. Los visitantes nuevos o recurrentes pueden ser objetivos, o se puede incluir a todos los usuarios.
 
    * **[!UICONTROL Nuevo visitante]**
    * **[!UICONTROL Visitante que regresa]**
@@ -47,18 +53,24 @@ Cree audiencias en [!DNL Adobe Target] para segmentar visitantes que cumplan par
 
    Cuando el visitante de un sitio inicia sesión en la mitad de la sesión y obtiene un `3rdpartyId`, todos los atributos de perfil cargados previamente y asociados a `3rdPartyId` están disponibles de inmediato.
 
-   Puede segmentar parámetros personalizados de perfil y parámetros `user.`. Elija el parámetro que quiera usar para segmentar la actividad. Si el parámetro deseado no se muestra, un mbox no ha activado el parámetro.
+   Los parámetros de perfil personalizados y `user.` parámetros también se pueden segmentar. Elija el parámetro que desea utilizar para segmentar la actividad. Si el parámetro deseado no se muestra, un mbox no ha activado el parámetro.
+
+   ![Categoría de perfil del visitante en el generador de audiencias](assets/target_visitor_profile_2.png)
 
 1. (Opcional) Configure reglas adicionales para la audiencia.
 1. Haga clic en **[!UICONTROL Finalizado]**.
 
-## Vídeo de formación: Creación de audiencias ![Distintivo de información general](/help/main/assets/overview.png)
+## Vídeo de formación {#training-video}
 
-Este vídeo contiene información sobre el uso de las categorías de audiencias.
++++ Crear audiencias
+
+Este vídeo incluye información sobre el uso de categorías de audiencia:
 
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

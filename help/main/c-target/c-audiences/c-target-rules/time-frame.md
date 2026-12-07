@@ -16,62 +16,80 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 26%
+source-wordcount: '520'
+ht-degree: 9%
 ---
-# [!UICONTROL Lapso de tiempo]
+# [!UICONTROL Lapso de tiempo] {#time-frame}
 
-Puede agregar fechas y horas de inicio y finalización en [!DNL Adobe Target] para segmentar usuarios que visiten el sitio durante un lapso de tiempo específico. También puede establecer opciones de Partición por semana y día para crear patrones recurrentes en la segmentación de audiencia.
+>[!BEGINSHADEBOX]
 
-Por ejemplo, con la [función de audiencias combinadas ad hoc](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5), puede dirigirse a las personas que gastan poco para mostrarles contenido específico durante los tres días previos al Black Friday y otro contenido después del Black Friday.
+**En esta página:** Aprenda a segmentar visitantes que acceden a un sitio durante un lapso de tiempo específico y a establecer patrones recurrentes mediante Partición por semana y día.
+
+>[!ENDSHADEBOX]
+
+La categoría [!UICONTROL Periodo de tiempo] del generador de audiencias agrega fechas y horas de inicio y finalización en [!DNL Adobe Target] a los usuarios de destino que visitan un sitio durante un lapso de tiempo específico. Las opciones de Partición por semana y día crean patrones recurrentes para la segmentación de audiencia.
+
+## Creación de una audiencia para un intervalo de tiempo {#create}
+
+Cree la audiencia para mostrar contenido solo durante un periodo específico o en días específicos de la semana y horas del día.
 
 1. En la interfaz [!DNL Target], haga clic en **[!UICONTROL Audiencias]** > **[!UICONTROL Crear audiencia]**.
+
 1. Asigne un nombre a la audiencia y añada una descripción opcional.
+
 1. Arrastre y suelte **[!UICONTROL Lapso de tiempo]** en el panel del generador de audiencias.
 
    ![imagen target_timeframe_dialog](assets/target_timeframe_dialog.png)
 
 1. Especifique las fechas y horas de **[!UICONTROL Inicio]** y **[!UICONTROL Finalización]** para la audiencia.
 
-   Deje en blanco la fecha de inicio para empezar a dirigirse a su audiencia siguiendo la programación de la actividad. Deje en blanco la fecha de fin para continuar dirigiéndose a su audiencia hasta la fecha y hora de fin de la actividad.
+   Deje la fecha de inicio vacía para comenzar el direccionamiento según la programación de la actividad. Deje la fecha de finalización vacía para continuar con la segmentación hasta la fecha y hora de finalización de la actividad.
 
-   También puede dejar en blanco tanto la fecha de inicio como la de fin. Esta funcionalidad permite utilizar la misma audiencia en varias actividades (sin realizar una copia de la audiencia) mientras controla las fechas de inicio y finalización en el nivel de actividad.
+   Las fechas de inicio y finalización también se pueden dejar vacías. Esta funcionalidad permite utilizar la misma audiencia en varias actividades (sin realizar una copia de la audiencia) mientras se controlan las fechas de inicio y finalización en el nivel de actividad.
 
    >[!NOTE]
    >
    >Tenga en cuenta lo siguiente:
    >
-   >* La zona horaria de las fechas de inicio/fin aparece como GMT +/- NN:NN, donde NN:NN es la diferencia con respecto a la zona GMT. Refleja la zona horaria de la cuenta, no la del visitante. Por ejemplo, la zona horaria de California sería GMT -08:00.
+   >* La zona horaria de las fechas de inicio y finalización aparece como GMT +/- NN:NN, donde NN:NN es la diferencia con respecto a la zona GMT. Refleja la zona horaria de la cuenta, no la del visitante. Por ejemplo, la zona horaria de California es GMT -08:00.
    >
-   >* Las audiencias de hora [!DNL Target] no tienen en cuenta los cambios del horario de verano (DST). Debe volver a guardar las audiencias manualmente para tener en cuenta los cambios de DST.
+   >* Las audiencias de hora [!DNL Target] no tienen en cuenta los cambios del horario de verano (DST). Las audiencias deben volver a guardarse manualmente para tener en cuenta los cambios del DST.
 
-1. (Condicional) Haga clic en **[!UICONTROL Establecer frecuencia]** para establecer patrones recurrentes, incluidos los días de las semanas y las horas.
+1. (Condicional) Haga clic en **[!UICONTROL Establecer frecuencia]** para establecer patrones recurrentes, incluidos los días de la semana y las horas.
 
    ![División por semana y día](assets/week_and_day_parting.png)
 
-   Puede usar las opciones de **[!UICONTROL Frecuencia]**, por ejemplo, para mostrar la opción &quot;Chatear ahora&quot; a los visitantes solo durante los días y las horas laborables de su centro de llamadas.
+   Las opciones de **[!UICONTROL Frecuencia]** se pueden usar, por ejemplo, para mostrar una opción &quot;Chatear ahora&quot; a los visitantes solo durante los días y las horas laborables de un centro de llamadas.
 
-   Seleccione uno o varios días de la semana y luego defina las horas de inicio y fin. Haga clic en **[!UICONTROL Agregar frecuencia]** para especificar patrones adicionales, como desee.
+   Seleccione uno o varios días de la semana y luego defina las horas de inicio y fin. Haga clic en **[!UICONTROL Agregar frecuencia]** para especificar patrones adicionales.
 
    >[!NOTE]
    >
-   >La zona horaria de **[!UICONTROL División por semana y día]** aparece como GMT +/- NN:NN, donde NN:NN es la diferencia con respecto a la zona GMT. Refleja la zona horaria de la cuenta, no la del visitante. Por ejemplo, la zona horaria de California para el horario de verano del Pacífico sería GMT -07:00.
+   >La zona horaria de **[!UICONTROL División por semana y día]** aparece como GMT +/- NN:NN, donde NN:NN es la diferencia con respecto a la zona GMT. Refleja la zona horaria de la cuenta, no la del visitante. Por ejemplo, la zona horaria de California para el horario de verano del Pacífico aparece como GMT -07:00.
 
 1. (Opcional) Configure reglas adicionales para la audiencia.
 
-   Si lo desea, puede repetir el paso 5 con cada regla.
+   El paso 5 se puede repetir para cada regla.
 
 1. Haga clic en **[!UICONTROL Finalizado]**.
 
-## Vídeo de formación: Creación de audiencias ![Distintivo de información general](/help/main/assets/overview.png)
+## Ejemplo {#example}
 
-Este vídeo contiene información sobre el uso de las categorías de audiencias.
+Con la [función de audiencias combinadas ad hoc](/help/main/c-target/combining-multiple-audiences.md#combine-audiences), los que gastan poco se pueden dirigir con contenido específico durante los tres días previos al Black Friday y con otro contenido después del Black Friday.
+
+## Vídeo de formación {#training-video}
+
++++ Crear audiencias
+
+Este vídeo incluye información sobre el uso de categorías de audiencia:
 
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

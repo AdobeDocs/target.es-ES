@@ -1,7 +1,7 @@
 ---
 keywords: público;seleccionar público;elegir público;selectores
 description: Defina los visitantes del sitio que se unirán a su actividad de Adobe [!DNL Target] según los criterios de audiencia.
-title: ¿Cómo selecciono una audiencia en una actividad A/B de [!DNL Target]?
+title: ¿Cómo se crea una audiencia en Select en una actividad A/B de [!DNL Target]?
 feature: A/B Tests
 role: User
 level: Intermediate
@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -42,7 +42,7 @@ El paso **[!UICONTROL Segmentación]** del flujo de trabajo guiado de tres parte
 
 Para obtener más información acerca de todas las opciones del diagrama de flujo, vea [Crear una actividad de prueba A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md).
 
-## Seleccione una audiencia para la actividad
+## Select proporciona una audiencia para la actividad
 
 La audiencia controla quién ve la actividad. Solo pueden entrar en él los visitantes que coincidan con la audiencia y usted decide qué parte de esos visitantes participan. De forma predeterminada, la actividad se dirige a todos los visitantes.
 
@@ -72,7 +72,7 @@ La audiencia controla quién ve la actividad. Solo pueden entrar en él los visi
 
    Para crear una audiencia nueva que no esté ya en la **[!UICONTROL Biblioteca de audiencias]**, haga clic en **[!UICONTROL Crear audiencia]**, defina la audiencia y haga clic en **[!UICONTROL Listo]**.
 
-   Durante el [flujo de trabajo create-audience](/help/main/c-target/c-audiences/audiences.md), puede elegir entre las siguientes opciones:
+   Durante el [flujo de trabajo create-audience](/help/main/c-target/c-audiences/create-audience.md), puede elegir entre las siguientes opciones:
 
    * **[!UICONTROL Biblioteca de audiencias]**: cree una audiencia bajo demanda que se guarde en la **[!UICONTROL Biblioteca de audiencias]** y pueda reutilizarse en otras actividades.
    * **[!UICONTROL Solo esta actividad]**: crea una [audiencia específica de la actividad](/help/main/c-target/creating-activity-only-audience.md) que no se guardó en la **[!UICONTROL Biblioteca de audiencias]** y que solo se puede usar en la actividad actual.

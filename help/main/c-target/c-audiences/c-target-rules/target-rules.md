@@ -1,7 +1,7 @@
 ---
 keywords: Segmentación;categorías de objetivos;condiciones de segmentación;administrador de audiencias;parámetros de perfil personalizados;perfil de visitante;parámetros de usuario personalizados;reglas de segmentación
 description: Aprenda a utilizar categorías (como Explorador, Geografía, Red, Sistema operativo, Perfil del visitante) para segmentar contenido.
-title: ¿Cuáles son las categorías de las audiencias?
+title: Introducción a las categorías para audiencias
 feature: Audiences
 role: User
 level: Beginner
@@ -16,38 +16,53 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 49%
+source-wordcount: '431'
+ht-degree: 11%
 ---
-# Introducción a las categorías para audiencias
+# Introducción a las categorías para audiencias {#get-started-categories}
 
-Puede segmentar cualquiera de los distintos atributos de categoría mediante [!DNL Adobe Target]. Para crear reglas de segmentación (o grupos) para cada atributo, arrastre y suelte los atributos deseados en el panel Generador de audiencias.
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a segmentar visitantes con las categorías del generador de audiencias, cómo se combinan las reglas, y cómo buscar y ordenar la lista de audiencias.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] puede segmentar cualquiera de los atributos de categoría. Para crear reglas de segmentación (o grupos) para cada atributo, arrastre y suelte los atributos deseados en el panel Generador de audiencias.
 
 ![Atributos para audiencias](/help/main/c-target/c-audiences/assets/attributes.png)
 
-Cuando se selecciona una categoría en concreto, se puede aplicar una o más condiciones de segmentación. Por ejemplo, en la categoría Geo, defina una regla como Ciudad=San Francisco. Si se agregan varios valores, se crea una condición “O”. El visitante solo necesita cumplir uno de los valores para satisfacer la condición de segmentación. Para condiciones AND en el mismo parámetro, cree un objetivo de expresiones personalizado.
+Cuando se selecciona una categoría en particular, se pueden aplicar una o más condiciones de segmentación. Por ejemplo, en la categoría **[!UICONTROL Geo]**, defina una regla como Ciudad=San Francisco. Una vez creada la regla, haz clic en **[!UICONTROL Listo]**. Un resumen de la regla se muestra junto al vínculo de objetivo para el nivel de destino.
 
-Después de crear una regla, haga clic en **[!UICONTROL Finalizado]**. Se mostrará un resumen de la regla junto al vínculo de la segmentación para el nivel que esté segmentando.
+## Combinación de condiciones y reglas {#combine-rules}
 
-Puede ajustar aún más la regla si agrega más condiciones o si crea reglas adicionales en otras categorías. Por ejemplo, solo puede segmentar usuarios de Firefox de San Francisco que accedan al sitio desde Google. Defina la categoría **[!UICONTROL Geo]** para segmentar usuarios de San Francisco, la categoría **[!UICONTROL Browser]** para segmentar usuarios que usen Firefox y la categoría **[!UICONTROL Traffic Sources]** para segmentar usuarios que vienen de **[!UICONTROL Desde Google]**. Las reglas creadas en las distintas categorías se combinan con el operador AND.
+Una regla se puede refinar añadiendo más condiciones o creando reglas adicionales en otras categorías:
 
-Para crear reglas de segmentación complejas que incluyan operaciones O entre categorías, cree un objetivo de expresión.
+* **Varios valores en una categoría:** Si se agregan varios valores, se crea una condición OR. El visitante solo necesita cumplir uno de los valores para satisfacer la condición de segmentación. Para condiciones AND en el mismo parámetro, cree un objetivo de expresiones personalizado.
+* **Reglas entre categorías:** Las reglas creadas entre categorías se combinan con el operador AND. Por ejemplo, para segmentar solamente a los usuarios de Firefox de San Francisco que acceden al sitio desde Google, establezca la categoría **[!UICONTROL Geo]** para segmentar a los usuarios de San Francisco, la categoría **[!UICONTROL Browser]** para segmentar a los usuarios que usan Firefox y la categoría **[!UICONTROL Traffic Sources]** para segmentar a los usuarios que vienen de **[!UICONTROL From Google]**. Para crear reglas de segmentación complejas que incluyan operaciones O entre categorías, cree un objetivo de expresión.
 
-También puede segmentar parámetros de perfil personalizados y parámetros de `user.`. Al agregar una audiencia, arrastra y suelta **[!UICONTROL Perfil del visitante]** y, a continuación, elige el parámetro que quieras usar para segmentar la actividad. Si el parámetro deseado no se muestra, un mbox no ha activado el parámetro.
+## Parámetros de perfil de destinatario {#profile-parameters}
 
-Use el cuadro de búsqueda para buscar la lista **[!UICONTROL Audiencias]**. Puede buscar cualquier parte del nombre de una audiencia, o bien encerrar entre comillas una cadena específica.
+Los parámetros de perfil personalizados y `user.` parámetros también se pueden segmentar. Al agregar una audiencia, arrastra y suelta **[!UICONTROL Perfil del visitante]** y, a continuación, elige el parámetro que se usará para segmentar la actividad. Si el parámetro deseado no se muestra, un mbox no ha activado el parámetro.
 
-Puede ordenar la lista **[!UICONTROL Audiencia]** por nombre de audiencia o por la fecha de la última modificación. Para ordenar por nombre o fecha, haga clic en el encabezado de columna y, a continuación, seleccione si quiere mostrar los públicos en orden ascendente o descendente.
+## Buscar y ordenar la lista de audiencias {#search-sort}
 
-## Vídeo de formación: Creación de audiencias ![Distintivo de tutorial](/help/main/assets/tutorial.png)
+Utilice el cuadro de búsqueda para buscar en la lista **[!UICONTROL Audiencias]**. Una búsqueda puede utilizar cualquier parte de un nombre de audiencia o una cadena específica entre comillas.
 
-Este vídeo contiene información sobre el uso de las categorías de audiencias.
+La lista **[!UICONTROL Audience]** se puede ordenar por nombre de audiencia o por la fecha de la última modificación. Para ordenar por nombre o fecha, haga clic en el encabezado de columna y, a continuación, seleccione para mostrar las audiencias en orden ascendente o descendente.
+
+## Vídeo de formación {#training-video}
+
++++ Crear audiencias
+
+Este vídeo incluye información sobre el uso de categorías de audiencia:
 
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-rules.md}}

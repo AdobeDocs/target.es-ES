@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: 696be0b630b9d9519623ea6198ca15b98ccfba0f
 workflow-type: tm+mt
 source-wordcount: '230'
 ht-degree: 10%
@@ -53,3 +53,5 @@ A la hora de comunicar los resultados, ayuda abordar la tarea como contar una hi
 El kit de bienvenida incluye una [plantilla de resultados de resumen ejecutivo](/help/main/assets/executive-summary.zip) en Microsoft PowerPoint. Modifique la plantilla con el esquema de colores y el logotipo de la organización y úsela para presentar los resultados de una primera actividad de prueba o personalización. Al igual que el planificador de actividades, la plantilla se incluye con el kit de bienvenida como archivo independiente. La siguiente imagen muestra la plantilla, con un ejemplo del tipo de información que se va a incluir en cada área.
 
 ![Informe de resumen ejecutivo](/help/main/c-intro/assets/executive-summary-report.png)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-8.md}}

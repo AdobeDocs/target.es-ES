@@ -1,7 +1,7 @@
 ---
 keywords: Segmentación;fuentes de tráfico;fuentes de tráfico de Target;motor de búsqueda Target;motor de búsqueda;página de destino;página de destino Target;página de destino de referencia
-description: Aprenda a crear audiencias en Adobe [!DNL Target] para segmentar visitantes en función del motor de búsqueda o de la página de aterrizaje que les lleve a su sitio.
-title: ¿Puedo segmentar visitantes según el motor de búsqueda o el sitio de referencia?
+description: Aprenda a crear audiencias en Adobe Target dirigidas a visitantes en función del motor de búsqueda o de la página de aterrizaje que les lleve al sitio.
+title: Fuentes de tráfico
 feature: Audiences
 role: User
 level: Beginner, Intermediate
@@ -16,27 +16,30 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '268'
-ht-degree: 51%
+source-wordcount: '261'
+ht-degree: 12%
 ---
-# Informe de
+# Fuentes de tráfico {#traffic-sources}
 
-Cree audiencias en [!DNL Adobe Target] para segmentar visitantes en función del motor de búsqueda o de la página de aterrizaje que les lleve a su sitio.
+>[!BEGINSHADEBOX]
 
-Por ejemplo, puede segmentar según el navegador, el motor de búsqueda o la página de destino de referencia del visitante. La página de destino de referencia es la página en la que el visitante hace clic para llegar al sitio actual de la sesión. (Por ejemplo, si el visitante hace clic en un anuncio que se encuentra en Google y se le dirige a la página principal de `adobe.com`, entonces la página de destino de referencia es `google.com`).
+**En esta página:** Aprenda a crear audiencias dirigidas a visitantes en función del motor de búsqueda o de la página de aterrizaje que les lleve al sitio.
 
-Puede combinar varias fuentes de tráfico para crear una regla de segmentación compleja.
+>[!ENDSHADEBOX]
+
+La categoría [!UICONTROL Fuentes de tráfico] del generador de audiencias de [!DNL Adobe Target] se dirige a los visitantes según el motor de búsqueda o la página de aterrizaje de referencia que los lleva al sitio. La página de aterrizaje de referencia es la página en la que el visitante hace clic para llegar al sitio actual de la sesión. Por ejemplo, si el visitante hizo clic en un anuncio de Google y esto conduce a la página de inicio de `adobe.com`, la página de aterrizaje de referencia es `google.com`.
+
+Se pueden combinar varias fuentes de tráfico para crear una regla de segmentación compleja.
 
 1. En la interfaz [!DNL Target], haga clic en **[!UICONTROL Audiencias]** > **[!UICONTROL Crear audiencia]**.
-1. &#x200B;
-   1. Asigne un nombre a la audiencia y añada una descripción opcional.
+1. Asigne un nombre a la audiencia y añada una descripción opcional.
 1. Arrastre y suelte **[!UICONTROL Fuentes de tráfico]** en el panel Generador de audiencias.
 
-   ![imagen target_traffic_source](assets/target_traffic_source.png)
+   ![Categoría Fuentes de tráfico en el generador de audiencias](assets/target_traffic_source.png)
 
-1. Haga clic en **[!UICONTROL Seleccionar]** y, a continuación, elija una de estas opciones:
+1. Haga clic en **[!UICONTROL Select]** y, a continuación, seleccione una de las siguientes opciones:
 
    * **[!UICONTROL De Baidu]**
    * **[!UICONTROL De Bing]**
@@ -46,20 +49,24 @@ Puede combinar varias fuentes de tráfico para crear una regla de segmentación 
    * **[!UICONTROL Página de aterrizaje de referencia: Dominio]**
    * **[!UICONTROL Página de aterrizaje de referencia: Consulta]**
 
-   Según su selección, puede que deba proporcionar información adicional (evaluador o valores).
+   Según la selección, puede ser necesaria información adicional (evaluador y valores).
+
+   ![Categoría Fuentes de tráfico en el generador de audiencias](assets/target_traffic_source_2.png)
 
 1. (Opcional) Configure reglas adicionales para la audiencia.
 1. Haga clic en **[!UICONTROL Finalizado]**.
 
-Puede segmentar usuarios dirigidos a su sitio por un motor de búsqueda específico o desde una página de destino concreta.
+## Vídeo de formación {#training-video}
 
-## Vídeo de formación: Creación de audiencias ![Distintivo de información general](/help/main/assets/overview.png)
++++ Crear audiencias
 
-Este vídeo contiene información sobre el uso de las categorías de audiencias.
+Este vídeo incluye información sobre el uso de categorías de audiencia:
 
 * Crear públicos
 * Definir categorías de audiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507773?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: Segmentación;audiencias
-description: Aprenda a utilizar las audiencias de [!DNL Adobe Target] para segmentar contenido y experiencias diferentes para optimizar las actividades de marketing web.
-title: ¿Cómo puedo usar [!UICONTROL Audiencias] para segmentar contenido diferente en segmentos específicos?
+description: Aprenda a utilizar las audiencias en Adobe Target para mostrar contenido y experiencias diferentes a grupos específicos de visitantes.
+title: Introducción a los públicos
 feature: Audiences
 role: User
 level: Beginner
@@ -18,36 +18,43 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 38%
+source-wordcount: '302'
+ht-degree: 5%
 ---
-# Introducción a los públicos
+# Introducción a los públicos {#get-started-audiences}
 
-Use audiencias en [!DNL Adobe Target] para segmentar contenido y experiencias diferentes para optimizar el marketing web mostrando los mensajes adecuados para la persona adecuada y en el momento adecuado.
+>[!BEGINSHADEBOX]
 
-Una audiencia es un grupo de participantes con características similares en una actividad a los se les dirige una actividad. Una audiencia es un grupo de personas con las mismas características, como visitantes nuevos, visitantes habituales o visitantes habituales de California. Si un visitante se identifica como parte de un público destinatario, [!DNL Target] determina qué experiencia se mostrará según los criterios definidos durante la creación de la actividad.
+**En esta página:** Descubra cuáles son las audiencias y cómo las utiliza [!DNL Target] para mostrar el contenido adecuado a las personas adecuadas.
 
-De manera predeterminada, el tráfico se divide a partes iguales entre las experiencias. Sin embargo, puede especificar objetivos de porcentaje para cada experiencia.
+>[!ENDSHADEBOX]
 
-Las audiencias también pueden basarse en reglas. Una audiencia basada en reglas se basa en información recopilada sobre el visitante, como la ubicación del visitante, el navegador, el sistema operativo, el dispositivo móvil u otros datos.
+Las audiencias de [!DNL Adobe Target] dirigen contenido y experiencias diferentes a grupos específicos de visitantes, lo que optimiza el marketing web al mostrar los mensajes adecuados para la persona adecuada y en el momento adecuado.
+
+Una audiencia es un grupo de participantes con características similares en una actividad a los se les dirige una actividad. Los miembros de una audiencia tienen las mismas características, como nuevos visitantes, visitantes que regresan o visitantes que regresan de California. Las audiencias también pueden basarse en reglas. Una audiencia basada en reglas se basa en información recopilada sobre el visitante, como la ubicación del visitante, el navegador, el sistema operativo, el dispositivo móvil u otros datos.
+
+Cuando un visitante llega a una página donde se ha configurado una actividad, [!DNL Target] determina si el visitante cumple los requisitos para pertenecer a una audiencia que se ha identificado para la actividad:
+
+* Si el visitante se identifica como parte de una audiencia objetivo, [!DNL Target] determina qué experiencia se mostrará según los criterios definidos durante la creación de la actividad. De forma predeterminada, el tráfico se divide a partes iguales entre las experiencias, pero se puede especificar un objetivo porcentual para cada experiencia.
+* Si el visitante no cumple ningún criterio para pertenecer a ninguna audiencia de Target, se le muestra contenido predeterminado y no se incluye en los informes de dicha actividad.
 
 Para mostrar el mismo contenido a todos los visitantes pero dividir los datos de los informes en grupos, utilice filtros de segmento en lugar de audiencias.
 
-Cuando un visitante llega a una página donde ha configurado una actividad, [!DNL Target] determina si el visitante cumple los criterios para pertenecer a un público que se ha identificado para la actividad. Si el visitante no cumple ningún criterio para pertenecer a ninguna audiencia de Target, se le muestra contenido predeterminado y no se incluye en los informes de dicha actividad.
+## Vídeo de formación {#training-video}
 
-Si el visitante cumple los criterios para pertenecer a un público segmentado, [!DNL Target] determina qué experiencia se mostrará según los criterios definidos cuando se creó la actividad.
++++ Segmentación de actividades (2:13)
 
-## Vídeo de formación: Segmentación de actividades (2:13) ![Distintivo de tutorial](/help/main/assets/tutorial.png)
+Este vídeo incluye información sobre la configuración de audiencias y segmentación:
 
-Este vídeo incluye información sobre cómo configurar la segmentación y las audiencias.
-
-* Asignar una audiencia a la actividad
+* Asignar una audiencia a una actividad
 * Acelerar o desacelerar el tráfico
-* Seleccionar el método de asignación de tráfico
+* Select el método de asignación de tráfico
 * Asignar tráfico entre distintas experiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/3507592?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

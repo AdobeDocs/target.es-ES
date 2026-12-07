@@ -1,7 +1,7 @@
 ---
 keywords: Información general y referencia
-description: Obtenga información acerca de los perfiles de visitantes que contienen información sobre cómo los visitantes utilizan las páginas y otras ubicaciones de contenido optimizado.
-title: ¿Qué Son Los Perfiles De Visitante?
+description: Descubra qué contienen los perfiles de visitantes en Adobe Target y dónde encontrar más información sobre ellos.
+title: Introducción a los perfiles de visitante
 feature: Audiences
 role: User
 level: Beginner
@@ -22,24 +22,34 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0c265c27dbce4051d3973fd5cfc9125523a523e5
 workflow-type: tm+mt
-source-wordcount: '121'
-ht-degree: 33%
+source-wordcount: '238'
+ht-degree: 9%
 ---
-# Introducción a los perfiles de visitante
+# Introducción a los perfiles de visitante {#get-started-visitor-profiles}
 
-Los perfiles de visitantes en [!DNL Adobe Target] contienen información sobre cómo los visitantes utilizan las páginas y otras ubicaciones de contenido optimizado.
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre qué contienen los perfiles de visitantes, dónde los almacena [!DNL Target] y dónde encontrar más información sobre ellos.
+
+>[!ENDSHADEBOX]
+
+Los perfiles de visitante en [!DNL Adobe Target] contienen información sobre cómo los visitantes utilizan las páginas y otras ubicaciones de contenido optimizado de una marca.
 
 Si [!DNL Target] se usa con otras [!DNL Adobe Experience Cloud] soluciones, como [!DNL Adobe Analytics], [!DNL Experience Cloud Audiences] comparte información del visitante entre soluciones.
 
 De manera predeterminada, la información del perfil [!DNL Target] se almacena en una única cookie de origen. La configuración se puede modificar fácilmente para que proporcione también cookies de terceros.
 
-Las secciones siguientes contienen más información:
+Las siguientes páginas contienen más información:
 
-- [Duración del perfil del visitante](visitor-profile-lifetime.md)
-- [Atributos de perfil](profile-parameters.md)
-- [Afinidad de la categoría](category-affinity.md)
-- [Atributos del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=es)
-- [Sincronización de perfiles en tiempo real para mbox3rdPartyID](3rd-party-id.md)
-- [Glosario de perfiles y variables](variables-profiles-parameters-methods.md)
+| Página | Descripción |
+|---|---|
+| [Duración del perfil del visitante](visitor-profile-lifetime.md) | Cuando caduca un perfil de visitante y cómo ampliar la duración del perfil. |
+| [Atributos de perfil](profile-parameters.md) | Parámetros específicos de un visitante, almacenados en el perfil del visitante y utilizados en actividades para personalizar el contenido. |
+| [Afinidad de la categoría](category-affinity.md) | Cómo [!DNL Target] captura las categorías que ve un visitante y calcula la afinidad del visitante por cada categoría, de modo que se pueda establecer como objetivo y se le apliquen segmentos. |
+| [Atributos del cliente](working-with-customer-attributes.md) | Cómo utilizar datos de clientes empresariales de una base de datos de administración de la relación con los clientes (CRM) para la segmentación de contenido. |
+| [Sincronización de perfiles en tiempo real para mbox3rdPartyID](3rd-party-id.md) | Cómo usar `mbox3rdPartyId`, el ID de visitante de una organización, como el ID de pertenencia de un programa de fidelidad. |
+| [Glosario de perfiles y variables](variables-profiles-parameters-methods.md) | Una lista de perfiles, variables y parámetros que son útiles en los scripts de perfil. |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-visitor-profile.md}}

@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 15%
@@ -103,7 +103,7 @@ La barra de herramientas del informe permite elegir qué muestra el informe y c�
 | 1 | **[!UICONTROL Ajustes preestablecidos]** | Select muestra un ajuste preestablecido guardado en la lista desplegable. Consulte [Crear y administrar ajustes preestablecidos](#create-and-manage-presets). |
 | 2 | **[!UICONTROL Más opciones]** ( ![icono Más opciones](/help/main/assets/icons/MoreSmallListVert.svg) ) | Acceda a las opciones **[!UICONTROL Guardar como nuevo]** y **[!UICONTROL Eliminar]**. |
 | 3 | **[!UICONTROL Métrica de informes]** | Select tiene una [métrica de éxito](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) diferente o varias métricas que se mostrarán en el gráfico. De forma predeterminada, la métrica principal es la que se determina en la configuración de métricas de éxito al crear la actividad. Si cambia la configuración y vuelve a guardar la actividad, se actualiza la métrica principal para los informes. Para obtener más información acerca de cómo seleccionar varias métricas, vea [Ver varias métricas en un informe](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics). |
-| 4 | **[!UICONTROL Público]** | Cambie la audiencia mostrada en el informe. Para obtener más información, consulte [Audiences](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522). |
+| 4 | **[!UICONTROL Público]** | Cambie la audiencia mostrada en el informe. Para obtener más información, consulte [Audiences](/help/main/c-target/target.md#get-started-audiences). |
 | 5 | **[!UICONTROL Intervalo de fecha preestablecido]** | Elija un intervalo de fecha preestablecido. Consulte [Intervalo de fecha](#date-range). |
 | 6 | **[!UICONTROL Fecha inicial]** | Muestra la fecha de inicio del intervalo de fechas actual del informe. |
 | 7 | **[!UICONTROL Fecha de finalización]** | Muestra la fecha de finalización del intervalo de fechas actual del informe. Haga clic en el icono **[!UICONTROL Calendario]** (![Icono de calendario](/help/main/assets/icons/Calendar.svg) ) para seleccionar las nuevas fechas de **[!UICONTROL Inicio]** y **[!UICONTROL Finalización]**. |
@@ -139,7 +139,7 @@ Las opciones disponibles varían según el tipo de actividad seleccionado. Para 
 
    Tenga en cuenta las siguientes advertencias:
 
-   * Para las [**[!UICONTROL actividades de segmentación automática &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), no hay opción para seleccionar&#x200B;**[!UICONTROL &#x200B; Visitantes &#x200B;]**&#x200B;como metodología de conteo.**[!UICONTROL &#x200B; Segmentación automática &#x200B;]**&#x200B;es el único tipo de actividad que los visitantes no pueden trazar.
+   * Para las [**[!UICONTROL actividades de segmentación automática ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), no hay opción para seleccionar**[!UICONTROL  Visitantes ]**como metodología de conteo.**[!UICONTROL  Segmentación automática ]**es el único tipo de actividad que los visitantes no pueden trazar.
    * Para las actividades que usan [Analytics como fuente de informes (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), no se pueden representar los visitantes, las visitas ni las impresiones de manera acumulativa.
 
    +++
@@ -154,7 +154,7 @@ Las opciones disponibles varían según el tipo de actividad seleccionado. Para 
 
    Select el entorno (grupo de hosts) que se utilizará para el informe. Para obtener más información, consulte [Hosts](/help/main/administrating-target/hosts.md#hosts).
 
-   Si su organización usa [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=es){target=_blank} (AEP) para enviar datos de métricas a [!DNL Target], el entorno de la secuencia de datos de AEP debe coincidir con el entorno en la configuración del informe [!DNL Target].
+   Si su organización usa [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP) para enviar datos de métricas a [!DNL Target], el entorno de la secuencia de datos de AEP debe coincidir con el entorno en la configuración del informe [!DNL Target].
 
    +++
 
