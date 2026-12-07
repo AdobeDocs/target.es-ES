@@ -43,7 +43,7 @@ Analytics for [!DNL Target] (A4T) habilita los informes de [!DNL Adobe Analytics
 
 A menudo, se crea una vista de una prueba para diferentes grupos de usuarios para que les resulte más fácil consultar los resultados de la prueba. En [!DNL Analytics], se puede crear un marcador para guardar la vista actual de un informe, incluidas las métricas, los intervalos de fechas, los segmentos y otros datos.
 
-Para obtener más información, consulte [Administrador de marcadores](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html).
+Para obtener más información, consulte [Administrador de marcadores](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=es).
 
 +++
 
@@ -51,7 +51,7 @@ Para obtener más información, consulte [Administrador de marcadores](https://e
 
 Cuando se utilicen métricas y segmentos especiales con una prueba, considere la posibilidad de crear un grupo de usuarios para el equipo de optimización. Comparta esas métricas y segmentos con el grupo en lugar de con los miembros individuales, para asegurarse de que todos los miembros tengan acceso a los segmentos y las métricas. Solo los administradores pueden compartir contenido con los grupos.
 
-Para obtener más información, vea [Compartir segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) y [Compartir métricas calculadas](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html).
+Para obtener más información, vea [Compartir segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=es) y [Compartir métricas calculadas](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=es).
 
 +++
 
