@@ -53,7 +53,7 @@ Este vídeo incluye información sobre la configuración de audiencias y segment
 * Select el método de asignación de tráfico
 * Asignar tráfico entre distintas experiencias
 
->[!VIDEO](https://video.tv.adobe.com/v/17385)
+>[!VIDEO](https://video.tv.adobe.com/v/3507592?captions=spa)
 
 +++
 

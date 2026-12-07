@@ -89,7 +89,7 @@ Cree la audiencia con el fin de comparar dos atributos del perfil del visitante 
 
 Vea el siguiente vídeo para obtener más información y ver un caso en el que se puede utilizar esta función:
 
->[!VIDEO](https://video.tv.adobe.com/v/23218/)
+>[!VIDEO](https://video.tv.adobe.com/v/328109?captions=spa)
 
 +++
 
