@@ -80,7 +80,7 @@ Documentación de [!DNL Target] en varios formatos: guías paso a paso de la int
 
 ::::landing-cards-container
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=es)
 
 Introducción a Target
 
@@ -90,7 +90,7 @@ Explica los conceptos principales de [!DNL Target].
 :::
 
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=es)
 
 Información sobre la interfaz de usuario de Target
 
@@ -100,7 +100,7 @@ Ayuda a familiarizarse con [!DNL Target] y proporciona vínculos para obtener in
 :::
 
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/vial.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/vial.svg?lang=es)
 
 Actividades
 
@@ -110,7 +110,7 @@ Explica cómo configurar, administrar y realizar controles de calidad de [!DNL T
 :::
 
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg?lang=es)
 
 Experiencias y ofertas
 
@@ -125,7 +125,7 @@ Explica cómo especificar qué contenido se muestra cuando un visitante cumple l
 
 ::::landing-cards-container
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/users.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/users.svg?lang=es)
 
 Audiencias
 
@@ -135,7 +135,7 @@ Explica cómo determinar quién ve el contenido y las experiencias en las activi
 :::
 
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/bullseye.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/bullseye.svg?lang=es)
 
 Recommendations
 
@@ -150,7 +150,7 @@ Explica cómo las actividades de [!DNL Recommendations] muestran automáticament
 
 ::::landing-cards-container
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/chart-line.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/chart-line.svg?lang=es)
 
 Informes
 
@@ -160,7 +160,7 @@ Explica cómo interpretar el rendimiento de las actividades.
 :::
 
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg?lang=es)
 
 Integración con Experience Cloud
 
@@ -175,7 +175,7 @@ Explica cómo integrar [!DNL Target] con otras soluciones de [!DNL Experience Cl
 
 ::::landing-cards-container
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/gear.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/gear.svg?lang=es)
 
 Administración de Target
 
@@ -185,7 +185,7 @@ Explica cómo agregar usuarios y configurar su cuenta de [!DNL Target].
 :::
 
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=es)
 
 Guía para desarrolladores de Adobe Target
 
@@ -195,7 +195,7 @@ Proporciona recursos y guías para los desarrolladores de [!DNL Adobe Target], i
 :::
 
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg?lang=es)
 
 Resolución de problemas de Target
 
@@ -205,7 +205,7 @@ Proporciona vínculos a información de solución de problemas contenida en esta
 :::
 
 :::
-![Icono](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg)
+![Icono](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg?lang=es)
 
 Recursos e información de contacto
 
