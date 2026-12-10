@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
 workflow-type: tm+mt
-source-wordcount: '2805'
-ht-degree: 25%
+source-wordcount: '1996'
+ht-degree: 24%
 ---
 # Fuentes {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Obtenga información sobre cómo las fuentes importan entidades en [!DNL Adobe Target Recommendations], qué tipos de origen están disponibles y cómo crear y supervisar una fuente.
+**En esta página:** Obtenga información sobre cómo las fuentes importan entidades a [!DNL Adobe Target Recommendations], qué tipos de origen están disponibles y cómo crear y probar una fuente.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ La lista **[!UICONTROL Fuentes]** (**[!UICONTROL Recomendaciones]** > **[!UICONT
 | Columna | Descripción |
 |---|---|
 | **Nombre** | Nombre de la fuente especificada durante la creación. Para editar el nombre de una fuente, debe editar la propia fuente. Al guardar la fuente con el nuevo nombre, se actualiza. |
-| **Estado** | [estado](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0) actual de la fuente. |
+| **Estado** | El estado actual de la fuente. Fuentes con problemas para mostrar **[!UICONTROL Error al cargar]** o **[!UICONTROL Importación parcial]**. Select abre la fuente para abrir el cuadro de diálogo de detalles. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **Tipo** | Los tipos incluyen [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) y [Clasificaciones de Analytics](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Elementos** | Muestra el número de elementos que hay en la fuente. |
 | **Programación** | Muestra la programación de actualización de la fuente: **[!UICONTROL Diario]**, **[!UICONTROL Semanal]**, **[!DNL Every 2 Weeks]** o **[!UICONTROL Nunca]**. |
@@ -77,7 +77,7 @@ La lista **[!UICONTROL Fuentes]** (**[!UICONTROL Recomendaciones]** > **[!UICONT
 
 * Haga clic en el icono **[!UICONTROL Personalizar tabla]** ( ![Personalizar tabla](/help/main/assets/icons/ColumnSetting.svg) ) para seleccionar o anular la selección de las columnas que desee mostrar.
 * Haga clic en el icono **[!UICONTROL Información]** ( ![Icono de información](/help/main/assets/icons/InfoOutline.svg) ) para mostrar una tarjeta con la última fecha de carga y la dirección URL de la fuente.
-* Haga clic en el icono **[!UICONTROL Más acciones]** ( ![Más acciones](/help/main/assets/icons/MoreSmallList.svg) ) para obtener acceso a las siguientes acciones: **[!UICONTROL Desactivar]**, **[!DNL Edit]**, **[!UICONTROL Copiar]** y **[!UICONTROL Eliminar]**.
+* Haga clic en el icono **[!UICONTROL Más acciones]** ( ![Más acciones](/help/main/assets/icons/MoreSmallList.svg) ) para obtener acceso a las siguientes acciones: **[!UICONTROL Desactivar]**, **[!DNL Edit]**, **[!UICONTROL Ver historial de carga]**, **[!UICONTROL Copiar]** y **[!UICONTROL Eliminar]**.
 
 ## Tipos de Source {#source-types}
 
@@ -297,6 +297,14 @@ El origen determina dónde [!DNL Recommendations] recupera los datos de entidad 
 
 1. (Condicional) Si seleccionó **[!UICONTROL Clasificaciones de Analytics]**, elija el grupo de informes en la lista desplegable.
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. Haga clic en la flecha **[!UICONTROL Siguiente]** para mostrar las opciones de **[!UICONTROL Programar]** y seleccione una opción de actualización:
 
    * **[!UICONTROL Diario]**
@@ -320,74 +328,13 @@ El origen determina dónde [!DNL Recommendations] recupera los datos de entidad 
 
 1. Haga clic en **[!UICONTROL Guardar]**.
 
-Después de crear o editar una fuente, esta se ejecuta inmediatamente y luego se actualiza según la configuración. La fuente debe sincronizarse, procesarse e indexarse antes de que sus datos estén disponibles. El procesamiento continúa aunque cierre [!DNL Target] y puede seguir el progreso de la lista **[!UICONTROL Fuentes]** con el [estado de la fuente](/help/main/c-recommendations/c-products/feeds.md#status).
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 Durante la indexación, los productos y los encabezados de fuente aparecen antes de los valores individuales, por lo que ya puede buscar productos y crear colecciones, exclusiones, diseños y actividades.
 
 El estado &quot;Correcto&quot; significa que el archivo se encontró y analizó correctamente. Sus datos solo están disponibles después de la indexación, lo que tarda más en archivos más grandes. Un error puede deberse a una dirección URL o información de FTP incorrecta, a la falta de un archivo o a un error de análisis.
-
-## Estados e indicadores de fuente {#concept_E475986720D1400999868B3DFD14A7A0}
-
-En esta sección se describen los posibles estados de las fuentes y sus indicadores.
-
-### Estados de fuente {#status}
-
-Estos son los posibles estados de una fuente:
-
-| Estado | Descripción |
-|--- |--- |
-| **[!UICONTROL Sincronizando]** | Los detalles de configuración de fuente se están guardando en [!DNL Target]. |
-| **[!UICONTROL Error de sincronización]** | No se pudieron guardar los detalles de configuración de fuente en [!DNL Target]. Inténtelo de nuevo. |
-| **[!UICONTROL Sin ejecución de fuente]** | Ha creado una fuente, pero no se ha programado (la frecuencia se establece en Nunca). |
-| Programado para *fecha y hora* | La fuente no se ha ejecutado, pero está programada para ejecutarse en la fecha y la hora establecidas. |
-| **[!UICONTROL Esperando la descarga]** | [!DNL Target] se está preparando para descargar el archivo de fuente. |
-| **[!UICONTROL Descargando archivo de fuente]** | [!DNL Target] está descargando el archivo de fuente. |
-| **[!UICONTROL Importando elementos]** | [!DNL Target] está importando elementos del archivo de fuente. |
-| Fuente importada correctamente a las *horas* | [!DNL Target] ha importado el archivo de fuente en su sistema de entrega de contenido. Se han realizado cambios en los atributos del elemento en el sistema de entrega de contenido, y estos se reflejarán próximamente en las recomendaciones enviadas. Si no ve los cambios esperados, vuelva a intentarlo y actualice la página que contiene recomendaciones.<br>Notas:<ul><li>Si los cambios realizados en los atributos de un elemento resultan en la exclusión de un elemento de las recomendaciones, la exclusión se refleja inmediatamente. Si se agrega un elemento nuevo o los cambios en los atributos hacen que el elemento *ya no se excluya* de las recomendaciones, esto no se reflejará hasta la siguiente actualización del algoritmo, que se producirá en un plazo de 24 horas.</li><li>Cuando se muestra este estado, es posible que las actualizaciones aún no se reflejen en la interfaz de usuario de **[!UICONTROL Catalog Search]**. Aparece un estado separado en **[!UICONTROL Búsqueda en el catálogo]** que indica la última vez que se actualizó el catálogo en el que se puede buscar.</li></ul> |
-| Error de importación parcial | No se han cargado todas las filas del archivo de fuente. Ver [Error de importación parcial](#partial-import-failed). |
-| **[!UICONTROL No se pudo indexar]** | Se ha producido un error en la operación de indexación. Inténtelo de nuevo. |
-| **[!UICONTROL Servidor No Encontrado]** | Las ubicaciones de FTP, SFTP o URL no son válidas o no se puede acceder a ellas. |
-
-#### Error de importación parcial {#partial-import-failed}
-
-Anteriormente, cuando no se cargaban todas las filas, la fuente se marcaba como correcta. Esto daba la falsa impresión de que todas las filas se habían cargado. El mensaje ahora indica lo que ha sucedido: la fuente se marca como importación parcial fallida en lugar de correcta.
-
-El siguiente escenario muestra por qué se puede producir una importación parcial de fuentes:
-
-* Ha cargado un archivo de fuente para el entorno de producción; por ejemplo, 100 filas.
-* Se ejecutó la fuente, se cargaron 80 de esas filas y se perdieron 20 debido a un formato incorrecto, a que el campo superaba los caracteres, etc.
-* La fuente se marcó como correcta en la interfaz de usuario, lo que da la impresión de que se han cargado las 100 filas.
-* Está esperando algunos de esos 20 productos en el envío de una actividad, pero no está ocurriendo.
-* La fuente que ha cargado contiene los detalles del producto para los productos en cuestión, pero no los ve en el back-end cuando realiza una consulta a través de la API de entidad, lo que muestra que no están en el back-end.
-
-Para actualizar una fuente (por ejemplo, si quiere hacer cambios en la configuración o el archivo de la fuente), ábrala, aplique los cambios y haga clic en **[!UICONTROL Guardar]**. Las entidades cargadas caducan al cabo de 61 días. Consulte la nota en [Resumen de fuentes](#concept_D1E9C7347C5D4583AA69B02E79607890) para ver la frecuencia de carga.
-
-### Indicadores de estado de fuente {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-En la columna **[!UICONTROL Estado]** se muestran los siguientes indicadores de estado de fuente:
-
-| Indicador de estado | Descripción |
-|--- |--- |
-| Indicador de estado verde | Cuando una fuente termina de indexarse correctamente, aparece un punto de estado verde que indica que la fuente tiene un estado correcto. |
-| Indicador de estado amarillo | Cuando una fuente o índice de fuente tiene un retraso de un 25 % de la frecuencia de la fuente, se muestra un punto de estado amarillo. Por ejemplo, el punto amarillo aparece en una fuente configurada para ejecutarse a diario si el índice no se ha completado pasadas seis horas de la hora programada. Nota: Una vez que el estado de la fuente es &quot;Esperando a la cola de índice&quot;, los valores recién actualizados ya están disponibles para su publicación y el procesamiento de criterios. |
-| Indicador de estado blanco | Cuando una fuente no está programada, un punto de estado blanco indica que aún no se ha ejecutado. |
-| Indicador de estado rojo | Si la fuente no puede cargar datos en el servidor, se muestra un indicador de estado rojo. |
-
-Veamos los siguientes ejemplos:
-
-**Ejemplo 1:**
-
-* Día uno: procesos diarios de alimentación a las 9:00 a.m. PST.
-* Día dos: son las 3:30 p.m. y la fuente no ha funcionado desde ayer a las 9:00 a.m.
-
-El estado tendría que ser amarillo, ya que el índice se debe de haber ejecutado, más o menos, hace 6 horas y media. 6,5 horas + 24 es un 127 % del plazo de la fuente.
-
-**Ejemplo 2:**
-
-* 1 de enero: procesos mensuales de alimentación a las 9:00 a.m. PST.
-* 3 de febrero: son las 10:00 a.m. y la fuente no ha funcionado durante un mes, un día y una hora atrás.
-
-El estado tendría que ser amarillo, ya que el índice se debe de haber ejecutado, más o menos, hace un día y una hora. Aunque esto es solo [31 + (1/25)]/30 = 1,03 % de la configuración de frecuencia, se ha superado el retraso máximo de un día.
 
 ## Vídeos de formación
 

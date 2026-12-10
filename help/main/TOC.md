@@ -3,10 +3,10 @@ user-guide-title: Guía para profesionales de Adobe Target Business
 breadcrumb-title: Guía de Target
 user-guide-description: Descubra cómo personalizar las experiencias de los clientes en sitios web, aplicaciones y canales sociales para aumentar los ingresos.
 feature-set: Target
-source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
+source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
 workflow-type: tm+mt
-source-wordcount: '1321'
-ht-degree: 70%
+source-wordcount: '1328'
+ht-degree: 69%
 ---
 
 # Guía para profesionales de Adobe Target Business {#using}
@@ -289,7 +289,9 @@ ht-degree: 70%
     + [Introducción a las entidades](c-recommendations/c-products/products.md)
     + [Atributos de entidad](c-recommendations/c-products/entity-attributes.md)
     + [Atributos de entidad personalizados](c-recommendations/c-products/custom-entity-attributes.md)
-    + [Fuentes](c-recommendations/c-products/feeds.md)
+    + Fuentes {#feeds}
+      + [Crear fuentes](c-recommendations/c-products/feeds.md)
+      + {hide-from-toc}[Estados de fuentes y errores de carga](c-recommendations/c-products/feed-statuses.md)
     + [Búsqueda en el catálogo](c-recommendations/c-products/catalog-search.md)
     + [Colecciones](c-recommendations/c-products/collections.md)
     + [Exclusiones](c-recommendations/c-products/exclusions.md)

@@ -4,7 +4,7 @@ description: Vea una lista de funciones, mejoras y correcciones incluidas en ver
 title: ¿Qué funciones se incluyen en las versiones anteriores de 2025?
 feature: Release Notes
 TQID: 'https://experienceleague.adobe.com/cjheajZKokzwCNspfQckh6PHh5ecetdj7vZrrq9IqXw'
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 1473fbcce7782f67fadaf6190ad39cfbce3e60d7
 workflow-type: tm+mt
 source-wordcount: '25402'
 ht-degree: 5%
@@ -701,7 +701,7 @@ Esta versión incluye las siguientes mejoras y correcciones:
 * Se ha corregido un problema por el cual las modificaciones realizadas en las experiencias dentro del [!UICONTROL Compositor de experiencias visuales] no eran visibles o aparecían de forma incoherente en la interfaz de usuario. (TGT-TGT-53381)
 * Se ha corregido un problema en el VEC actualizado en el cual la sección [!UICONTROL Administrar contenido] no mostraba texto alternativo para las miniaturas de experiencias. Este problema dificultaba a los usuarios la identificación de documentos, especialmente cuando los nombres de archivo eran largos o estaban truncados. (TGT-52291)
 * Se corrigió un error en el cual los clientes encontraban errores de validación incorrectos al configurar las reglas [!UICONTROL envío de página] en las actividades VEC. En concreto, operadores como &quot;es igual a cualquiera de&quot; y &quot;no es igual a ninguno de&quot; activaron &quot;Entrada no válida para el tipo de operador&quot; al introducir valores de texto, aunque se debería admitir texto. (TGT-52629)
-* Se han corregido varios problemas que provocaban un comportamiento incoherente en el panel [!UICONTROL Modificaciones] de la interfaz de usuario actualizada al seleccionar ofertas con el botón &quot;Seleccionar una oferta&quot;. En lugar de reemplazar la oferta existente, la interfaz de usuario agregó un duplicado e intentó interactuar con cualquiera de las ofertas, lo que resultó en errores de consola como `selectorNotFound`. Además, algunas ofertas no muestran el botón &quot;Seleccionar una oferta&quot;, que solo muestra propiedades editables. (TGT-53321)
+* Se han corregido varios problemas que provocaban un comportamiento incoherente en el panel [!UICONTROL Modificaciones] de la interfaz de usuario actualizada al seleccionar ofertas con el botón &quot;Select una oferta&quot;. En lugar de reemplazar la oferta existente, la interfaz de usuario agregó un duplicado e intentó interactuar con cualquiera de las ofertas, lo que resultó en errores de consola como `selectorNotFound`. Además, algunas ofertas no muestran el botón &quot;Select una oferta&quot;, que solo muestra propiedades editables. (TGT-53321)
 * Se ha corregido un problema en la interfaz de usuario actualizada de [!DNL Target] por el cual los cambios de código de HTML realizados durante la configuración de la actividad no persistían en las páginas de variación, aunque se guardaban correctamente para los grupos de control. A pesar de varios intentos y de volver a crear pruebas sin agrupaciones de páginas, las páginas de variación no conservaban las modificaciones, lo que afectaba a la entrega de contenido y a la validación del control de calidad. (TGT-53436)
 * Se ha corregido un problema en el VEC actualizado en el cual el operador &quot;es igual a cualquiera de&quot; en las reglas de entrega de página no acepta valores de entrada. Al configurar los parámetros del cliente en todos los mboxes, seleccionar este operador daba como resultado un error de &quot;Entrada no válida&quot;, lo que impedía la creación de reglas. (TGT-52623)
 
@@ -1053,7 +1053,7 @@ Debido a problemas identificados recientemente, relacionados principalmente con 
 
 +++Ver detalles
 
-* Se agregó una nueva fuente [!DNL Recommendations] [status](/help/main/c-recommendations/c-products/feeds.md#status): [!UICONTROL Error de importación parcial]. (KB-2215)
+* Se agregó una nueva fuente [!DNL Recommendations] [status](/help/main/c-recommendations/c-products/feed-statuses.md#status): [!UICONTROL Error de importación parcial]. (KB-2215)
 * Se corrigió un problema que afectaba el flujo de trabajo de creación de actividad al agregar [!DNL Recommendations] con [!UICONTROL promociones]. Cuando los usuarios seleccionaron &quot;[!UICONTROL Promocionar por atributo]&quot; y agregaron una regla de filtrado (por ejemplo, [!UICONTROL Coincidencia de parámetros]), el tipo de regla y los valores de operando seleccionados no se conservaron después de guardar y reeditar la actividad. Al volver a abrir, el tipo de regla de filtrado cambiaba inesperadamente y faltaban los valores de operando. (TGT-53059)
 * Se ha corregido un problema en la interfaz de usuario de [!DNL Recommendations] por el cual cualquier promoción creada con una sola regla se interpretaba y mostraba de forma incorrecta como un tipo de promoción &quot;Lista de elementos&quot;, independientemente de la lógica de la regla. (TGT-53063)
 * Se ha corregido un problema que se producía al usar la interfaz de usuario [!UICONTROL Información general]actualizada, el botón &quot;[!UICONTROL Descargar datos de Recommendations]&quot; que faltaba para las actividades de [!UICONTROL Segmentación de experiencias] (XT) que incluyen [!DNL Recommendations]. (TGT-52730 y TGT-52756)
@@ -1573,7 +1573,7 @@ Para mejorar la experiencia de usuario de [!DNL Adobe Target] usuarios, esta ver
 
 Con el último sistema de diseño de [!DNL Adobe Spectrum], esta actualización estandariza los patrones de diseño incoherentes e introduce nuevas mejoras, entre las que se incluyen las siguientes:
 
-* **Administración de ofertas en lotes**: Seleccione y elimine o mueva varias ofertas simultáneamente.
+* **Administración de ofertas en lotes**: Select y eliminar o mover varias ofertas simultáneamente.
 
 * **[!UICONTROL Editor de código] actualizaciones**: editores HTML y JSON actualizados con resaltado de sintaxis y numeración de líneas.
 
