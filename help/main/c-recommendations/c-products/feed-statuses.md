@@ -2,7 +2,7 @@
 keywords: fuente de recommendations;estado de la fuente;error de carga;probar conexión;solución de problemas
 description: Obtenga información sobre cómo leer el estado de una fuente, comprender los errores de carga y corregir errores comunes de fuentes en [!DNL Adobe Target] [!DNL Recommendations].
 title: Estados de fuentes y errores de carga en [!DNL Target Recommendations]
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
