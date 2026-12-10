@@ -2,7 +2,7 @@
 keywords: fuente de recommendations;fuente;SAINT;ftp;sftp;csv;clasificaciones;clasificaciones de analytics
 description: Descubra cómo las fuentes importan entidades en [!DNL Adobe Target] [!DNL Recommendations] mediante archivos CSV, el formato de fuente [!DNL Google Product Search] y [!DNL Analytics] clasificaciones de productos.
 title: ¿Cómo utilizo [!UICONTROL Fuentes] en [!DNL Target Recommendations]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=es#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte qué se incluye en Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
-source-wordcount: '1996'
-ht-degree: 24%
+source-wordcount: '2141'
+ht-degree: 23%
 ---
 # Fuentes {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Obtenga información sobre cómo las fuentes importan entidades a [!DNL Adobe Target Recommendations], qué tipos de origen están disponibles y cómo crear y probar una fuente.
+**En esta página:** Obtenga información sobre cómo las fuentes importan entidades en [!DNL Adobe Target Recommendations], qué tipos de origen están disponibles y cómo crear, probar y diagnosticar o solucionar problemas de las fuentes.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ La lista **[!UICONTROL Fuentes]** (**[!UICONTROL Recomendaciones]** > **[!UICONT
 | Columna | Descripción |
 |---|---|
 | **Nombre** | Nombre de la fuente especificada durante la creación. Para editar el nombre de una fuente, debe editar la propia fuente. Al guardar la fuente con el nuevo nombre, se actualiza. |
-| **Estado** | El estado actual de la fuente. Fuentes con problemas para mostrar **[!UICONTROL Error al cargar]** o **[!UICONTROL Importación parcial]**. Select abre la fuente para abrir el cuadro de diálogo de detalles. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **Estado** | [estado](/help/main/c-recommendations/c-products/feed-statuses.md) actual de la fuente. Fuentes con problemas para mostrar **[!UICONTROL Error al cargar]** o **[!UICONTROL Importación parcial]**. Select abre la fuente para abrir el cuadro de diálogo de detalles. Ver [Descubra por qué ha fallado una fuente](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors). |
 | **Tipo** | Los tipos incluyen [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) y [Clasificaciones de Analytics](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Elementos** | Muestra el número de elementos que hay en la fuente. |
 | **Programación** | Muestra la programación de actualización de la fuente: **[!UICONTROL Diario]**, **[!UICONTROL Semanal]**, **[!DNL Every 2 Weeks]** o **[!UICONTROL Nunca]**. |
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics] clasificaciones de productos {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-La clasificación de producto [!DNL Adobe Analytics] es la única clasificación disponible para Recommendations. Para obtener más información acerca de este archivo de clasificación, vea [Acerca de las clasificaciones](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=es). Es posible que su implementación actual de no incluya toda la información que necesita en Recommendations. Por lo tanto, si desea agregar información a su archivo de clasificaciones, consulte esta guía del usuario.
+La clasificación de producto [!DNL Adobe Analytics] es la única clasificación disponible para Recommendations. Para obtener más información acerca de este archivo de clasificación, vea [Acerca de las clasificaciones](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html). Es posible que su implementación actual de no incluya toda la información que necesita en Recommendations. Por lo tanto, si desea agregar información a su archivo de clasificaciones, consulte esta guía del usuario.
 
 >[!IMPORTANT]
 >
@@ -297,13 +297,11 @@ El origen determina dónde [!DNL Recommendations] recupera los datos de entidad 
 
 1. (Condicional) Si seleccionó **[!UICONTROL Clasificaciones de Analytics]**, elija el grupo de informes en la lista desplegable.
 
-<!--
-1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+1. Pruebe la conexión con la fuente. De manera predeterminada, [!DNL Target] prueba la conexión con su fuente a través de una dirección URL, FTP o SFTP antes de que pueda continuar. Si la configuración de la fuente no es válida, no puede ir al siguiente paso, lo que impide crear una fuente errónea. También puede hacer clic en **[!UICONTROL Probar conexión]** para ejecutar la prueba usted mismo.
 
-    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+   Tenga en cuenta que la prueba no guarda la fuente, por lo que puede buscar y corregir problemas con la dirección URL o las credenciales antes de que la fuente empiece a fallar.
 
-    ![Create Feed page](../assets/feeds_9.png)
--->
+   ![Crear página de fuente](../assets/feeds_9.png)
 
 1. Haga clic en la flecha **[!UICONTROL Siguiente]** para mostrar las opciones de **[!UICONTROL Programar]** y seleccione una opción de actualización:
 
@@ -328,9 +326,7 @@ El origen determina dónde [!DNL Recommendations] recupera los datos de entidad 
 
 1. Haga clic en **[!UICONTROL Guardar]**.
 
-<!--
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
--->
+Después de crear o editar una fuente, esta se ejecuta inmediatamente y luego se actualiza según la configuración. La fuente debe sincronizarse, procesarse e indexarse antes de que sus datos estén disponibles. El procesamiento continúa aunque cierre [!DNL Target] y puede seguir el progreso de la lista **[!UICONTROL Fuentes]** con el [estado de la fuente](/help/main/c-recommendations/c-products/feed-statuses.md#status).
 
 Durante la indexación, los productos y los encabezados de fuente aparecen antes de los valores individuales, por lo que ya puede buscar productos y crear colecciones, exclusiones, diseños y actividades.
 
@@ -347,7 +343,7 @@ Este vídeo contiene la información siguiente:
 * Explicación del objetivo de las fuentes
 * Explicación del valor de las fuentes
 
->[!VIDEO](https://video.tv.adobe.com/v/33945?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/27695)
 
 +++
 
@@ -358,7 +354,7 @@ Este vídeo contiene la información siguiente:
 * Configuración de una fuente
 * Qué tipo de fuente utilizar
 
->[!VIDEO](https://video.tv.adobe.com/v/33944?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/27696)
 
 +++
 
