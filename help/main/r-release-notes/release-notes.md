@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1231'
+ht-degree: 13%
 ---
 # [!DNL Target] Notas de la versión (actuales)
 
@@ -40,7 +40,81 @@ Explore las últimas funciones, mejoras y correcciones de [!DNL Adobe Target]. E
 
 Los números de problema, como TGT-12345, son para uso interno de [!DNL Adobe].
 
-## [!DNL Target Standard/Premium] 26.12.1 (10 de diciembre de 2026)
+## [!DNL Target Standard/Premium] 26.12.2 (11 de diciembre de 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Prioridades procesables agregadas al menú Actividades</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>La nueva página <strong>Prioridades procesables</strong> centraliza las situaciones en su cuenta de [!DNL Target] que requieren una decisión o una acción, lo que elimina la necesidad de revisar cada actividad individualmente. [!DNL Target] analiza a diario los datos de su cuenta y muestra cada situación detectada como una tarjeta que la describe y recomienda el siguiente paso.</p>
+<ul>
+<li>La pestaña <strong>Necesita atención</strong> identifica las pruebas en vivo que están listas para una decisión, que son tendencia a un ganador o que es poco probable que produzcan un resultado concluyente.</li>
+<li>La pestaña <strong>Candidatos de prueba</strong> identifica las ubicaciones de alto tráfico que no usa ninguna actividad y las funcionalidades de personalización que aún no usa su cuenta.</li>
+<li>La ficha <strong>Limpieza</strong> enumera las audiencias guardadas que ya no se modifican ni utilizan, de modo que pueda reutilizarlas o eliminarlas.</li>
+<li>Desde las tarjetas, puede diagnosticar una prueba, diseñar una prueba o revisar las audiencias que no se usen con [!DNL Coworker].</li>
+</ul>
+<p>Para acceder a esta página, seleccione <strong>Actividades</strong> &gt; <strong>Prioridades procesables</strong>.</p>
+<p>Para obtener más información, consulte <a href="../c-activities/actionable-priorities.md">Página de prioridades procesables</a>.</p>
+<p>Referencia de problema: TGT-56868</p>
+<img src="../r-release-notes/assets/actionable.gif">
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th><strong>Recomendaciones agregadas al titular de AI Insights</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>El titular de <strong>Estado de la actividad</strong> en la ficha <strong>Información de IA</strong> de las actividades A/B manuales aptas ahora muestra el estado de la actividad, las recomendaciones y las advertencias para ayudarle a decidir qué hacer a continuación. </p>
+<p>El consejo es meramente informativo. [!DNL Target] no detiene una actividad ni implementa una experiencia automáticamente.</p>
+<p>Para obtener más información, consulte <a href="../c-activities/ai-insights.md">Página de información de IA</a>.</p>
+<img src="../r-release-notes/assets/activity-status-banner.png">
+<p>Referencia de problema: TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th><strong>Prueba de conexión y carga de mensajes de error añadidos a las fuentes de Recommendations</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] ahora proporciona comentarios más detallados sobre [!DNL Recommendations] cargas de fuentes. Cuando una carga falla o solo se importa parcialmente, la interfaz de usuario de [!DNL Target] indica la causa del problema y el paso siguiente recomendado, que le ayuda a resolver los problemas de las fuentes antes de que afecten a las recomendaciones.</p>
+<ul>
+<li>Un botón <strong>Probar conexión</strong> comprueba que [!DNL Target] puede llegar a la fuente antes de guardarla.</li>
+<li>Los detalles de la fuente muestran el último intento de carga, los elementos fallidos de una importación parcial con el motivo de cada error y el historial de carga de la fuente.</li>
+<li>Si su organización tiene acceso a [!DNL Coworker], <strong>Solicitar ayuda a un compañero</strong> le ayudará a solucionar el error.</li>
+</ul>
+<p>Para obtener más información, consulte <a href="../c-recommendations/c-products/feed-statuses.md#upload-errors">Averiguar por qué falló una fuente</a>.</p>
+<p>Referencia de problema: TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| Área | Cambio | Problema |
+|---|---|---|
+| [!UICONTROL Informes] | **Los segmentos se superponen en el panel lateral de los informes de segmentos automatizados**<br> Se ha corregido un problema por el que los detalles del segmento en el panel lateral del informe de segmentos automatizados se superponían, lo que los hacía ilegibles. | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1 (3 de diciembre de 2026)
 
 <table>
 <thead>
