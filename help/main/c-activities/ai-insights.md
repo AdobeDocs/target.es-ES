@@ -6,10 +6,10 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 35%
+source-wordcount: '881'
+ht-degree: 31%
 ---
 # Información de IA {#ai-insights}
 
@@ -26,6 +26,16 @@ ht-degree: 35%
 >La sección **[!UICONTROL Información de IA]** solo está disponible para las actividades de **[!UICONTROL Prueba A/B]** con asignación de tráfico **[!UICONTROL Manual]**.
 
 El menú **[!UICONTROL Información de IA]** de su **[!UICONTROL Información general de actividad]** le proporciona acceso a información y oportunidades de optimización. Utilice esta pestaña para revisar las lecciones aprendidas durante los experimentos, comparar tratamientos e identificar cambios que puedan mejorar las tasas de conversión.
+
+El titular **[!UICONTROL Estado de actividad]** de la ficha **[!UICONTROL Información de IA]** muestra el estado de la actividad, las recomendaciones y las advertencias para ayudarle a decidir el siguiente paso:
+
+* **Estado**: La relevancia estadística, la experiencia inicial y el tiempo estimado hasta la relevancia.
+* **[!UICONTROL Recomendación]**: el paso siguiente sugerido, por ejemplo detener la actividad e implementar la experiencia ganadora, o detener una actividad que probablemente no alcance importancia.
+* **Advertencias**: Problemas como la falta de vistas o resultados, la lentitud del tráfico o el alza negativa alta.
+
+Las recomendaciones son solo informativas. [!DNL Target] no detiene una actividad ni implementa una experiencia automáticamente.
+
+![](assets/ai-insights-activity-status.png)
 
 ## Configuración de los datos y oportunidades de la IA
 
@@ -75,7 +85,7 @@ La métrica principal se extrae automáticamente de la configuración de creaci�
 
 1. Abra su actividad en [!DNL Adobe Target].
 
-1. Seleccione el menú **[!UICONTROL Información de IA]** para abrir el panel de configuración.
+1. Select usa el menú **[!UICONTROL Información de IA]** para abrir el panel de configuración.
 
 1. Haga clic en ![](assets/do-not-localize/Smock_Edit_18_N.svg) para crear una hipótesis para su experimento.
 
@@ -92,7 +102,7 @@ La métrica principal se extrae automáticamente de la configuración de creaci�
 
    ![](assets/ai-insights-1.png)
 
-1. Seleccione **[!UICONTROL Cargar imagen]** para cargar una captura de pantalla preferida de los archivos locales para cada experiencia.
+1. Select **[!UICONTROL Cargue la imagen]** para cargar una captura de pantalla preferida de sus archivos locales para cada experiencia.
 
    ![](assets/ai-insights-2.png)
 
@@ -134,7 +144,7 @@ El panel **[!UICONTROL Oportunidades]** muestra recomendaciones generadas por IA
 
    ![](assets/ai-insights-5.png)
 
-1. Seleccione una oportunidad para abrir la ventana Detalles de la oportunidad, que describe una experiencia o variación específica. Esta vista incluye:
+1. Select ofrece la oportunidad de abrir la ventana Detalles de la oportunidad, que describe una experiencia o variación específica. Esta vista incluye:
 
    * La imagen de la experiencia actual utilizada para generar la oportunidad.
 
