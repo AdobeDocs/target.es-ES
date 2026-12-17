@@ -3,10 +3,10 @@ user-guide-title: Guía para profesionales de Adobe Target Business
 breadcrumb-title: Guía de Target
 user-guide-description: Descubra cómo personalizar las experiencias de los clientes en sitios web, aplicaciones y canales sociales para aumentar los ingresos.
 feature-set: Target
-source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
+source-git-commit: 4aa71bce89324a399e57298fc8362a3792ba1fb2
 workflow-type: tm+mt
-source-wordcount: '1330'
-ht-degree: 69%
+source-wordcount: '1348'
+ht-degree: 68%
 ---
 
 # Guía para profesionales de Adobe Target Business {#using}
@@ -33,7 +33,11 @@ ht-degree: 69%
     + [Glosario](c-intro/glossary.md)
   + Introducción {#get-started}
     + [Acceder a Target desde Adobe Experience Cloud](c-intro/target-access-from-mac.md)
-    + [Aptitudes de compañero para Adobe Target](c-intro/coworker-skills.md)
+    + Coworker {#coworker}
+      + [Uso de compañeros de trabajo en Adobe Target](c-intro/coworker-skills.md)
+      + {hide-from-toc}[Usar compañero de trabajo en Adobe Target](c-intro/coworker-skills-gs.md)
+      + {hide-from-toc}[Colaborador de Adobe Target](c-intro/coworker-target-plugin-skills.md)
+      + {hide-from-toc}[Colaborador para la optimización de experiencias](c-intro/coworker-experience-optimization-skills.md)
     + Kit de bienvenida de Adobe Target {#welcome}
       + [Introducción al kit de bienvenida de Target](/help/main/c-intro/target-welcome-kit.md)
       + [Capítulo 1: Introducción](/help/main/c-intro/target-welcome-kit-1.md)
@@ -323,6 +327,7 @@ ht-degree: 69%
     + [Configuración de actividades de Recommendations](c-recommendations/t-create-recs-activity/recs-activity-settings.md)
     + {hide-from-toc}[Vista previa e inicio de su actividad de Recommendations](/help/main/c-recommendations/t-create-recs-activity/previewing-and-launching-your-recommendations-activity.md)
   + [Recomendaciones como oferta](c-recommendations/recommendations-as-an-offer.md)
+  + {hide-from-toc}[Ofrecer recomendaciones específicas del mercado](c-recommendations/deliver-market-specific-recommendations.md)
   + Preguntas más frecuentes {#recommendations-faq}
     + [Preguntas más frecuentes de Recommendations](c-recommendations/c-recommendations-faq/recommendations-faq.md)
     + [Integrar Recommendations con el correo electrónico](c-recommendations/c-recommendations-faq/integrating-recs-email.md)
@@ -334,4 +339,4 @@ ht-degree: 69%
   + [Límites](r-troubleshooting-target/target-limits.md)
 + API de Target {#apis}
   + [Introducción a los SDK y las API de Adobe Target](/help/main/api/api-overview.md)
-+ [Recursos e información de contacto &#x200B;](cmp-resources-and-contact-information.md)
++ [Recursos e información de contacto ](cmp-resources-and-contact-information.md)
