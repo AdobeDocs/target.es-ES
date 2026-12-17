@@ -5,9 +5,9 @@ title: Prioridades procesables
 feature: Activities
 role: User
 level: Beginner
-source-git-commit: 91c48fd0d121dae107bf3e278118363cfc9be304
+source-git-commit: 1380dfccf4f09fe66e5ff00072d43a6cc24cf69f
 workflow-type: tm+mt
-source-wordcount: '1801'
+source-wordcount: '1803'
 ht-degree: 0%
 ---
 # Prioridades procesables {#actionable-priorities}
@@ -43,7 +43,8 @@ Las señales de esta pestaña se aplican únicamente a las siguientes pruebas A/
 * Las pruebas A/B manuales que están activas y que se activaron por primera vez hace al menos 14 días y que no tienen fecha de finalización ni fecha de finalización futura.
 * Pruebas que utilizan el método estadístico estándar [!DNL Target]. Se excluyen las pruebas que utilizan informes bayesianos.
 * Pruebas con una métrica de objetivo de conversión o ingresos.
-* Las pruebas que usan [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) como fuente de informes se evalúan en los datos de [!DNL Analytics]. Se excluyen las pruebas que usan [!DNL Customer Journey Analytics] como origen de informes.
+* Las pruebas que usan [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) como fuente de informes se evalúan en los datos de [!DNL Analytics].
+* Las pruebas que usan [[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md) como origen de informes se evalúan en [!DNL Customer Journey Analytics] datos.
 
 Una experiencia se compara con el control solo cuando ha recibido al menos 1000 visitantes.
 
