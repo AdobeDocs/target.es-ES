@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 9278d86974eaa7ae441b4a2f8da62d22f93f1e39
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -51,7 +51,7 @@ Los distintos algoritmos se adaptan a diferentes tipos de páginas. Las seccione
 
 ## Basado en el carro {#cart-based}
 
-El tipo de algoritmo **[!UICONTROL Basado en el carro de compras]** recomienda artículos en función del contenido del carro de compras actual del visitante. Las claves de recomendación se proporcionan como valores separados por comas en el [parámetro de mbox `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=es){target=_blank}. Solo se tienen en cuenta los 10 primeros valores.
+El tipo de algoritmo **[!UICONTROL Basado en el carro de compras]** recomienda artículos en función del contenido del carro de compras actual del visitante. Las claves de recomendación se proporcionan como valores separados por comas en el [parámetro de mbox `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}. Solo se tienen en cuenta los 10 primeros valores.
 
 La lógica de recomendación basada en el carro de compras es similar al algoritmo basado en usuarios de &quot;**[!UICONTROL Recomendado para ti]**&quot; y a las &quot;**[!UICONTROL Personas que vieron esto, compraron aquello]**&quot; y &quot;**[!UICONTROL Personas que compraron esto, compraron aquello]**&quot;.
 
@@ -123,20 +123,26 @@ Por ejemplo, ver la categoría A y luego la categoría B en una sesión resulta 
 >title="Atributo del perfil"
 >abstract="Puede crear un atributo de perfil mediante los scripts de perfil. Una vez creado y activado un script de perfil, su atributo de perfil correspondiente se puede utilizar con este algoritmo."
 
-**[!UICONTROL Los más visitados por atributo de perfil]** y **[!UICONTROL los más vendidos por atributo de perfil]** dependen de un script de perfil para rellenar el atributo. El nombre del script debe comenzar con el prefijo `recsAttribute` para que [!DNL Target] lo almacene como `user.recsAttribute<Name>`. Se puede escribir una secuencia de comandos para cualquier característica del visitante que sea relevante para el caso de uso. Para obtener más información acerca de cómo establecer atributos de perfil con scripts de perfil, vea [Parámetros de perfil](https://experienceleague.adobe.com/es/docs/target/using/audiences/visitor-profiles/profile-parameters).
+**[!UICONTROL Los más visitados por atributo de perfil]** y **[!UICONTROL los más vendidos por atributo de perfil]** dependen de un script de perfil para rellenar el atributo. El nombre del script debe comenzar con el prefijo `recsAttribute` para que [!DNL Target] lo almacene como `user.recsAttribute<Name>`. Se puede escribir una secuencia de comandos para cualquier característica del visitante que sea relevante para el caso de uso. Para obtener más información acerca de cómo establecer atributos de perfil con scripts de perfil, vea [Parámetros de perfil](https://experienceleague.adobe.com/en/docs/target/using/audiences/visitor-profiles/profile-parameters).
 
 Por ejemplo, el siguiente script, denominado `recsAttributeRegion`, basa las recomendaciones en la región del visitante:
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 Del mismo modo, el siguiente script, denominado `recsAttributeLoyaltyTier`, basa las recomendaciones en el nivel de lealtad del visitante:
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 Una vez que el script se haya creado y activado, la entrada **[!UICONTROL Region]** o **[!UICONTROL Loyalty Tier]** correspondiente estará disponible en el menú desplegable de atributos de perfil de la ventana Crear criterios. El prefijo `recsAttribute` en sí no se muestra en la lista desplegable.
@@ -218,19 +224,19 @@ Las siguientes claves de recomendación están disponibles en la lista desplegab
 
 Las recomendaciones pueden basarse en el valor de un atributo de perfil personalizado. Por ejemplo, las películas recomendadas se pueden mostrar en función de la película que agregó un visitante recientemente a la cola.
 
-1. Seleccione el atributo de perfil personalizado de la lista desplegable **[!UICONTROL Clave de recomendación]** (por ejemplo, &quot;**[!UICONTROL Última visualización agregada a la lista de observación]**&quot;).
+1. Select cambió el atributo de perfil personalizado de la lista desplegable **[!UICONTROL Clave de recomendación]** (por ejemplo, &quot;**[!UICONTROL Última visualización agregada a la lista de observación]**&quot;).
 
-1. Seleccione la **[!UICONTROL Lógica de recomendación]** (por ejemplo, &quot;**[!UICONTROL Personas que vieron esto, Vieron aquello]**&quot;).
+1. Select **[!UICONTROL Lógica de recomendación]** (por ejemplo, &quot;**[!UICONTROL Las personas que vieron esto, vieron aquello]**&quot;).
 
 Si el atributo de perfil personalizado no coincide directamente con un ID de entidad único, especifique cómo coincide [!DNL Recommendations] con una entidad. Por ejemplo, para mostrar los artículos más vendidos de la marca favorita de un visitante:
 
-1. Seleccione el atributo de perfil personalizado de la lista desplegable **[!UICONTROL Clave de recomendación]** (por ejemplo, &quot;Marca favorita&quot;).
+1. Select usa el atributo de perfil personalizado de la lista desplegable **[!UICONTROL Clave de recomendación]** (por ejemplo, &quot;Marca favorita&quot;).
 
-1. Seleccione la **[!UICONTROL Lógica de recomendación]** que se usará con esta clave (por ejemplo, &quot;**[!UICONTROL Principales vendedores]**&quot;).
+1. Select la **[!UICONTROL Lógica de recomendación]** que se debe usar con esta clave (por ejemplo, &quot;**[!UICONTROL Principales vendedores]**&quot;).
 
    Se muestra la opción **[!UICONTROL Agrupar por valor único de]**.
 
-1. Seleccione el atributo de entidad que coincida con la clave elegida. En este caso &quot;**[!UICONTROL Marca favorita]**&quot; coincide con `entity.brand`.
+1. Select es el atributo de entidad que coincide con la clave elegida. En este caso &quot;**[!UICONTROL Marca favorita]**&quot; coincide con `entity.brand`.
 
    [!DNL Recommendations] genera ahora una lista &quot;**[!UICONTROL Principales vendedores]**&quot; para cada marca y muestra al visitante la lista &quot;**[!UICONTROL Principales vendedores]**&quot; adecuada en función del valor almacenado en el atributo de perfil **[!UICONTROL Marca favorita]** del visitante.
 
