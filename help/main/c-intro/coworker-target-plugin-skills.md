@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '1848'
 ht-degree: 2%
@@ -26,7 +26,7 @@ ht-degree: 2%
 * [Compañero de trabajo para Experience Optimization](/help/main/c-intro/coworker-experience-optimization-skills.md)
 * **Colaborador de Adobe Target**
 
-Use las habilidades del complemento **Adobe Target** para examinar los recursos de Target, recuperar informes de actividad y administrar las actividades, audiencias, ofertas y recomendaciones. Describa su tarea en Coworker Chat y, a continuación, revise las recomendaciones, la configuración o el análisis devueltos antes de realizar una acción. Para encontrar la aptitud que reemplaza a la anterior, consulte [Aptitudes anteriores y sus reemplazos](/help/main/c-intro/coworker-skills.md#previous-skills).
+Use las habilidades del complemento **Adobe Target** para examinar los recursos de Target, recuperar informes de actividad y administrar las actividades, audiencias, ofertas y recomendaciones. Describa su tarea en Coworker Chat y, a continuación, revise las recomendaciones, la configuración o el análisis devueltos antes de realizar una acción. Para encontrar la aptitud que reemplaza a la anterior, consulte [Aptitudes anteriores y sus reemplazos](/help/main/c-intro/coworker-skills-gs.md#previous-skills).
 
 | Habilidad | Qué hace |
 | --- | --- |
